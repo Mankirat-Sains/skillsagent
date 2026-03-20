@@ -1,0 +1,76 @@
+{
+  "key_items": [
+    {
+      "item_id": "key_001",
+      "item_text": "Remove all topsoil and organic material from the building area",
+      "confidence": 0.95,
+      "source_pages": [
+        1
+      ],
+      "source_excerpt": "REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA.",
+      "metadata": {
+        "method": "llm"
+      }
+    },
+    {
+      "item_id": "key_002",
+      "item_text": "Slab must be carried down to natural undisturbed soil",
+      "confidence": 0.9,
+      "source_pages": [
+        1
+      ],
+      "source_excerpt": "SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL.",
+      "metadata": {
+        "method": "llm"
+      }
+    },
+    {
+      "item_id": "key_003",
+      "item_text": "Allowable soil bearing pressure: 1500 PSF (75 kPa) for structure under Part 9",
+      "confidence": 0.9,
+      "source_pages": [
+        1
+      ],
+      "source_excerpt": "CAPABLE OF SUSTAINING 1500 PSF (75 kPa) [STRUCTURE UNDER PART 9]",
+      "metadata": {
+        "method": "llm"
+      }
+    },
+    {
+      "item_id": "key_004",
+      "item_text": "Allowable soil bearing pressure: 3000 PSF (150 kPa) for all other structures",
+      "confidence": 0.9,
+      "source_pages": [
+        1
+      ],
+      "source_excerpt": "OR 3000 PSF (150 kPa) [ALL OTHER STRUCTURES] ALLOWABLE SOIL BEARING PRESSURE.",
+      "metadata": {
+        "method": "llm"
+      }
+    },
+    {
+      "item_id": "key_005",
+      "item_text": "If grade to be built up, use granular fill 'A' compacted in maximum 6 inch lifts",
+      "confidence": 0.9,
+      "source_pages": [
+        1
+      ],
+      "source_excerpt": "IF GRADE TO BE BUILT UP, GRANULAR FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\" LIFTS.",
+      "metadata": {
+        "method": "llm"
+      }
+    },
+    {
+      "item_id": "key_006",
+      "item_text": "Fill and compaction to be confirmed by geotechnical engineer",
+      "confidence": 0.9,
+      "source_pages": [
+        1
+      ],
+      "source_excerpt": "FILL & COMPACTION TO BE CONFIRMED BY GEOTECHNICAL ENGINEER.",
+      "metadata": {
+        "method": "llm"
+      }
+    }
+  ]
+}

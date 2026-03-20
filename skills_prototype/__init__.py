@@ -1,0 +1,2 @@
+"""Standalone SkillsAgent prototype package."""
+

@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pymupdf
+openai
+Pillow
+python-multipart

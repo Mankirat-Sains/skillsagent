@@ -1,0 +1,71 @@
+{
+  "overall_verdict": "needs_review",
+  "confidence": 0.7,
+  "vetter_summary": "The project drawings provide factored design loads including dead, live, and snow loads with specified tributary areas for piles P2, P3, and P4. The helical pile torque and load table is given. However, the exact tributary dimensions (joist spans, beam spans, cantilevers) for each pile are not explicitly provided, only areas are shown. Drawing pile designations are given but no direct mapping of applied load to required pile designation is explicitly tabulated in the evidence. Therefore, a full strict verification per pile is limited by missing detailed geometry and drawing pile labels for all piles. Further detailed geometry or pile label data is needed for a complete vetting.",
+  "pile_reviews": [
+    {
+      "pile_id": "P2",
+      "tributary_area_sf": 11,
+      "load_basis_psf": null,
+      "applied_load_lb": null,
+      "drawing_pile": "P2",
+      "required_pile": null,
+      "required_torque": null,
+      "result": "needs_review",
+      "reasoning": "The drawing shows P2 piles with tributary areas of 11, 8, and 16 sq.ft. The project notes specify factored loads including dead (12.5 psf), live (60 psf), and snow (48 psf) with factoring (Live x1.5, Dead x1.25, Snow x1.5). However, the exact tributary width and length for P2 piles are not provided, only area. Without tributary dimensions, the applied load cannot be computed from first principles. The drawing pile is P2, but required pile designation and torque cannot be confirmed without load calculation. Evidence insufficient for full verification.",
+      "evidence_pages": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "pile_id": "P3",
+      "tributary_area_sf": 24,
+      "load_basis_psf": null,
+      "applied_load_lb": null,
+      "drawing_pile": "P3",
+      "required_pile": null,
+      "required_torque": null,
+      "result": "needs_review",
+      "reasoning": "P3 pile shown with 24 sq.ft tributary area. Same load basis and factoring as P2 applies. Tributary dimensions (joist span, beam span, cantilever) are not given to verify area or load. Without applied load calculation, required pile designation and torque cannot be determined. Drawing pile is P3 but verification incomplete due to missing data.",
+      "evidence_pages": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "pile_id": "P4",
+      "tributary_area_sf": 42,
+      "load_basis_psf": null,
+      "applied_load_lb": null,
+      "drawing_pile": "P4",
+      "required_pile": null,
+      "required_torque": null,
+      "result": "needs_review",
+      "reasoning": "P4 piles have tributary areas of 42, 54, and 34 sq.ft. Load basis includes factored dead, live, and snow loads. Without tributary width and length details, applied load cannot be computed. Required pile designation and torque from helical table cannot be confirmed. Drawing pile is P4 but verification incomplete.",
+      "evidence_pages": [
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "gaps_or_uncertainties": [
+    "No explicit tributary width and length dimensions for each pile are provided; only tributary areas are shown.",
+    "Load basis is factored dead, live, and snow loads, but exact combined factored psf value for load calculation is not explicitly computed in evidence.",
+    "Drawing pile labels are given but no direct comparison table or load-to-pile mapping per pile is provided.",
+    "No torque values assigned per pile in the drawing or report to compare with required torque from helical table.",
+    "No joist span, beam span, or cantilever dimensions per pile to verify tributary area from geometry.",
+    "No explicit mention of factoring method application to load basis in the helical pile review section."
+  ],
+  "_meta": {
+    "pdf_path": "C:\\Users\\shine\\skillsagent\\docs\\Helical Piles\\26-01-080 Helical Pile Review.pdf",
+    "skill_path": "C:\\Users\\shine\\skillsagent\\skills\\helicalpile.md",
+    "pages_processed": 12,
+    "total_pages": 12,
+    "vlm_model": "gpt-4.1-mini",
+    "reasoning_model": "gpt-4.1-mini"
+  }
+}

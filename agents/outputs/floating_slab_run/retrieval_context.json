@@ -1,0 +1,490 @@
+{
+  "retrieval_context": [
+    {
+      "key_item_id": "key_001",
+      "key_item_text": "Remove all topsoil and organic material from the building area",
+      "hits": [
+        {
+          "source_index": "review_checklist",
+          "node_id": "S03-SS01-I008",
+          "title": "Exit Distances",
+          "summary": "OBC Part 9 exit distance rules: 200 sqm max room area served by one exit, 25m max travel distance. Flag large single-exit buildings to drafters.",
+          "text_excerpt": "OBC Part 9 exit distance rules: 200 sqm max room area served by one exit, 25m max travel distance. Flag large single-exit buildings to drafters.\nFor a Part 9 (non-farm building with area less than 600 sqm building area) the maximum area of a room or space to be served by one exit is 200 sqm and maximum travel distance of 25m. If any plans show only one exit and seem like a fairly large building, flag as a question to drafters.",
+          "score": 1.2649,
+          "start_index": 3,
+          "end_index": 3,
+          "citation": "(Checklist sheet 3)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0001",
+          "title": "1. Table of Contents",
+          "summary": "This document provides a comprehensive table of contents covering a wide range of topics related to building design and project management. It includes sections on getting started, administration, network tours, project management databases, beam classification (steel and wooden), key terms, building codes, design concepts, markups, and the use of Excel programs for calculations like live/dead loads, tributary width, and beam design. Specific design procedures are detailed for stud barns, post barns, pavilions, industrial programs (shop drawings, ladders, stairs, handrails, connections), RISA-3D, RAM Connection, beam hangers, TJI joists, AutoCAD, floating slabs, truss reviews, collar ties, rafters, chicken barn conversions, and helical piles. It also mentions WoodWorks, additional helpful tips, DC racking reports, a Wood Design Manual, and appendices with example projects, common markups, and tutorials for old barn and Limcon programs.",
+          "text_excerpt": "## 1. Table of Contents\n\n2. Introduction ... 3\n3. Getting Started ... 3\n3.1. Administration ... 3\n3.2. Network Tour ... 5\n3.2.1. VPN Instructions ... 7\n3.3. Project Management Database ... 10\n3.3.1. Introduction to Harmani ... 10\n3.3.2. Creating a Project ... 10\n3.3.3. Adding Tasks ... 13\n3.3.4. Project Reports ... 13\n3.4. Basic Information ... 14\n3.5. Beam Classification ... 14\n3.5.1. Steel Beams ... 14\n3.5.2. Wooden Beams ... 18\n3.6. Key Terms ... 18\n3.7. Ontario Building Code ... 22\n3.8. Design Concepts ... 23\n3.9. Producing Markups ... 24\n3.10. Example Projects ... 27\n3.11. Getting Markups Back from Clients ... 27\n3.12. Using Excel Programs ... 29\n3.12.1. Background Information ... 29\n3.",
+          "score": 1.2649,
+          "start_index": 2,
+          "end_index": 4,
+          "citation": "(Manual page 2-4)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0002",
+          "title": "2. Introduction",
+          "summary": "## 2. Introduction\n\nWelcome to your new work term! We have lots of work on the go. This is a manual compiled by previous co-op students that will hopefully introduce you to some of the work you will be doing here.\n\nThis booklet should take about 2-3 days (including the software tutorials) to read and work through, and we recommend that you follow all the instructions throughout, as they are key to your success here. Hopefully, it will be of use to you throughout the term. This is going to feel like a lot of information and most of it won't make much sense until you start working on some projects in the office. We hope that this is a helpful document to reference back to as you get comfortable working here. We trust that you will enjoy your stay and take a lot out of this experience.",
+          "text_excerpt": "## 2. Introduction\n\nWelcome to your new work term! We have lots of work on the go. This is a manual compiled by previous co-op students that will hopefully introduce you to some of the work you will be doing here.\n\nThis booklet should take about 2-3 days (including the software tutorials) to read and work through, and we recommend that you follow all the instructions throughout, as they are key to your success here. Hopefully, it will be of use to you throughout the term. This is going to feel like a lot of information and most of it won't make much sense until you start working on some projects in the office. We hope that this is a helpful document to reference back to as you get comfortabl",
+          "score": 0.9487,
+          "start_index": 4,
+          "end_index": 4,
+          "citation": "(Manual page 4)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0063",
+          "title": "4. Wood Design Manual",
+          "summary": "The text describes the Wood Design Manual as a crucial resource for wood design, particularly for irregular beam sizes, built-up columns, large columns, and lag screws. It highlights a key difference in how built-up columns are calculated compared to Excel programs, specifically regarding the assumption of bracing. The manual's application in determining lag screw requirements is detailed, emphasizing the need to calculate resistance, select appropriate screw sizes and embedment depths, and use the lowest resistance for conservatism. An example of lagging a ledger board is provided, and the file path for the 2020 manual is given.",
+          "text_excerpt": "## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood ",
+          "score": 0.9487,
+          "start_index": 134,
+          "end_index": 135,
+          "citation": "(Manual page 134-135)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0064",
+          "title": "5. Appendix A – Example Projects",
+          "summary": "Appendix A lists example projects, categorized by type, along with their respective project numbers. The appendix covers a variety of project types, including structural elements like walls, frames, barns, and slabs, as well as specialized reviews and reports. Some entries provide additional context or cross-references.",
+          "text_excerpt": "## 5. Appendix A – Example Projects\n\n|  Type of Project/Type of Review | Project Number  |\n| --- | --- |\n|  Helical Pile Letter (for Mathew Macleod, HDD Oshawa) | 23-05-164  |\n|   | 23-05-110  |\n|  Tall Walls | 23-07-007  |\n|   | 23-05-264  |\n|  UBA Tank Stand | 23-06-105  |\n|   | 23-04-102  |\n|   | 23-08-018 (stacked Tank stand)  |\n|  Truss Review | 23-03-046  |\n|   | 23-02-148  |\n|   | 23-06-100  |\n|   | 23-06-085  |\n|  Moment Frame | 23-07-165  |\n|   | 23-07-156  |\n|   | 23-05-240  |\n|   | 23-06-001 (double moment frame)  |\n|  Stud Barn | 23-06-162  |\n|   | 23-06-237  |\n|   | 23-06-109  |\n|  Post Barn | 23-06-144  |\n|   | 23-06-076  |\n|   | 23-06-085  |\n|   | 23-03-070  |\n|  Bank Barn | 2",
+          "score": 0.9487,
+          "start_index": 135,
+          "end_index": 138,
+          "citation": "(Manual page 135-138)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S03-SS01-I001",
+          "title": "Loading",
+          "summary": "Ensure proper notes format is used and all design loads are mentioned in drawings.",
+          "text_excerpt": "Ensure proper notes format is used and all design loads are mentioned in drawings.\nMake sure proper notes format is used (farm vs commercial vs residential)\nMake sure all different design loads are mentioned",
+          "score": 0.6325,
+          "start_index": 3,
+          "end_index": 3,
+          "citation": "(Checklist sheet 3)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S03-SS01-I002",
+          "title": "Do the drawings show travel distance and exit signs/lights?",
+          "summary": "Checklist prompt to verify drawings include travel distance and exit sign/light annotations.",
+          "text_excerpt": "Checklist prompt to verify drawings include travel distance and exit sign/light annotations.\nDo the drawigs show travel distance and exit signs/lights?",
+          "score": 0.6325,
+          "start_index": 3,
+          "end_index": 3,
+          "citation": "(Checklist sheet 3)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S03-SS01-I005",
+          "title": "Asked to spec only a couple members",
+          "summary": "When only certain members are spec'd, mark them with a red star and add a note to the page.",
+          "text_excerpt": "When only certain members are spec'd, mark them with a red star and add a note to the page.\nmark spec'd members with red star & add this on page:",
+          "score": 0.6325,
+          "start_index": 3,
+          "end_index": 3,
+          "citation": "(Checklist sheet 3)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S10-SS02-I003",
+          "title": "Building Length (ft)",
+          "summary": "Will need full structure plans if a layout PDF was not provided by the client.",
+          "text_excerpt": "Will need full structure plans if a layout PDF was not provided by the client.\nWill have to find the plans of the full structure if layout pdf not provided by client",
+          "score": 0.6325,
+          "start_index": 10,
+          "end_index": 10,
+          "citation": "(Checklist sheet 10)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S10-SS02-I007",
+          "title": "Required Bearing",
+          "summary": "Found in the same row as the joint name; for mechanical trusses, enter a random joint's required bearing and put 'See Comments' in the Provided Bearing field.",
+          "text_excerpt": "Found in the same row as the joint name; for mechanical trusses, enter a random joint's required bearing and put 'See Comments' in the Provided Bearing field.\nIn the same row as the joint name\n\nIf Mechanical, enter random joint's req. bearing and in \"Provided Bearing, enter \"See Comments\".",
+          "score": 0.6325,
+          "start_index": 10,
+          "end_index": 10,
+          "citation": "(Checklist sheet 10)",
+          "metadata": {}
+        }
+      ],
+      "merged_context": "[review_checklist] Exit Distances (Checklist sheet 3)\nOBC Part 9 exit distance rules: 200 sqm max room area served by one exit, 25m max travel distance. Flag large single-exit buildings to drafters.\nFor a Part 9 (non-farm building with area less than 600 sqm building area) the maximum area of a room or space to be served by one exit is 200 sqm and maximum travel distance of 25m. If any plans show only one exit and seem like a fairly large building, flag as a question to drafters.\n\n[training_manual_tree] 1. Table of Contents (Manual page 2-4)\n## 1. Table of Contents\n\n2. Introduction ... 3\n3. Getting Started ... 3\n3.1. Administration ... 3\n3.2. Network Tour ... 5\n3.2.1. VPN Instructions ... 7\n3.3. Project Management Database ... 10\n3.3.1. Introduction to Harmani ... 10\n3.3.2. Creating a Project ... 10\n3.3.3. Adding Tasks ... 13\n3.3.4. Project Reports ... 13\n3.4. Basic Information ... 14\n3.5. Beam Classification ... 14\n3.5.1. Steel Beams ... 14\n3.5.2. Wooden Beams ... 18\n3.6. Key Terms ... 18\n3.7. Ontario Building Code ... 22\n3.8. Design Concepts ... 23\n3.9. Producing Markups ... 24\n3.10. Example Projects ... 27\n3.11. Getting Markups Back from Clients ... 27\n3.12. Using Excel Programs ... 29\n3.12.1. Background Information ... 29\n3.\n\n[training_manual_tree] 2. Introduction (Manual page 4)\n## 2. Introduction\n\nWelcome to your new work term! We have lots of work on the go. This is a manual compiled by previous co-op students that will hopefully introduce you to some of the work you will be doing here.\n\nThis booklet should take about 2-3 days (including the software tutorials) to read and work through, and we recommend that you follow all the instructions throughout, as they are key to your success here. Hopefully, it will be of use to you throughout the term. This is going to feel like a lot of information and most of it won't make much sense until you start working on some projects in the office. We hope that this is a helpful document to reference back to as you get comfortabl\n\n[training_manual_tree] 4. Wood Design Manual (Manual page 134-135)\n## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood \n\n[training_manual_tree] 5. Appendix A – Example Projects (Manual page 135-138)\n## 5. Appendix A – Example Projects\n\n|  Type of Project/Type of Review | Project Number  |\n| --- | --- |\n|  Helical Pile Letter (for Mathew Macleod, HDD Oshawa) | 23-05-164  |\n|   | 23-05-110  |\n|  Tall Walls | 23-07-007  |\n|   | 23-05-264  |\n|  UBA Tank Stand | 23-06-105  |\n|   | 23-04-102  |\n|   | 23-08-018 (stacked Tank stand)  |\n|  Truss Review | 23-03-046  |\n|   | 23-02-148  |\n|   | 23-06-100  |\n|   | 23-06-085  |\n|  Moment Frame | 23-07-165  |\n|   | 23-07-156  |\n|   | 23-05-240  |\n|   | 23-06-001 (double moment frame)  |\n|  Stud Barn | 23-06-162  |\n|   | 23-06-237  |\n|   | 23-06-109  |\n|  Post Barn | 23-06-144  |\n|   | 23-06-076  |\n|   | 23-06-085  |\n|   | 23-03-070  |\n|  Bank Barn | 2\n\n[review_checklist] Loading (Checklist sheet 3)\nEnsure proper notes format is used and all design loads are mentioned in drawings.\nMake sure proper notes format is used (farm vs commercial vs residential)\nMake sure all different design loads are mentioned\n\n[review_checklist] Do the drawings show travel distance and exit signs/lights? (Checklist sheet 3)\nChecklist prompt to verify drawings include travel distance and exit sign/light annotations.\nDo the drawigs show travel distance and exit signs/lights?\n\n[review_checklist] Asked to spec only a couple members (Checklist sheet 3)\nWhen only certain members are spec'd, mark them with a red star and add a note to the page.\nmark spec'd members with red star & add this on page:\n\n[review_checklist] Building Length (ft) (Checklist sheet 10)\nWill need full structure plans if a layout PDF was not provided by the client.\nWill have to find the plans of the full structure if layout pdf not provided by client\n\n[review_checklist] Required Bearing (Checklist sheet 10)\nFound in the same row as the joint name; for mechanical trusses, enter a random joint's required bearing and put 'See Comments' in the Provided Bearing field.\nIn the same row as the joint name\n\nIf Mechanical, enter random joint's req. bearing and in \"Provided Bearing, enter \"See Comments\"."
+    },
+    {
+      "key_item_id": "key_002",
+      "key_item_text": "Slab must be carried down to natural undisturbed soil",
+      "hits": [
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0075",
+          "title": "8. Appendix D – Old Limcon Tutorial",
+          "summary": "This document provides a tutorial for using the Limcon software for structural connection design, emphasizing the principle that beams should fail before their connections. It includes login details for Limcon and Bentley, and a detailed, step-by-step procedure for modeling an angle cleat connection, covering member selection, bolt configuration, load input, and result interpretation. The tutorial also addresses common geometry errors and their solutions, and discusses factors affecting connection capacity. Finally, it lists example project files and suggests content for a co-op student manual.",
+          "text_excerpt": "## 8. Appendix D – Old Limcon Tutorial\n\n170 | Page\n\nLimcon (Use RAM Connection Instead)\n\nLimcon Account (Created: July 13, 2021):\n\n[REDACTED]\n\n[REDACTED]\n\nNOTE: Only 2 people can use Limcon within the same 10-minute period, due to licensing. To ensure this occurs, always use the Limcon shortcut found on your desktop. Whenever opening a Limcon file, you must first open Limcon using the desktop shortcut, then open the file from within Limcon using \"File&gt;Open...\"\n\nLimcon is supplied by Bentley. To log onto Brian’s Bentley account (in the event you need to contact support or download the Limcon software), try the following information or ask Sam:\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED",
+          "score": 0.7559,
+          "start_index": 170,
+          "end_index": 176,
+          "citation": "(Manual page 170-176)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S09-SS02-I002",
+          "title": "Soil",
+          "summary": "Use 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.",
+          "text_excerpt": "Use 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.\nUse 2000 psf in footing calculation (See Footing/Foundation notes in drawings for desired soil psf)",
+          "score": 0.378,
+          "start_index": 9,
+          "end_index": 9,
+          "citation": "(Checklist sheet 9)",
+          "metadata": {}
+        }
+      ],
+      "merged_context": "[training_manual_tree] 8. Appendix D – Old Limcon Tutorial (Manual page 170-176)\n## 8. Appendix D – Old Limcon Tutorial\n\n170 | Page\n\nLimcon (Use RAM Connection Instead)\n\nLimcon Account (Created: July 13, 2021):\n\n[REDACTED]\n\n[REDACTED]\n\nNOTE: Only 2 people can use Limcon within the same 10-minute period, due to licensing. To ensure this occurs, always use the Limcon shortcut found on your desktop. Whenever opening a Limcon file, you must first open Limcon using the desktop shortcut, then open the file from within Limcon using \"File&gt;Open...\"\n\nLimcon is supplied by Bentley. To log onto Brian’s Bentley account (in the event you need to contact support or download the Limcon software), try the following information or ask Sam:\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED\n\n[review_checklist] Soil (Checklist sheet 9)\nUse 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.\nUse 2000 psf in footing calculation (See Footing/Foundation notes in drawings for desired soil psf)"
+    },
+    {
+      "key_item_id": "key_003",
+      "key_item_text": "Allowable soil bearing pressure: 1500 PSF (75 kPa) for structure under Part 9",
+      "hits": [
+        {
+          "source_index": "review_checklist",
+          "node_id": "S09-SS02-I002",
+          "title": "Soil",
+          "summary": "Use 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.",
+          "text_excerpt": "Use 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.\nUse 2000 psf in footing calculation (See Footing/Foundation notes in drawings for desired soil psf)",
+          "score": 1.206,
+          "start_index": 9,
+          "end_index": 9,
+          "citation": "(Checklist sheet 9)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0075",
+          "title": "8. Appendix D – Old Limcon Tutorial",
+          "summary": "This document provides a tutorial for using the Limcon software for structural connection design, emphasizing the principle that beams should fail before their connections. It includes login details for Limcon and Bentley, and a detailed, step-by-step procedure for modeling an angle cleat connection, covering member selection, bolt configuration, load input, and result interpretation. The tutorial also addresses common geometry errors and their solutions, and discusses factors affecting connection capacity. Finally, it lists example project files and suggests content for a co-op student manual.",
+          "text_excerpt": "## 8. Appendix D – Old Limcon Tutorial\n\n170 | Page\n\nLimcon (Use RAM Connection Instead)\n\nLimcon Account (Created: July 13, 2021):\n\n[REDACTED]\n\n[REDACTED]\n\nNOTE: Only 2 people can use Limcon within the same 10-minute period, due to licensing. To ensure this occurs, always use the Limcon shortcut found on your desktop. Whenever opening a Limcon file, you must first open Limcon using the desktop shortcut, then open the file from within Limcon using \"File&gt;Open...\"\n\nLimcon is supplied by Bentley. To log onto Brian’s Bentley account (in the event you need to contact support or download the Limcon software), try the following information or ask Sam:\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED",
+          "score": 0.9045,
+          "start_index": 170,
+          "end_index": 176,
+          "citation": "(Manual page 170-176)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S06-SS01-I003",
+          "title": "Steel Beam to Foundation Wall",
+          "summary": "Verbatim beam pocket note for steel beam bearing on foundation wall.",
+          "text_excerpt": "Verbatim beam pocket note for steel beam bearing on foundation wall.\n4\" BEAM POCKET EACH END (TYP.)",
+          "score": 0.603,
+          "start_index": 6,
+          "end_index": 6,
+          "citation": "(Checklist sheet 6)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S06-SS02-I003",
+          "title": "Pressure Treated (PT) Posts",
+          "summary": "Full verbatim pressure treatment rating table (CSA UC1 through UC4.1) and wood preservative application note.",
+          "text_excerpt": "Full verbatim pressure treatment rating table (CSA UC1 through UC4.1) and wood preservative application note.\nP.T. RATING:\nCSA UC1 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS\nCSA UC2 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS BUT EXPOSED TO DAMPNESS\nCSA UC3.1 - OUTDOOR WOOD NOT IN CONTACT TO THE GROUND BUT PROTECTED AGAINST EFFECTS OF WEATHER\nCSA UC3.2 - OUTDOOR WOOD NOT IN CONTACT W/ GROUND OR FRESHWATER BUT EXPOSED TO THE EFFECTS OF WEATHER\nCSA UC4.1 - WOOD IN CONTACT WITH THE GROUND OR FRESHWATER, SUBJECT TO SIGNIFICANT SALT WATER SPLASH, OR USED IN ABOVE-GROUND CRITICAL SITUATIONS FAVOURABLE TO DETERIORATION\n\nALL TIMBER IS TO BE STAINED W/ 2 COATS OF COPPER NAPHTHENA",
+          "score": 0.603,
+          "start_index": 6,
+          "end_index": 6,
+          "citation": "(Checklist sheet 6)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S07-SS02-I006",
+          "title": "Posts",
+          "summary": "Post elevation, typical spacing, shear wall options, and pressure treatment requirements by exposure.",
+          "text_excerpt": "Post elevation, typical spacing, shear wall options, and pressure treatment requirements by exposure.\nIF POST NOT PRESSURE TREATED, ENSURE BOTTOM OF POST IS ELEVATED FROM GRADE MIN 4\"\nPosts usually spaced at 8'-0\" o.c. to be able to use 8'-0\" or 16'-0\" long wood members without having to do cuts.\nIf needing shear wall, make shear wall section stud wall. (Note: Can only do if posts are on a foundation wall)\nPOSTS FOR IN-GOUND USE MUST BE RATED FOR CSA UC4.2\nPOSTS EXPOSED TO WEATHER MUST BE RATED FOR UC4.1",
+          "score": 0.603,
+          "start_index": 7,
+          "end_index": 7,
+          "citation": "(Checklist sheet 7)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S09-SS02-I004",
+          "title": "Uplift",
+          "summary": "Uplift can usually be ignored for timber structures due to self-weight; flag lighter or large/exposed structures to Sam or Marco.",
+          "text_excerpt": "Uplift can usually be ignored for timber structures due to self-weight; flag lighter or large/exposed structures to Sam or Marco.\nCan usually be ignored as timber structures are quite heavy. If you think the structure looks a fair bit lighter than the typical and is quite large or has a shape that could take a lot of wind load (\"Single wedge\" slope vs \"double wedge\") ask Sam or Marco if wind load is of concern.",
+          "score": 0.603,
+          "start_index": 9,
+          "end_index": 9,
+          "citation": "(Checklist sheet 9)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S09-SS02-I003",
+          "title": "Rigid Beam vs Truss on Gable",
+          "summary": "For gable spans up to 20 ft, tension shown in RISA can be ignored; RISA is modeling the frame with more rigidity than actual behavior.",
+          "text_excerpt": "For gable spans up to 20 ft, tension shown in RISA can be ignored; RISA is modeling the frame with more rigidity than actual behavior.\nUp to 20 ft, ignore tension in gable as displayed by RISA.\nExplanation: \"...if you look at the actual amount of deflection it's super minimal. So we are ok with more deflection as the frame takes the load more like a simply supported beam system. RISA is modeling the frame as a rigid structure that barely moves (even though the members are pinned) and we haven't been able to find a way to completely get rid of that tension in the gable beam which doesn't make sense logically. The load from the birds mouths and ridge is primarily vertical but risa is making th",
+          "score": 0.603,
+          "start_index": 9,
+          "end_index": 9,
+          "citation": "(Checklist sheet 9)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0063",
+          "title": "4. Wood Design Manual",
+          "summary": "The text describes the Wood Design Manual as a crucial resource for wood design, particularly for irregular beam sizes, built-up columns, large columns, and lag screws. It highlights a key difference in how built-up columns are calculated compared to Excel programs, specifically regarding the assumption of bracing. The manual's application in determining lag screw requirements is detailed, emphasizing the need to calculate resistance, select appropriate screw sizes and embedment depths, and use the lowest resistance for conservatism. An example of lagging a ledger board is provided, and the file path for the 2020 manual is given.",
+          "text_excerpt": "## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood ",
+          "score": 0.603,
+          "start_index": 134,
+          "end_index": 135,
+          "citation": "(Manual page 134-135)",
+          "metadata": {}
+        }
+      ],
+      "merged_context": "[review_checklist] Soil (Checklist sheet 9)\nUse 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.\nUse 2000 psf in footing calculation (See Footing/Foundation notes in drawings for desired soil psf)\n\n[training_manual_tree] 8. Appendix D – Old Limcon Tutorial (Manual page 170-176)\n## 8. Appendix D – Old Limcon Tutorial\n\n170 | Page\n\nLimcon (Use RAM Connection Instead)\n\nLimcon Account (Created: July 13, 2021):\n\n[REDACTED]\n\n[REDACTED]\n\nNOTE: Only 2 people can use Limcon within the same 10-minute period, due to licensing. To ensure this occurs, always use the Limcon shortcut found on your desktop. Whenever opening a Limcon file, you must first open Limcon using the desktop shortcut, then open the file from within Limcon using \"File&gt;Open...\"\n\nLimcon is supplied by Bentley. To log onto Brian’s Bentley account (in the event you need to contact support or download the Limcon software), try the following information or ask Sam:\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED\n\n[review_checklist] Steel Beam to Foundation Wall (Checklist sheet 6)\nVerbatim beam pocket note for steel beam bearing on foundation wall.\n4\" BEAM POCKET EACH END (TYP.)\n\n[review_checklist] Pressure Treated (PT) Posts (Checklist sheet 6)\nFull verbatim pressure treatment rating table (CSA UC1 through UC4.1) and wood preservative application note.\nP.T. RATING:\nCSA UC1 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS\nCSA UC2 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS BUT EXPOSED TO DAMPNESS\nCSA UC3.1 - OUTDOOR WOOD NOT IN CONTACT TO THE GROUND BUT PROTECTED AGAINST EFFECTS OF WEATHER\nCSA UC3.2 - OUTDOOR WOOD NOT IN CONTACT W/ GROUND OR FRESHWATER BUT EXPOSED TO THE EFFECTS OF WEATHER\nCSA UC4.1 - WOOD IN CONTACT WITH THE GROUND OR FRESHWATER, SUBJECT TO SIGNIFICANT SALT WATER SPLASH, OR USED IN ABOVE-GROUND CRITICAL SITUATIONS FAVOURABLE TO DETERIORATION\n\nALL TIMBER IS TO BE STAINED W/ 2 COATS OF COPPER NAPHTHENA\n\n[review_checklist] Posts (Checklist sheet 7)\nPost elevation, typical spacing, shear wall options, and pressure treatment requirements by exposure.\nIF POST NOT PRESSURE TREATED, ENSURE BOTTOM OF POST IS ELEVATED FROM GRADE MIN 4\"\nPosts usually spaced at 8'-0\" o.c. to be able to use 8'-0\" or 16'-0\" long wood members without having to do cuts.\nIf needing shear wall, make shear wall section stud wall. (Note: Can only do if posts are on a foundation wall)\nPOSTS FOR IN-GOUND USE MUST BE RATED FOR CSA UC4.2\nPOSTS EXPOSED TO WEATHER MUST BE RATED FOR UC4.1\n\n[review_checklist] Uplift (Checklist sheet 9)\nUplift can usually be ignored for timber structures due to self-weight; flag lighter or large/exposed structures to Sam or Marco.\nCan usually be ignored as timber structures are quite heavy. If you think the structure looks a fair bit lighter than the typical and is quite large or has a shape that could take a lot of wind load (\"Single wedge\" slope vs \"double wedge\") ask Sam or Marco if wind load is of concern.\n\n[review_checklist] Rigid Beam vs Truss on Gable (Checklist sheet 9)\nFor gable spans up to 20 ft, tension shown in RISA can be ignored; RISA is modeling the frame with more rigidity than actual behavior.\nUp to 20 ft, ignore tension in gable as displayed by RISA.\nExplanation: \"...if you look at the actual amount of deflection it's super minimal. So we are ok with more deflection as the frame takes the load more like a simply supported beam system. RISA is modeling the frame as a rigid structure that barely moves (even though the members are pinned) and we haven't been able to find a way to completely get rid of that tension in the gable beam which doesn't make sense logically. The load from the birds mouths and ridge is primarily vertical but risa is making th\n\n[training_manual_tree] 4. Wood Design Manual (Manual page 134-135)\n## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood "
+    },
+    {
+      "key_item_id": "key_004",
+      "key_item_text": "Allowable soil bearing pressure: 3000 PSF (150 kPa) for all other structures",
+      "hits": [
+        {
+          "source_index": "review_checklist",
+          "node_id": "S09-SS02-I002",
+          "title": "Soil",
+          "summary": "Use 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.",
+          "text_excerpt": "Use 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.\nUse 2000 psf in footing calculation (See Footing/Foundation notes in drawings for desired soil psf)",
+          "score": 1.1547,
+          "start_index": 9,
+          "end_index": 9,
+          "citation": "(Checklist sheet 9)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S06-SS02-I003",
+          "title": "Pressure Treated (PT) Posts",
+          "summary": "Full verbatim pressure treatment rating table (CSA UC1 through UC4.1) and wood preservative application note.",
+          "text_excerpt": "Full verbatim pressure treatment rating table (CSA UC1 through UC4.1) and wood preservative application note.\nP.T. RATING:\nCSA UC1 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS\nCSA UC2 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS BUT EXPOSED TO DAMPNESS\nCSA UC3.1 - OUTDOOR WOOD NOT IN CONTACT TO THE GROUND BUT PROTECTED AGAINST EFFECTS OF WEATHER\nCSA UC3.2 - OUTDOOR WOOD NOT IN CONTACT W/ GROUND OR FRESHWATER BUT EXPOSED TO THE EFFECTS OF WEATHER\nCSA UC4.1 - WOOD IN CONTACT WITH THE GROUND OR FRESHWATER, SUBJECT TO SIGNIFICANT SALT WATER SPLASH, OR USED IN ABOVE-GROUND CRITICAL SITUATIONS FAVOURABLE TO DETERIORATION\n\nALL TIMBER IS TO BE STAINED W/ 2 COATS OF COPPER NAPHTHENA",
+          "score": 0.866,
+          "start_index": 6,
+          "end_index": 6,
+          "citation": "(Checklist sheet 6)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0063",
+          "title": "4. Wood Design Manual",
+          "summary": "The text describes the Wood Design Manual as a crucial resource for wood design, particularly for irregular beam sizes, built-up columns, large columns, and lag screws. It highlights a key difference in how built-up columns are calculated compared to Excel programs, specifically regarding the assumption of bracing. The manual's application in determining lag screw requirements is detailed, emphasizing the need to calculate resistance, select appropriate screw sizes and embedment depths, and use the lowest resistance for conservatism. An example of lagging a ledger board is provided, and the file path for the 2020 manual is given.",
+          "text_excerpt": "## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood ",
+          "score": 0.866,
+          "start_index": 134,
+          "end_index": 135,
+          "citation": "(Manual page 134-135)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S06-SS01-I001",
+          "title": "LVL lintels exposed to elements",
+          "summary": "All exterior LVL beams must be wrapped with Blueskin for moisture protection.",
+          "text_excerpt": "All exterior LVL beams must be wrapped with Blueskin for moisture protection.\nALL EXTERIOR LVL BEAMS WRAPPED WITH BLUESKIN FOR MOISTURE PROTECTION",
+          "score": 0.5774,
+          "start_index": 6,
+          "end_index": 6,
+          "citation": "(Checklist sheet 6)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S06-SS01-I003",
+          "title": "Steel Beam to Foundation Wall",
+          "summary": "Verbatim beam pocket note for steel beam bearing on foundation wall.",
+          "text_excerpt": "Verbatim beam pocket note for steel beam bearing on foundation wall.\n4\" BEAM POCKET EACH END (TYP.)",
+          "score": 0.5774,
+          "start_index": 6,
+          "end_index": 6,
+          "citation": "(Checklist sheet 6)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S02-SS01-I001",
+          "title": "Wall Removal Inquiry Email Template",
+          "summary": "Email template for responding to wall removal requests, outlining site visit fee, letter vs. drawing options, timeline, and hurry fee.",
+          "text_excerpt": "Email template for responding to wall removal requests, outlining site visit fee, letter vs. drawing options, timeline, and hurry fee.\nI'm one of the Engineers in training with Waddell Engineering. I have availability to go over and review your basement main support beam. I am typically free Wednesdays-Fridays.\n\nThe initial site visit for measurements and evaluation will be $350 + HST.\nDepending on the complexity of the project, we can either write up a letter with the structural work to be done (approx. $350 + HST) or provide a drawing (approx. $1,150.00 - $1,650.00 + HST).\n\nOur typical timeline is 2 weeks but should this require urgent attention, we can apply a hurry fee of $400 + HST.\n\nLe",
+          "score": 0.5774,
+          "start_index": 2,
+          "end_index": 2,
+          "citation": "(Checklist sheet 2)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S02-SS02-I001",
+          "title": "Typical Engineering + Drafting Quote",
+          "summary": "Full quote text for engineering markup and drafting services, with timelines, HST notice, scope caveats, and loft framing assumptions.",
+          "text_excerpt": "Full quote text for engineering markup and drafting services, with timelines, HST notice, scope caveats, and loft framing assumptions.\nEngineering:\n$1,500.00 plus hst for Engineering markups on your drawings. \n2 week return for markups \n\nDrafting \n$2,500.00 (stamped drawings for permit including site plan - does not include zoning / permit approval coordination).\nAll amounts are plus HST. Quote subject to change if project scope increases or if considerable changes are made to the original design.\nQuote does not include city required permit fees (to be paid by owner).\nQuote assuming any loft required will be provided with loft trusses, stick framing of loft to be additional engineering at ti",
+          "score": 0.5774,
+          "start_index": 2,
+          "end_index": 2,
+          "citation": "(Checklist sheet 2)",
+          "metadata": {}
+        }
+      ],
+      "merged_context": "[review_checklist] Soil (Checklist sheet 9)\nUse 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.\nUse 2000 psf in footing calculation (See Footing/Foundation notes in drawings for desired soil psf)\n\n[review_checklist] Pressure Treated (PT) Posts (Checklist sheet 6)\nFull verbatim pressure treatment rating table (CSA UC1 through UC4.1) and wood preservative application note.\nP.T. RATING:\nCSA UC1 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS\nCSA UC2 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS BUT EXPOSED TO DAMPNESS\nCSA UC3.1 - OUTDOOR WOOD NOT IN CONTACT TO THE GROUND BUT PROTECTED AGAINST EFFECTS OF WEATHER\nCSA UC3.2 - OUTDOOR WOOD NOT IN CONTACT W/ GROUND OR FRESHWATER BUT EXPOSED TO THE EFFECTS OF WEATHER\nCSA UC4.1 - WOOD IN CONTACT WITH THE GROUND OR FRESHWATER, SUBJECT TO SIGNIFICANT SALT WATER SPLASH, OR USED IN ABOVE-GROUND CRITICAL SITUATIONS FAVOURABLE TO DETERIORATION\n\nALL TIMBER IS TO BE STAINED W/ 2 COATS OF COPPER NAPHTHENA\n\n[training_manual_tree] 4. Wood Design Manual (Manual page 134-135)\n## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood \n\n[review_checklist] LVL lintels exposed to elements (Checklist sheet 6)\nAll exterior LVL beams must be wrapped with Blueskin for moisture protection.\nALL EXTERIOR LVL BEAMS WRAPPED WITH BLUESKIN FOR MOISTURE PROTECTION\n\n[review_checklist] Steel Beam to Foundation Wall (Checklist sheet 6)\nVerbatim beam pocket note for steel beam bearing on foundation wall.\n4\" BEAM POCKET EACH END (TYP.)\n\n[review_checklist] Wall Removal Inquiry Email Template (Checklist sheet 2)\nEmail template for responding to wall removal requests, outlining site visit fee, letter vs. drawing options, timeline, and hurry fee.\nI'm one of the Engineers in training with Waddell Engineering. I have availability to go over and review your basement main support beam. I am typically free Wednesdays-Fridays.\n\nThe initial site visit for measurements and evaluation will be $350 + HST.\nDepending on the complexity of the project, we can either write up a letter with the structural work to be done (approx. $350 + HST) or provide a drawing (approx. $1,150.00 - $1,650.00 + HST).\n\nOur typical timeline is 2 weeks but should this require urgent attention, we can apply a hurry fee of $400 + HST.\n\nLe\n\n[review_checklist] Typical Engineering + Drafting Quote (Checklist sheet 2)\nFull quote text for engineering markup and drafting services, with timelines, HST notice, scope caveats, and loft framing assumptions.\nEngineering:\n$1,500.00 plus hst for Engineering markups on your drawings. \n2 week return for markups \n\nDrafting \n$2,500.00 (stamped drawings for permit including site plan - does not include zoning / permit approval coordination).\nAll amounts are plus HST. Quote subject to change if project scope increases or if considerable changes are made to the original design.\nQuote does not include city required permit fees (to be paid by owner).\nQuote assuming any loft required will be provided with loft trusses, stick framing of loft to be additional engineering at ti"
+    },
+    {
+      "key_item_id": "key_005",
+      "key_item_text": "If grade to be built up, use granular fill 'A' compacted in maximum 6 inch lifts",
+      "hits": [
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0075",
+          "title": "8. Appendix D – Old Limcon Tutorial",
+          "summary": "This document provides a tutorial for using the Limcon software for structural connection design, emphasizing the principle that beams should fail before their connections. It includes login details for Limcon and Bentley, and a detailed, step-by-step procedure for modeling an angle cleat connection, covering member selection, bolt configuration, load input, and result interpretation. The tutorial also addresses common geometry errors and their solutions, and discusses factors affecting connection capacity. Finally, it lists example project files and suggests content for a co-op student manual.",
+          "text_excerpt": "## 8. Appendix D – Old Limcon Tutorial\n\n170 | Page\n\nLimcon (Use RAM Connection Instead)\n\nLimcon Account (Created: July 13, 2021):\n\n[REDACTED]\n\n[REDACTED]\n\nNOTE: Only 2 people can use Limcon within the same 10-minute period, due to licensing. To ensure this occurs, always use the Limcon shortcut found on your desktop. Whenever opening a Limcon file, you must first open Limcon using the desktop shortcut, then open the file from within Limcon using \"File&gt;Open...\"\n\nLimcon is supplied by Bentley. To log onto Brian’s Bentley account (in the event you need to contact support or download the Limcon software), try the following information or ask Sam:\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED",
+          "score": 1.0,
+          "start_index": 170,
+          "end_index": 176,
+          "citation": "(Manual page 170-176)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S12-SS01-I001",
+          "title": "Fillet Sizing",
+          "summary": "1/4 inch fillet weld is the typical default; must not exceed minimum face thickness and minimum size must be checked against the referenced table.",
+          "text_excerpt": "1/4 inch fillet weld is the typical default; must not exceed minimum face thickness and minimum size must be checked against the referenced table.\n1/4\" fillet weld is typical and generally should be used unless it doesn't satisfy one of the following criteria:\n - Maximum fillet weld size = minimum thickness of adjoining faces (which would be 3/8\" in this case). \n - Minimum fillet weld size can be determined using the following table.",
+          "score": 0.6667,
+          "start_index": 12,
+          "end_index": 12,
+          "citation": "(Checklist sheet 12)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0063",
+          "title": "4. Wood Design Manual",
+          "summary": "The text describes the Wood Design Manual as a crucial resource for wood design, particularly for irregular beam sizes, built-up columns, large columns, and lag screws. It highlights a key difference in how built-up columns are calculated compared to Excel programs, specifically regarding the assumption of bracing. The manual's application in determining lag screw requirements is detailed, emphasizing the need to calculate resistance, select appropriate screw sizes and embedment depths, and use the lowest resistance for conservatism. An example of lagging a ledger board is provided, and the file path for the 2020 manual is given.",
+          "text_excerpt": "## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood ",
+          "score": 0.6667,
+          "start_index": 134,
+          "end_index": 135,
+          "citation": "(Manual page 134-135)",
+          "metadata": {}
+        },
+        {
+          "source_index": "training_manual_tree",
+          "node_id": "0001",
+          "title": "1. Table of Contents",
+          "summary": "This document provides a comprehensive table of contents covering a wide range of topics related to building design and project management. It includes sections on getting started, administration, network tours, project management databases, beam classification (steel and wooden), key terms, building codes, design concepts, markups, and the use of Excel programs for calculations like live/dead loads, tributary width, and beam design. Specific design procedures are detailed for stud barns, post barns, pavilions, industrial programs (shop drawings, ladders, stairs, handrails, connections), RISA-3D, RAM Connection, beam hangers, TJI joists, AutoCAD, floating slabs, truss reviews, collar ties, rafters, chicken barn conversions, and helical piles. It also mentions WoodWorks, additional helpful tips, DC racking reports, a Wood Design Manual, and appendices with example projects, common markups, and tutorials for old barn and Limcon programs.",
+          "text_excerpt": "## 1. Table of Contents\n\n2. Introduction ... 3\n3. Getting Started ... 3\n3.1. Administration ... 3\n3.2. Network Tour ... 5\n3.2.1. VPN Instructions ... 7\n3.3. Project Management Database ... 10\n3.3.1. Introduction to Harmani ... 10\n3.3.2. Creating a Project ... 10\n3.3.3. Adding Tasks ... 13\n3.3.4. Project Reports ... 13\n3.4. Basic Information ... 14\n3.5. Beam Classification ... 14\n3.5.1. Steel Beams ... 14\n3.5.2. Wooden Beams ... 18\n3.6. Key Terms ... 18\n3.7. Ontario Building Code ... 22\n3.8. Design Concepts ... 23\n3.9. Producing Markups ... 24\n3.10. Example Projects ... 27\n3.11. Getting Markups Back from Clients ... 27\n3.12. Using Excel Programs ... 29\n3.12.1. Background Information ... 29\n3.",
+          "score": 0.6667,
+          "start_index": 2,
+          "end_index": 4,
+          "citation": "(Manual page 2-4)",
+          "metadata": {}
+        }
+      ],
+      "merged_context": "[training_manual_tree] 8. Appendix D – Old Limcon Tutorial (Manual page 170-176)\n## 8. Appendix D – Old Limcon Tutorial\n\n170 | Page\n\nLimcon (Use RAM Connection Instead)\n\nLimcon Account (Created: July 13, 2021):\n\n[REDACTED]\n\n[REDACTED]\n\nNOTE: Only 2 people can use Limcon within the same 10-minute period, due to licensing. To ensure this occurs, always use the Limcon shortcut found on your desktop. Whenever opening a Limcon file, you must first open Limcon using the desktop shortcut, then open the file from within Limcon using \"File&gt;Open...\"\n\nLimcon is supplied by Bentley. To log onto Brian’s Bentley account (in the event you need to contact support or download the Limcon software), try the following information or ask Sam:\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED]\n\n[REDACTED\n\n[review_checklist] Fillet Sizing (Checklist sheet 12)\n1/4 inch fillet weld is the typical default; must not exceed minimum face thickness and minimum size must be checked against the referenced table.\n1/4\" fillet weld is typical and generally should be used unless it doesn't satisfy one of the following criteria:\n - Maximum fillet weld size = minimum thickness of adjoining faces (which would be 3/8\" in this case). \n - Minimum fillet weld size can be determined using the following table.\n\n[training_manual_tree] 4. Wood Design Manual (Manual page 134-135)\n## 4. Wood Design Manual\n\nThe Wood Design Manual will be a very useful resource throughout the term when working with wood design. The manual was briefly discussed in the beam design program and how to use both the excel program and the wood design manual together. The book is mostly used for irregular beam sizes, built up wood columns, large wood columns and lag screws. One major difference to note between the wood design built up columns and the excel program spreadsheet is that the unsupported length which is normally inputted into the program as 2' (2\" o.c. for strapping on barn walls) assumes that the built-up column is braced like a wall which gives the column extra strength. The Wood \n\n[training_manual_tree] 1. Table of Contents (Manual page 2-4)\n## 1. Table of Contents\n\n2. Introduction ... 3\n3. Getting Started ... 3\n3.1. Administration ... 3\n3.2. Network Tour ... 5\n3.2.1. VPN Instructions ... 7\n3.3. Project Management Database ... 10\n3.3.1. Introduction to Harmani ... 10\n3.3.2. Creating a Project ... 10\n3.3.3. Adding Tasks ... 13\n3.3.4. Project Reports ... 13\n3.4. Basic Information ... 14\n3.5. Beam Classification ... 14\n3.5.1. Steel Beams ... 14\n3.5.2. Wooden Beams ... 18\n3.6. Key Terms ... 18\n3.7. Ontario Building Code ... 22\n3.8. Design Concepts ... 23\n3.9. Producing Markups ... 24\n3.10. Example Projects ... 27\n3.11. Getting Markups Back from Clients ... 27\n3.12. Using Excel Programs ... 29\n3.12.1. Background Information ... 29\n3."
+    },
+    {
+      "key_item_id": "key_006",
+      "key_item_text": "Fill and compaction to be confirmed by geotechnical engineer",
+      "hits": [
+        {
+          "source_index": "review_checklist",
+          "node_id": "S01-SS02-I001",
+          "title": "Loads",
+          "summary": "Standard load values for hay and tractors used in agricultural building design.",
+          "text_excerpt": "Standard load values for hay and tractors used in agricultural building design.\nHay - 10 psf per ft height of hay\nTractors - 7 kPa or min. 23 kN per wheel",
+          "score": 0.4082,
+          "start_index": 1,
+          "end_index": 1,
+          "citation": "(Checklist sheet 1)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S02-SS01-I001",
+          "title": "Wall Removal Inquiry Email Template",
+          "summary": "Email template for responding to wall removal requests, outlining site visit fee, letter vs. drawing options, timeline, and hurry fee.",
+          "text_excerpt": "Email template for responding to wall removal requests, outlining site visit fee, letter vs. drawing options, timeline, and hurry fee.\nI'm one of the Engineers in training with Waddell Engineering. I have availability to go over and review your basement main support beam. I am typically free Wednesdays-Fridays.\n\nThe initial site visit for measurements and evaluation will be $350 + HST.\nDepending on the complexity of the project, we can either write up a letter with the structural work to be done (approx. $350 + HST) or provide a drawing (approx. $1,150.00 - $1,650.00 + HST).\n\nOur typical timeline is 2 weeks but should this require urgent attention, we can apply a hurry fee of $400 + HST.\n\nLe",
+          "score": 0.4082,
+          "start_index": 2,
+          "end_index": 2,
+          "citation": "(Checklist sheet 2)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S02-SS02-I001",
+          "title": "Typical Engineering + Drafting Quote",
+          "summary": "Full quote text for engineering markup and drafting services, with timelines, HST notice, scope caveats, and loft framing assumptions.",
+          "text_excerpt": "Full quote text for engineering markup and drafting services, with timelines, HST notice, scope caveats, and loft framing assumptions.\nEngineering:\n$1,500.00 plus hst for Engineering markups on your drawings. \n2 week return for markups \n\nDrafting \n$2,500.00 (stamped drawings for permit including site plan - does not include zoning / permit approval coordination).\nAll amounts are plus HST. Quote subject to change if project scope increases or if considerable changes are made to the original design.\nQuote does not include city required permit fees (to be paid by owner).\nQuote assuming any loft required will be provided with loft trusses, stick framing of loft to be additional engineering at ti",
+          "score": 0.4082,
+          "start_index": 2,
+          "end_index": 2,
+          "citation": "(Checklist sheet 2)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S03-SS01-I001",
+          "title": "Loading",
+          "summary": "Ensure proper notes format is used and all design loads are mentioned in drawings.",
+          "text_excerpt": "Ensure proper notes format is used and all design loads are mentioned in drawings.\nMake sure proper notes format is used (farm vs commercial vs residential)\nMake sure all different design loads are mentioned",
+          "score": 0.4082,
+          "start_index": 3,
+          "end_index": 3,
+          "citation": "(Checklist sheet 3)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S03-SS01-I002",
+          "title": "Do the drawings show travel distance and exit signs/lights?",
+          "summary": "Checklist prompt to verify drawings include travel distance and exit sign/light annotations.",
+          "text_excerpt": "Checklist prompt to verify drawings include travel distance and exit sign/light annotations.\nDo the drawigs show travel distance and exit signs/lights?",
+          "score": 0.4082,
+          "start_index": 3,
+          "end_index": 3,
+          "citation": "(Checklist sheet 3)",
+          "metadata": {}
+        },
+        {
+          "source_index": "review_checklist",
+          "node_id": "S03-SS01-I005",
+          "title": "Asked to spec only a couple members",
+          "summary": "When only certain members are spec'd, mark them with a red star and add a note to the page.",
+          "text_excerpt": "When only certain members are spec'd, mark them with a red star and add a note to the page.\nmark spec'd members with red star & add this on page:",
+          "score": 0.4082,
+          "start_index": 3,
+          "end_index": 3,
+          "citation": "(Checklist sheet 3)",
+          "metadata": {}
+        }
+      ],
+      "merged_context": "[review_checklist] Loads (Checklist sheet 1)\nStandard load values for hay and tractors used in agricultural building design.\nHay - 10 psf per ft height of hay\nTractors - 7 kPa or min. 23 kN per wheel\n\n[review_checklist] Wall Removal Inquiry Email Template (Checklist sheet 2)\nEmail template for responding to wall removal requests, outlining site visit fee, letter vs. drawing options, timeline, and hurry fee.\nI'm one of the Engineers in training with Waddell Engineering. I have availability to go over and review your basement main support beam. I am typically free Wednesdays-Fridays.\n\nThe initial site visit for measurements and evaluation will be $350 + HST.\nDepending on the complexity of the project, we can either write up a letter with the structural work to be done (approx. $350 + HST) or provide a drawing (approx. $1,150.00 - $1,650.00 + HST).\n\nOur typical timeline is 2 weeks but should this require urgent attention, we can apply a hurry fee of $400 + HST.\n\nLe\n\n[review_checklist] Typical Engineering + Drafting Quote (Checklist sheet 2)\nFull quote text for engineering markup and drafting services, with timelines, HST notice, scope caveats, and loft framing assumptions.\nEngineering:\n$1,500.00 plus hst for Engineering markups on your drawings. \n2 week return for markups \n\nDrafting \n$2,500.00 (stamped drawings for permit including site plan - does not include zoning / permit approval coordination).\nAll amounts are plus HST. Quote subject to change if project scope increases or if considerable changes are made to the original design.\nQuote does not include city required permit fees (to be paid by owner).\nQuote assuming any loft required will be provided with loft trusses, stick framing of loft to be additional engineering at ti\n\n[review_checklist] Loading (Checklist sheet 3)\nEnsure proper notes format is used and all design loads are mentioned in drawings.\nMake sure proper notes format is used (farm vs commercial vs residential)\nMake sure all different design loads are mentioned\n\n[review_checklist] Do the drawings show travel distance and exit signs/lights? (Checklist sheet 3)\nChecklist prompt to verify drawings include travel distance and exit sign/light annotations.\nDo the drawigs show travel distance and exit signs/lights?\n\n[review_checklist] Asked to spec only a couple members (Checklist sheet 3)\nWhen only certain members are spec'd, mark them with a red star and add a note to the page.\nmark spec'd members with red star & add this on page:"
+    }
+  ]
+}

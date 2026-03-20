@@ -1,0 +1,1275 @@
+{
+  "workbook": "Review_Checklist__For_Co-ops_.xlsx",
+  "description": "A structural engineering review checklist used by co-op students and engineers at Waddell Engineering. Covers project notes, job quoting, code requirements, and detailed technical markup standards for structural elements including foundations, roofs, walls, lateral systems, and specialty reviews.",
+  "sheets": [
+    {
+      "sheet_name": "Harmani + Gen Project Notes",
+      "summary": "Client-specific project notes and general load references for two main clients (Harmani/Phil Ruhlman and Gaspar Group), plus general notes on agricultural loading (hay and tractor loads).",
+      "subsections": [
+        {
+          "subsection_name": "Harmani",
+          "summary": "Notes for Harmani-related projects, specifically Phil Ruhlman and Gaspar Group clients, with markup and formatting guidance.",
+          "items": [
+            {
+              "item": "Phil Ruhlman",
+              "summary": "Special formatting instruction for Phil Ruhlman's detailed farm projects.",
+              "notes_verbatim": "For Phil Ruhlman project, if \"detailed farm\", enter as below:"
+            },
+            {
+              "item": "Gaspar Group",
+              "summary": "Drawing formatting rule: do not add asterisks to Gaspar Group drawings.",
+              "notes_verbatim": "Don't add astrisks to Gaspar Group drawings"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Gen Notes",
+          "summary": "General loading reference values for agricultural structures, specifically hay and tractor loads.",
+          "items": [
+            {
+              "item": "Loads",
+              "summary": "Standard load values for hay and tractors used in agricultural building design.",
+              "notes_verbatim": "Hay - 10 psf per ft height of hay\nTractors - 7 kPa or min. 23 kN per wheel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Job Quoting",
+      "summary": "Pre-written email templates and standard fee structures for quoting wall removal projects and typical co-op/engineering projects, including pricing tiers, timelines, hurry fees, and scope disclaimers.",
+      "subsections": [
+        {
+          "subsection_name": "Wall removal",
+          "summary": "Standard initial email response template for wall removal / basement beam review inquiries, including pricing, timeline, and service description.",
+          "items": [
+            {
+              "item": "Wall Removal Inquiry Email Template",
+              "summary": "Email template for responding to wall removal requests, outlining site visit fee, letter vs. drawing options, timeline, and hurry fee.",
+              "notes_verbatim": "I'm one of the Engineers in training with Waddell Engineering. I have availability to go over and review your basement main support beam. I am typically free Wednesdays-Fridays.\n\nThe initial site visit for measurements and evaluation will be $350 + HST.\nDepending on the complexity of the project, we can either write up a letter with the structural work to be done (approx. $350 + HST) or provide a drawing (approx. $1,150.00 - $1,650.00 + HST).\n\nOur typical timeline is 2 weeks but should this require urgent attention, we can apply a hurry fee of $400 + HST.\n\nLet me know if this works for you,"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Typ.",
+          "summary": "Standard fee breakdown for typical co-op engineering and drafting projects, including engineering markups, stamped drawings, timeline, exclusions, and assumptions.",
+          "items": [
+            {
+              "item": "Typical Engineering + Drafting Quote",
+              "summary": "Full quote text for engineering markup and drafting services, with timelines, HST notice, scope caveats, and loft framing assumptions.",
+              "notes_verbatim": "Engineering:\n$1,500.00 plus hst for Engineering markups on your drawings. \n2 week return for markups \n\nDrafting \n$2,500.00 (stamped drawings for permit including site plan - does not include zoning / permit approval coordination).\nAll amounts are plus HST. Quote subject to change if project scope increases or if considerable changes are made to the original design.\nQuote does not include city required permit fees (to be paid by owner).\nQuote assuming any loft required will be provided with loft trusses, stick framing of loft to be additional engineering at time and material rate of $100/hr.\nOur current timeline for drafting work is about 6-8 weeks for drawings, let us know and we can get you into our drafting queue!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "General Code Notes",
+      "summary": "General OBC code compliance checklist items applicable across commercial, farm, and residential projects. Covers loading notes, exit/travel distances, door sizing, hay weight, masonry ratios, and low-occupancy building thresholds.",
+      "subsections": [
+        {
+          "subsection_name": "Commercial",
+          "summary": "Checklist items and verbatim markup notes for commercial projects including loading notes format, exit signs, OBC attachments, door sizing, travel distances, and building ratio thresholds.",
+          "items": [
+            {
+              "item": "Loading",
+              "summary": "Ensure proper notes format is used and all design loads are mentioned in drawings.",
+              "notes_verbatim": "Make sure proper notes format is used (farm vs commercial vs residential)\nMake sure all different design loads are mentioned"
+            },
+            {
+              "item": "Do the drawings show travel distance and exit signs/lights?",
+              "summary": "Checklist prompt to verify drawings include travel distance and exit sign/light annotations.",
+              "notes_verbatim": "Do the drawigs show travel distance and exit signs/lights?"
+            },
+            {
+              "item": "Notes",
+              "summary": "For small projects such as wall removal renovations, attach OBC Part 9 General notes.",
+              "notes_verbatim": "If a small project (Such as wall removal renos) attach OBC Part 9 General "
+            },
+            {
+              "item": "Loads",
+              "summary": "If loads are not included in the PDF, add a loading markup.",
+              "notes_verbatim": "If loads are not included in PDF, add loading markup"
+            },
+            {
+              "item": "Asked to spec only a couple members",
+              "summary": "When only certain members are spec'd, mark them with a red star and add a note to the page.",
+              "notes_verbatim": "mark spec'd members with red star & add this on page:"
+            },
+            {
+              "item": "Staircase notes",
+              "summary": "Standard staircase and guards note referencing OBC.",
+              "notes_verbatim": "STAIRS AND GUARDS AS PER OBC"
+            },
+            {
+              "item": "If doors are exact measure (i.e. 54\"x__)",
+              "summary": "When door dimensions are exact, widen openings by 3 inches to allow for door frame.",
+              "notes_verbatim": "MAKE OPENINGS 3\" WIDER TO ALLOW FOR DOOR FRAME"
+            },
+            {
+              "item": "Exit Distances",
+              "summary": "OBC Part 9 exit distance rules: 200 sqm max room area served by one exit, 25m max travel distance. Flag large single-exit buildings to drafters.",
+              "notes_verbatim": "For a Part 9 (non-farm building with area less than 600 sqm building area) the maximum area of a room or space to be served by one exit is 200 sqm and maximum travel distance of 25m. If any plans show only one exit and seem like a fairly large building, flag as a question to drafters."
+            },
+            {
+              "item": "Hay Weight",
+              "summary": "Standard hay weight load value for design.",
+              "notes_verbatim": "10 psf per height of hay"
+            },
+            {
+              "item": "Masonry Building Ratios",
+              "summary": "Checklist prompt for reviewing masonry building ratios.",
+              "notes_verbatim": "Masonry Building Ratios"
+            },
+            {
+              "item": "Low Human Occupancy",
+              "summary": "Checklist prompt for low human occupancy classification.",
+              "notes_verbatim": "Low Human Occupancy"
+            },
+            {
+              "item": "A residential shop/garage to be able to be part 9",
+              "summary": "Criteria for a residential shop/garage to qualify as OBC Part 9: max 600 sqm and no member span greater than 12m.",
+              "notes_verbatim": "600sqm and as long as the no member span is greater than 12m"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Foundation",
+      "summary": "Comprehensive foundation review checklist covering foundation walls, sandwich walls, floating slabs, footings, slabs, suspended slabs, piers, insulation, and renovation conditions. Contains verbatim structural markup notes for each scenario.",
+      "subsections": [
+        {
+          "subsection_name": "FOUNDATION WALL",
+          "summary": "Markup notes for cast-in-place foundation walls including top rebar, grade slopes, door openings, short wall segments, wall-to-footing dowels, rebar under moment frames, rebar spacing, basement dampproofing, and unsupported wall checks.",
+          "items": [
+            {
+              "item": "Double 15M @ Top",
+              "summary": "Double 15M at top is only required when anchors come into the top of the wall; single 15M is adequate for concrete-to-concrete connections.",
+              "notes_verbatim": "Double 15M @ Top only required if anchors are coming into the top of the wall\nSingle 15M @ Top is adequate if connection is concrete to concrete"
+            },
+            {
+              "item": "Slope Grade",
+              "summary": "Minimum 2% slope grade required for foundation walls and any insulation present.",
+              "notes_verbatim": "Same for insulation if present:\n2% MIN"
+            },
+            {
+              "item": "At opening locations",
+              "summary": "Wall treatment at door/opening locations for both concrete slab and gravel/dirt floor conditions.",
+              "notes_verbatim": "For cases with a concrete slab:\n\nDROP WALL AT DOOR LOCATIONS\nTO 6\" BELOW FINISHED FLOOR. POUR FLOOR OVER.\n(TYP OF ALL OPENINGS)\n\nFor cases with gravel/dirt floor (OPTIONAL):"
+            },
+            {
+              "item": "If wall segment between openings is less than 4'-0\"",
+              "summary": "Short wall segments under 4 ft between openings require 4-15M vertical rebar unless a perpendicular wall is present.",
+              "notes_verbatim": "4-15M VERT.                      (Unless perpendicular wall feeds into sidewall segment.)"
+            },
+            {
+              "item": "Wall to footing connection",
+              "summary": "Dowel and shear key requirements for wall-to-footing connections, varying by height of wall relative to slab.",
+              "notes_verbatim": "For walls no higher than slab:\nCONT. SHEAR KEY OR 10M DOWELS @24\" (TYP. U.N.O.)\n\nFor walls higher than slab but less than 4'-0\":\n15M x 24\" DOWEL @ 48\" o.c. w/ 6\" EMBEDMENT INTO FOOTING\n\nFor walls higher than 4'-0\":\n15M x 24\" DOWEL @ 36\" o.c. w/ 6\" EMBEDMENT INTO FOOTING"
+            },
+            {
+              "item": "Under Moment Frames",
+              "summary": "Foundation walls under moment frames require 4-15M vertical rebar.",
+              "notes_verbatim": "4-15M VERT."
+            },
+            {
+              "item": "Rebar",
+              "summary": "Standard rebar cover and spacing for agricultural and commercial foundation walls.",
+              "notes_verbatim": "Always to be 2\" from top/bottom of wall\nVert (Ag.) - 48\" o.c.\nVert (Commercial) - 24\" o.c."
+            },
+            {
+              "item": "Basement FDN Wall",
+              "summary": "Standard verbatim markup for basement foundation wall waterproofing and drainage.",
+              "notes_verbatim": "APPLY DAMPFROOFING AS OBC\n4\" DIA. WEEPING TILE WITH SAND SPLEEN\n6\" CRUSHED CLEAR STRONE\nCONNECT TO DRAIN"
+            },
+            {
+              "item": "Unsupported Foundation Wall Check",
+              "summary": "Wall is considered unsupported if total opening length divided by total wall length exceeds 25%.",
+              "notes_verbatim": "If total length of openings / total length of wall > 25%, wall is considered unsupported"
+            }
+          ]
+        },
+        {
+          "subsection_name": "SANDWICH WALL",
+          "summary": "Notes on insulation placement in sandwich walls relative to openings and grade height.",
+          "items": [
+            {
+              "item": "Insulation note",
+              "summary": "Rigid insulation must be kept back from all openings in sandwich walls, with distance depending on how high the concrete wall extends above grade.",
+              "notes_verbatim": "KEEP RIGID INSULATION BACK 24\" (TYP) ALL OPENINGS IN SANDWICH WALL \n(ONLY IF CONCRETE WALL COMES UP PAST 2'-0\" ABOVE GRADE. OTHERWISE, KEEP 12\" BACK)"
+            }
+          ]
+        },
+        {
+          "subsection_name": "FLOATING SLABS",
+          "summary": "Checklist and markup notes for floating slabs including thickened edges, convex corners, radiant heating, insulation, reinforcement, utility pipes, max point loads, max span, and granular base specifications.",
+          "items": [
+            {
+              "item": "WHEN YOU NEED THICKENED EDGE",
+              "summary": "Thickened edge is required when a vehicle will be driving onto the slab.",
+              "notes_verbatim": "If a vehicle will be driving onto the slab"
+            },
+            {
+              "item": "Convex corners for commercial projects",
+              "summary": "Verbatim markup for convex corner reinforcement on floating slabs.",
+              "notes_verbatim": "2-15M 3'-0\" LONG (TYP. FOR FLOATING SLABS)"
+            },
+            {
+              "item": "Radiant Floor Heating Comment",
+              "summary": "Use client's terminology for radiant/in-floor heating and specify minimum compressive strength.",
+              "notes_verbatim": "This goes by different names so just refer to it by what the client calls it (italicized)\nINFLOOR HYDRONIC HEATING (BY OTHERS)\nMIN. COMPRESSIVE STRENGTH OF 30 psi"
+            },
+            {
+              "item": "Insulation",
+              "summary": "Standard insulation and vapour barrier markup for floating slabs.",
+              "notes_verbatim": "6mil POLY VAPOUR BARRIER\n2\" (R-10) OF EXTRUDED POLYSTYRENE.\nMIN. COMPRESSIVE STRENGTH 30 psi"
+            },
+            {
+              "item": "Insulation on outside",
+              "summary": "Option for limited clearance: two layers of 2-inch insulation extending 2'-0\" horizontally.",
+              "notes_verbatim": "OPTION FOR IF LACK OF CLEARANCE: 2 LAYERS 2\" INSULATION 2'-0\" HORIZONTALLY"
+            },
+            {
+              "item": "Slope Grade",
+              "summary": "Minimum 2% slope grade for floating slabs and any insulation present.",
+              "notes_verbatim": "Same for insulation if present:\n2% MIN"
+            },
+            {
+              "item": "Reinforcement",
+              "summary": "Standard slab reinforcement options and note that WWM is not structural.",
+              "notes_verbatim": "6\"x6\"x6/6 WWM OR 16\"x16\" 10M GRID OR FIBER MESH AT CENTRE OF SLAB\nNOTE: WWM is not used for structural purposes (1-way or 2-way slabs)"
+            },
+            {
+              "item": "Utility Pipes Near Slab (Uninsulated)",
+              "summary": "Utility lines near uninsulated slabs require slip joints.",
+              "notes_verbatim": "Utility lines require slip joints"
+            },
+            {
+              "item": "Max PL @ edge",
+              "summary": "Maximum point load at slab edge.",
+              "notes_verbatim": "4,000 lbs"
+            },
+            {
+              "item": "Max PL not @ edge",
+              "summary": "Maximum point load not at slab edge.",
+              "notes_verbatim": "8,000 lbs"
+            },
+            {
+              "item": "Max Span",
+              "summary": "Maximum span for floating slab.",
+              "notes_verbatim": "45'-0\""
+            },
+            {
+              "item": "Granular Base",
+              "summary": "Granular A is equivalent to clear stone.",
+              "notes_verbatim": "Granular 'A' = Clear Stone"
+            }
+          ]
+        },
+        {
+          "subsection_name": "FOOTINGS",
+          "summary": "Footing design references including sonotube sizing, bigfoot minimums, helical pile load format, post barn footing details, and bedrock anchoring.",
+          "items": [
+            {
+              "item": "SONOTUBE",
+              "summary": "If footing underneath, size slightly larger than column; otherwise use 0-Beam Design program.",
+              "notes_verbatim": "If there is a footing underneath, size slightly larger than column. Otherwise, refer to 0-Beam Design program"
+            },
+            {
+              "item": "Bigfoot",
+              "summary": "Bigfoot footing forms are not available smaller than 20 inches.",
+              "notes_verbatim": "They don't make bigfoots smaller than 20\""
+            },
+            {
+              "item": "Helical Pile Load Format",
+              "summary": "Verbatim format for reporting unfactored helical pile loads.",
+              "notes_verbatim": "HELICAL LOADS (UNFACTORED)\nLIVE = \nDEAD = \nLATERAL = "
+            },
+            {
+              "item": "Standard Post Barn Footing",
+              "summary": "Use uplift scabs per design; only use post brackets if there is a frost wall.",
+              "notes_verbatim": "Uplift scabs (Design: Cell D374)\n\nOnly use post brackets if there is a frost wall"
+            },
+            {
+              "item": "Bedrock",
+              "summary": "Verbatim markup for drilling and epoxying bars into bedrock.",
+              "notes_verbatim": "DRILL AND EPOXY VERTICAL BARS INTO BEDROCK BELOW W/ 8\" EMBED. ADHERE W/ HILTI HY-200 EPOXY\nCLEAR ALL ORGANIC MATERIAL PRIOR TO POURING PIER\nHYDRAULIC GROUT AROUND JOINT"
+            }
+          ]
+        },
+        {
+          "subsection_name": "SLABS",
+          "summary": "Standard slab thickness and concrete strength specifications by building type.",
+          "items": [
+            {
+              "item": "Thickness",
+              "summary": "Slab thickness varies by building type: 6\" commercial, 5\" farm, 4\" chicken barns.",
+              "notes_verbatim": "6\" for commercial\n5\" for Farm\n4\" for chicken barns"
+            },
+            {
+              "item": "Strengths",
+              "summary": "Typical concrete strength is 32 MPa; chicken barns use 25 MPa.",
+              "notes_verbatim": "Typically - 32 Mpa\nChicken Barns - 25 Mpa"
+            }
+          ]
+        },
+        {
+          "subsection_name": "SUSPENDED SLABS",
+          "summary": "Construction notes for one-way suspended slabs and steel beam slab support, including full verbatim markup notes.",
+          "items": [
+            {
+              "item": "Suspended One-Way Slab",
+              "summary": "Full verbatim construction markup for suspended one-way concrete floor slabs including reinforcement, cover, slope, and corner details.",
+              "notes_verbatim": "SUSPENDED SLAB CONSTRUCTION\n___\" THICK UNSUPORTED CONCRETE FLOOR\n32 Mpa POURED CONCRETE + 5-8% AIR ENTRAINMENT\n__M @ __\" o.c. (B.L.U.)\n__M @ __\" o.c. (B.L.L.) (LOWER LAYER TO RUN AS SHOWN ON PLAN WITH ARROWS)\nPROVIDE 1-1/2\" CONCRETE FROM BOTTOM OF SLAB TO 1ST LAYER OF REBAR\nSLOPE FLOOR AS REQ'D\nTOP REINFORCEMENT OPTIONAL FOR CRACK CONTROL:\n6x6x6/6 WWM 1.5\" COVER FROM TOP OF SLAB\n\n4'-0\" x 4'-0\" TOP LAYER REBAR GRID (TYPICAL EACH CONCAVE CORNER OF SLAB)\n10M @ 8\" o.c. EACH WAY C/W 2\" COVER\n\n2-15M 3'-0\" LONG (TYP. EACH CONVEX CORNER)"
+            },
+            {
+              "item": "Steel Beam Slab Support",
+              "summary": "Verbatim markup for steel beam supporting a suspended slab, including beam pocket, rebar over beam, and anchor/stub requirements.",
+              "notes_verbatim": "W_x__ C/W 4\" BEARING EACH END                         ----> If into concrete wall\n15M x 9'-0\" LONG @ 24\" o.c. (T.U.L.) CENTRED OVER STEEL BEAM\n1/2\" ANCHOR BOLTS @ 24\" o.c. THROUGH STEEL BEAM FLANGE INTO SLAB OR 15M 3\" STUB WELDED TO TOP FLANGE @ 24\" o.c."
+            },
+            {
+              "item": "Slab Perimeter",
+              "summary": "Verbatim markup for perimeter reinforcement of suspended slabs.",
+              "notes_verbatim": "15M x 24\" x 24\" BENT BARS @ 24\" o.c.\nENTIRE SLAB PERIMETER TO WALL\n(TYP.)"
+            }
+          ]
+        },
+        {
+          "subsection_name": "PIER",
+          "summary": "Pier design notes including tie requirements and base plate bolt/rebar clearance considerations.",
+          "items": [
+            {
+              "item": "Ties",
+              "summary": "Ties are not required for small porch piers; typically only used for long spans with steel beams or piers extending above grade.",
+              "notes_verbatim": "Don't add for small porch piers. Usually only for long spans with a steel beam or if the pier extends above grade a fair amount."
+            },
+            {
+              "item": "Base Plate Bolts & Rebar Considerations",
+              "summary": "Minimum 4 to 6 inch offset from bolt centerline to outside face of pier to allow rebar cage to fit.",
+              "notes_verbatim": "4\"-6\" offset from centerline of bolts to outside face of pier is the minimum to provide adequate room for the bolts to fit within the pier reinforcing cage"
+            }
+          ]
+        },
+        {
+          "subsection_name": "INSULATION",
+          "summary": "Notes on footing insulation placement to prevent frost penetration.",
+          "items": [
+            {
+              "item": "Placement",
+              "summary": "Insulation should be placed on top of footing so frost cannot travel through concrete into soil.",
+              "notes_verbatim": "Should be on top of footing otherwise frost can go through the concrete into the soil"
+            }
+          ]
+        },
+        {
+          "subsection_name": "RENOVATION",
+          "summary": "Verbatim structural markup notes for connecting new foundation elements to existing structures, including walls, corners, ledgers, slabs, underpinning, and bedrock.",
+          "items": [
+            {
+              "item": "New Foundation Wall To Existing",
+              "summary": "Epoxy dowel requirements for connecting new concrete foundation walls to existing footings and walls, with separate residential and general versions.",
+              "notes_verbatim": "PROVIDE (2) 15M EPOXIED DOWELS x24\" lg. w/ 6\" EMBED. INTO EXISTING FOOTING & PROVIDE 10M EPOXIED DOWELS x 24\" lg. @ 16\" o.c. VERTICALLY W/ 6\" EMBEDMENT INTO EXISTING FOUNDATION WALL (TYP.)\n\nResidential:\nDOWEL INTO EXIST. FOUNDATION W/ 12\" LONG 15M REBAR DOWELS @ 12\" o.c. W/ MIN 4\" EMBEDMENT INTO EXISTING AND FASTEN W/ HILTI HIT-HY 200 EPOXY.\nPROVIDE 4\" CLASS III WATERSTOP @ CONNECTION TO EXISTING FOUNDATION"
+            },
+            {
+              "item": "New Foundation Wall To Existing (Corners)",
+              "summary": "Epoxy dowel markup for connecting new foundation walls at corners to existing footings and walls.",
+              "notes_verbatim": "PROVIDE 15M X 18\" DOWELS @ 24\" O.C.\nINTO EXISTING FOOTING AND WALL. MIN. 4\" EMBED.\nDO NOT UNDERMINE EXISTING FOOTING OR WALL\n(TYP)"
+            },
+            {
+              "item": "Ledger to concrete wall",
+              "summary": "Verbatim markup for anchoring a ledger to a concrete foundation wall.",
+              "notes_verbatim": "1/2\" WEDGE ANCHORS MIN. 4\" EMBED. INTO FOUNDATION WALL @ 16\" o.c."
+            },
+            {
+              "item": "New Slab into Existing",
+              "summary": "Verbatim markup for connecting a new concrete slab to an existing slab.",
+              "notes_verbatim": "PROVIDE 10M EPOXIED DOWELS x24\" lg. @ 24\" o.c. W/ 4\" EMBEDMENT. APPLY BONDING AGENT TO FACE OF SLAB JOINT. (TYP.)"
+            },
+            {
+              "item": "Underpinning",
+              "summary": "Underpinning notes for rubble walls (avoid rebar) and regular walls (epoxy rebar).",
+              "notes_verbatim": "If into rubble wall\n - avoid rebar as drilling into the wall can rattle it and loosen the aggregate more. Consider raising the concrete wall so there is more area to restrain bottom of existing\n\nIf into regular wall\nEPOXY 15M x 12\" LONG @ 16\" o.c. W/ 4\" EMBED"
+            },
+            {
+              "item": "New Foundation Wall Running Parallel to Existing",
+              "summary": "Bonding agent and dowel requirements for new wall poured parallel to an existing wall.",
+              "notes_verbatim": "APPLY BONDING AGENT BETWEEN NEW AND EXISTING WALL AND CLEAN/ROUGHEN EXISTING WALL BEFORE POURING NEW. INSTALL 15M x 18\" DOWELS @ 48\" o.c. ALONG WALL TO LOCK WALLS TOGETHER"
+            },
+            {
+              "item": "Strip Footings To Bedrock",
+              "summary": "Verbatim markup for anchoring strip footings to bedrock including rebar drilling pattern and joint grouting.",
+              "notes_verbatim": "DRILL 1/2\" HOLE INTO BEDROCK\nINSERT 15M REBAR x 12\" LONG\nPLACE 1 HOLE @ 1'-0\" FROM BLDG. CORNERS\nAND 1 HOLE @ 5'-0\" o.c. ALONG LENGTH\n\nJOINT BETWEEN ROCK & CONCRETE\nSLAB TO BE GROUTED w/ WATERPROOF\nHYDRAULIC CEMENT CONT. ALL AROUND"
+            },
+            {
+              "item": "For all",
+              "summary": "Step new footings to match existing footing depth, typical.",
+              "notes_verbatim": "STEP NEW FOOTINGS AS REQ'D TO \nMATCH EXISTING FOOTING DEPTH. \n(TYP.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Roof & Floor",
+      "summary": "Review checklist and verbatim markup notes for roof and floor structural elements. Covers truss systems for stud walls, post walls, and lean-tos; renovation connections; floor dead loads, blocking, and joist sistering. Includes definitions, cladding specs, and firestop requirements.",
+      "subsections": [
+        {
+          "subsection_name": "Definitions & General",
+          "summary": "Definitions for roof joists vs. rafters, steel cladding gauge standards by building type, gable lintel caution, and miscellaneous roof framing notes.",
+          "items": [
+            {
+              "item": "Definitions",
+              "summary": "Roof joist is for pitches 3/12 or less; rafter is for pitches 4/12 or greater.",
+              "notes_verbatim": "Roof joist - pitch of 3/12 or less\nRafters - pitch of 4/12 or greater"
+            },
+            {
+              "item": "Steel Cladding",
+              "summary": "Steel cladding gauge standards for commercial vs. agricultural/residential buildings.",
+              "notes_verbatim": "Commercial:\n- Roof: 26 ga.\n - Wall: 29 ga.\n\nAgrecultural & Residential:\n- Roof: 29 ga.\n - Wall: 29 ga."
+            },
+            {
+              "item": "Gable Lintel",
+              "summary": "Caution: verify end wall/girder truss can resist force of drift-loaded rafters pushing in.",
+              "notes_verbatim": "Be careful that design has the ability of the end wall / girder truss to resist the force of driftloaded rafters pushing in…"
+            },
+            {
+              "item": "Little Points",
+              "summary": "Miscellaneous roof framing notes: hip/ridge sizing, gambrel joist hangers, solar load scenario, and firestop requirements for enclosed roof areas.",
+              "notes_verbatim": "Hip/ridge are usually 1 size larger than the rafters\nFor gambrel trusses, there is a horizontal kick-out so spec a joist hanger on the flat that connects the truss into the floor below.\nFor solar load, use non-slip scenario\nIf there is a ceiling, firestops must be installed throughout the enclosed roof area every 98'-4\".\n         1/2\" OSB SECURED TP TRUSS OR 2x3 FRAMING AS REQ. ALL JOINTS SHALL HAVE CONTINUOUS SUPPORT. NO DIMENSION IN COMPARTMENT SHALL EXCEED 98'-4\" FIRE STOP TO INTERFERE WITH ROOF VENTELATION. PROVIDE ATTIC HATCHES INTO EACH ATTIC PORTION OR PROVIDE 1 ATTIC HATCH AND DOOR IN THE FIRESTOPS."
+            },
+            {
+              "item": "Typ. Farm Roof Construction",
+              "summary": "Standard verbatim markup for typical farm roof and ceiling construction.",
+              "notes_verbatim": "Roof Construction:\n__ ga. METAL CLADDING\n2x4 STRAPPING @ 24\" o.c.\nPRE-ENGINEERED TRUSSES @ 24\" o.c.\n\nCeiling Construction:\nR40 BLOWN INSULATION\nS-6MIL POLY. V.B.\n1x4 STRAPPING @ 24\" o.c.\nCEILING LINER"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Truss (Stud Walls)",
+          "summary": "Checklist items and verbatim markup notes for trusses bearing on stud walls, including x-bracing, bearing notes, gable end fastening, uplift clips, venting, and attic firestop notes for farm and commercial buildings.",
+          "items": [
+            {
+              "item": "Is there continuous 2x6 \"x-brace\" fastened to the top of bottom chord?",
+              "summary": "Add x-brace markup on roof plan and section unless purlins and stitch screws are used; x-bracing always terminates at a truss or bracing wall.",
+              "notes_verbatim": "Add on roof plan & section (Unless they used purlins and stitch screws):\nCONTINUOUS 2X6 \"X-BRACE\" FASTENED TO TOP OF BOTTOM CHORD                  --> no need for xbraces when we're working with 24\" oc trusses and there's a ceiling\n\nIf prefering not to use x-bracing, add purlin and stitch screw markup (cell: E202)\n\nAdd on section:\nINSTALL X-BRACES ON ALL TRUSS LATERAL BRACES AS DIRECTED BY ENGINEER UPON REVIEW OF PRE-ENGINEERED ROOF TRUSS SHOP DRAWINGS.           --> X-Bracing always end at a truss or a bracing wall"
+            },
+            {
+              "item": "Joist/Rafter Bearing Note (Same for main roof to lean-to)",
+              "summary": "Verbatim bearing note for rafters between trusses on top plates.",
+              "notes_verbatim": "RAFTERS BEARING ON TOP PLATES B/W TRUSSES FASTENED W/ (3) 3 1/2\" TOE NAILS"
+            },
+            {
+              "item": "Is there a gable note in \"Roof Plan\"?",
+              "summary": "Verbatim gable end truss fastening options.",
+              "notes_verbatim": "FASTEN GABLE END TRUSS TO TOP PLATE W/ 3 1/2\" NAILS @ 10\" O.C. (TYP. BOTH ENDS)\nOR\nRUN ENDWALL STUDS PAST BOTTOM CHORD OF TRUSS AND FASTEN W/ (3) 3 1/2\" NAILS PER STUD (TYP. BOTH ENDS)"
+            },
+            {
+              "item": "Are there uplift notes?",
+              "summary": "Verbatim uplift clip and double top plate note for wall-truss joint in elevation.",
+              "notes_verbatim": "Add in elevation at wall-truss joint:\nTRUSS UPLIFT CLIPS AS PER TRUSS MANUF. DRAWINGS.\n(TYP. EACH END)\nDOUBLE TOP PLATE, CONT."
+            },
+            {
+              "item": "Venting note?",
+              "summary": "Verbatim ridge venting note per OBC.",
+              "notes_verbatim": "RIDGE VENTS AS PER OBC (BY OTHERS)"
+            },
+            {
+              "item": "Farm Attic",
+              "summary": "Verbatim firestop markup for farm building attics; max compartment dimension 98'-4\".",
+              "notes_verbatim": "PROVIDE ATTIC FIRE STOPS AS SHOWN. 1/2\" OSB SECURED TO TRUSS OR 2x3 FRAMING AS REQUIRED.\n\nALL JOINTS SHALL HAVE CONTINUOUS SUPPORT. NO DIMENSION IN COMPARTMENT SHALL EXCEED 98'-4\". FIRE STOP NOT TO INTERFERE WITH ROOF VENTILATION.\n\nPROVIDE ATTIC HATCHES INTO EACH ATTIC PORTION OR PROVIDE 1 ATTIC HATCH AND DOOR IN THE FIRESTOPS."
+            },
+            {
+              "item": "Commercial Attic",
+              "summary": "Verbatim firestop markup for commercial building attics; max compartment dimension 65'-6\".",
+              "notes_verbatim": "PROVIDE ATTIC FIRE STOPS AS SHOWN. 1/2\" OSB SECURED TO TRUSS OR 2x3 FRAMING AS REQUIRED.\n\nALL JOINTS SHALL HAVE CONTINUOUS SUPPORT. NO DIMENSION IN COMPARTMENT SHALL EXCEED 65'-6\". FIRE STOP NOT TO INTERFERE WITH ROOF VENTILATION.\n\nPROVIDE ATTIC HATCHES INTO EACH ATTIC PORTION OR PROVIDE 1 ATTIC HATCH AND DOOR IN THE FIRESTOPS."
+            }
+          ]
+        },
+        {
+          "subsection_name": "Truss (Post Walls) - Section View",
+          "summary": "Verbatim markup notes for trusses on post walls viewed in section: gable fastening, bracing, ridge venting, and uplift clips.",
+          "items": [
+            {
+              "item": "Gable Note",
+              "summary": "Verbatim gable end truss fastening note for post wall buildings.",
+              "notes_verbatim": "FASTEN GABLE END TRUSS TO POSTS WITH (6) 4\" NAILS (TYP. BOTH ENDS)\nor\nFASTEN GABLE TRUSS TO WALL W/ 3 1/2\" SPIRAL NAILS @ 10\" o.c. (TYP. BOTH ENDS)"
+            },
+            {
+              "item": "Bracing Note",
+              "summary": "Add x-brace markup on roof plan and section for post wall trusses; stitch screw alternative referenced.",
+              "notes_verbatim": "Add on roof plan & section (Unless they used purlins and stitch screws):\nCONTINUOUS 2X6 \"X-BRACE\" FASTENED TO TOP OF BOTTOM CHORD.                  --> no need for xbraces when we're working with 24\" oc trusses and there's a ceiling\n\nIf prefering not to use stitch screws, add purlin and stitch screw markup (cell: E202)\n\nAdd on section:\nINSTALL \"X\" BRACES ON ALL TRUSS LATERALS AS DIRECTED BY ENGINEER UPON REVIEW OF PRE-ENGINEERED ROOF TRUSSES SHOP DRAWINGS            --> X-Bracing always end at a truss or a bracing wall"
+            },
+            {
+              "item": "Ridge Note",
+              "summary": "Verbatim continuous ridge venting note.",
+              "notes_verbatim": "CONTINUOUS RIDGE VENTING PER OBC. INSTALL AS PER MFR SPECIFICATIONS (TYP.)"
+            },
+            {
+              "item": "Uplift Clips Note",
+              "summary": "Verbatim uplift clip note for post wall trusses.",
+              "notes_verbatim": "UPLIFT CLIPS AS PER TRUSS MANUFACTURER REVIEWED BY PROJECT ENGINEER (TYP. BOTH SIDES)"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Truss (Post Walls) - Plan View",
+          "summary": "Bracing note for post wall truss plan view.",
+          "items": [
+            {
+              "item": "Bracing Note",
+              "summary": "Verbatim continuous 2x6 bracing note for plan view of post wall trusses.",
+              "notes_verbatim": "CONTINUOUS 2x6-BRACING FASTENED TO TOP SIDE OF BOTTOM CHORD."
+            }
+          ]
+        },
+        {
+          "subsection_name": "Truss (Lean-To)",
+          "summary": "Bracing note for lean-to truss systems.",
+          "items": [
+            {
+              "item": "Bracing Note",
+              "summary": "Verbatim bracing note for lean-to trusses; not required for flat ceiling/cladding porch areas.",
+              "notes_verbatim": "CONTINUOUS 2x6-BRACING FASTENED TO TOP SIDE OF BOTTOM CHORD.\n(Not required if roof has flat ceiling joists and cladding for porch area)"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Renovations",
+          "summary": "Checklist and markup notes for roof renovation connections to existing structures including snow shadow, parallel/perpendicular truss connections, block wall connections, and same-elevation roof splices.",
+          "items": [
+            {
+              "item": "Is there a step from old to new?",
+              "summary": "Show snow shadow and flag existing trusses for on-site engineer review when there is a step from old to new roof.",
+              "notes_verbatim": "Show snow shadow and add note:\nEXISTING TRUSSES TO BE REVIEWED ON SITE BY ENGINEER FOR ADDITIONAL LOADING"
+            },
+            {
+              "item": "Do new trusses run parallel existing?",
+              "summary": "Verbatim fastening note for first truss connecting to existing gable end.",
+              "notes_verbatim": "FASTEN 1ST TRUSS TO EXISTING GABLE END W/ 3.5\" NAILS @ 10\" o.c. TOP AND BOTTOM CHORDS"
+            },
+            {
+              "item": "Do new trusses run perpendicular existing?",
+              "summary": "Verbatim fastening note for last ceiling joist/roof running perpendicular to existing framing.",
+              "notes_verbatim": "LAST CEILING JOIST AND ROOF FASTENED TO EXISTING FRAMING WITH 3/8\" LAG SCREWS MIN 3\" EMBED @ 16\" o.c"
+            },
+            {
+              "item": "Truss to Existing Block Wall",
+              "summary": "Verbatim anchor note for fastening first truss to side of existing block wall.",
+              "notes_verbatim": "FASTEN 1ST TRUSS TO SIDE OF BLOCK WALL WITH 1/2\" HILTI HIT-HY 70 ANCHORS 4\" EMBED INTO BLOCK WALL. SPACE ANCHORS 24\" o.c. ALONG TOP CHORD AND BOTTOM CHORD OF TRUSS. DO NOT DRILL THROUGH TRUSS PLATES"
+            },
+            {
+              "item": "Roofs at same elevation?",
+              "summary": "Verbatim strapping and splice note for roofs at the same elevation, including fire separation option.",
+              "notes_verbatim": "EXTEND STRAPPING INTO EXISTING ROOF MINIMUM 8'-0\" (STAGGER JOINTS) FASTEN FIRST NEW TRUSS (TOP AND BOTTOM CHORDS) TO GABLE END W/ 3-1/2\" ARDOX NAILS @ 10\" o.c. (TYP)\n\nIf w/ fire separation at joint\nADD LSTA__ TO SPLICE STRAPPING TOGETHER."
+            }
+          ]
+        },
+        {
+          "subsection_name": "Floor",
+          "summary": "Floor design notes including dead load standard, maximum joist spacing, blocking requirements, and joist sistering nailing pattern.",
+          "items": [
+            {
+              "item": "Dead Load",
+              "summary": "Always use 0.57 kPa for floor dead load; conservative enough to cover added electrical/mechanical items.",
+              "notes_verbatim": "Always use 0.57 kPa for floor loading. Although it may be conservative, if they decide to add electrical or mechanical items, we'll be covered."
+            },
+            {
+              "item": "Spacing",
+              "summary": "Maximum 16 inches on-center joist spacing to avoid bouncy plywood/flooring between joists.",
+              "notes_verbatim": "Max 16\" o.c. to avoid bouncey plywood/flooring btwn joists"
+            },
+            {
+              "item": "Blocking",
+              "summary": "Blocking requirements based on joist span length.",
+              "notes_verbatim": "Joists ver 6'-10\" --> Blocking @ Mid-span\nJoists over 13'-8\" --> 2 Rows of blocking"
+            },
+            {
+              "item": "Joist Sistering",
+              "summary": "Verbatim nailing pattern for sistering joists.",
+              "notes_verbatim": "3 1/2\" NAILS @ 2\" o.c. (2\" TO EDGES) ALONG WIDTH OF MEMBER & 12\" o.c. ALONG LENGTH OF MEMBER"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Lintels, Columns, Braces",
+      "summary": "Review checklist and verbatim markup notes for lintels/beams, columns, bracing, ledger boards, and post barn connections. Covers LVL moisture protection, steel beam bearing details, column minimum sizes, pressure treatment ratings, and ledger anchor requirements.",
+      "subsections": [
+        {
+          "subsection_name": "Lintels/Beams",
+          "summary": "Notes and markup for LVL lintels, steel beams, and brick lintels including moisture protection, bearing requirements, bolt counts, class 3 steel, and brick plate welding.",
+          "items": [
+            {
+              "item": "LVL lintels exposed to elements",
+              "summary": "All exterior LVL beams must be wrapped with Blueskin for moisture protection.",
+              "notes_verbatim": "ALL EXTERIOR LVL BEAMS WRAPPED WITH BLUESKIN FOR MOISTURE PROTECTION"
+            },
+            {
+              "item": "Steel Beam To Stud Wall",
+              "summary": "Two anchor plate options for connecting steel beam base plate to foundation at stud wall posts.",
+              "notes_verbatim": "Plate to Foundaton:\nOption 1: (2) 1/2\" ANCHORS AT EACH POST\nOption 2: 1/2\"x5\"x5\" ANGLE FASTEN W/ (1) 1/2\" X 4\" DIA. ANCHOR BOLT & (2) 1/2\" DIA. LAG SCREWS"
+            },
+            {
+              "item": "Steel Beam to Foundation Wall",
+              "summary": "Verbatim beam pocket note for steel beam bearing on foundation wall.",
+              "notes_verbatim": "4\" BEAM POCKET EACH END (TYP.)"
+            },
+            {
+              "item": "Steel Beam to Stud Wall Bolt Req",
+              "summary": "Number of bolts required at stud wall connections based on steel beam size.",
+              "notes_verbatim": "W8-W12 (2 BOLTS)\nW14-W18 (3 BOLTS)\nW20-W24 (4 BOLTS)"
+            },
+            {
+              "item": "Class 3 Steel Beam",
+              "summary": "Verbatim stiffener plate markup for Class 3 steel beams.",
+              "notes_verbatim": "W__x__ W/ 3/8\" STIFFENER PLATES BOTH SIDES OF WEB SPACED 4'-0\" o.c."
+            },
+            {
+              "item": "Brick Lintels",
+              "summary": "Brick lintels are usually angles; if W-beam, weld brick plate per verbatim note.",
+              "notes_verbatim": "Usually an angle (L-Beam)\nIf a W-Beam: WELD 1/2\" BRICK PLATE TO BOTTOM OR TOP OF STEEL BEAM C/W 1/4\" FILLET STITCH WELD 2\" LONG @ 6\" o.c. (Steel supporting brick should also be steel as well. So have steel beams sit on steel or into side of steel)"
+            },
+            {
+              "item": "20-25 ft spans",
+              "summary": "Deflection criteria options for 20-25 ft span beams.",
+              "notes_verbatim": "Either 1/2\", 3/4\" or L/480 TL deflection criteria is adequate"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Columns",
+          "summary": "Notes on minimum HSS column sizes, built-up post design, and pressure treatment ratings for various exposure conditions.",
+          "items": [
+            {
+              "item": "Min HSS",
+              "summary": "Minimum HSS column sizes by building type and exposure.",
+              "notes_verbatim": "Res - HSS3x3x1/4\nCom / Ag - HSS4x4x1/4\nExposed (Possibility for vehicle hitting it) - HSS5x5x1/4"
+            },
+            {
+              "item": "Built up Posts",
+              "summary": "Calculate load on built-up post by counting removed studs and applying half the resultant to each side.",
+              "notes_verbatim": "Find how many studs are removed to make the opening and apply half of the resultant to each side."
+            },
+            {
+              "item": "Pressure Treated (PT) Posts",
+              "summary": "Full verbatim pressure treatment rating table (CSA UC1 through UC4.1) and wood preservative application note.",
+              "notes_verbatim": "P.T. RATING:\nCSA UC1 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS\nCSA UC2 - INDOOR WOOD NOT IN CONTACT W/ GROUND OR FOUNDATIONS BUT EXPOSED TO DAMPNESS\nCSA UC3.1 - OUTDOOR WOOD NOT IN CONTACT TO THE GROUND BUT PROTECTED AGAINST EFFECTS OF WEATHER\nCSA UC3.2 - OUTDOOR WOOD NOT IN CONTACT W/ GROUND OR FRESHWATER BUT EXPOSED TO THE EFFECTS OF WEATHER\nCSA UC4.1 - WOOD IN CONTACT WITH THE GROUND OR FRESHWATER, SUBJECT TO SIGNIFICANT SALT WATER SPLASH, OR USED IN ABOVE-GROUND CRITICAL SITUATIONS FAVOURABLE TO DETERIORATION\n\nALL TIMBER IS TO BE STAINED W/ 2 COATS OF COPPER NAPHTHENATE WOOD PRESERVATIVE, CREOSOTE FOR OIL-BASED STAINS OR CUTEK EXTREME. (APPLY 2 COATS TO ALL CUTS)"
+            },
+            {
+              "item": "Wind Column",
+              "summary": "For baseplates embedded in concrete, 1/2 inch thickness is acceptable.",
+              "notes_verbatim": "For baseplates embedded in concrete, 1/2\" thick is OK."
+            }
+          ]
+        },
+        {
+          "subsection_name": "Bracing",
+          "summary": "Typical column bracing note for pavilion and lean-to structures.",
+          "items": [
+            {
+              "item": "Typical column bracing (Pavilion/Lean-to)",
+              "summary": "Verbatim markup for notched brace connection at beam.",
+              "notes_verbatim": "BRACE NOTCHED AROUND BEAM C/W (2) 3/8\" GRK SCREWS EMBED EACH END."
+            }
+          ]
+        },
+        {
+          "subsection_name": "Ledger Board",
+          "summary": "Anchor and lag screw requirements for ledger boards connecting to brick and foundation walls.",
+          "items": [
+            {
+              "item": "Rafter ledger board to brick",
+              "summary": "Verbatim markup for ledger board to brick veneer connection including pipe spacer requirement.",
+              "notes_verbatim": "_x_ PT LEDGER BOARD\n_\" x _\" @ _\" o.c. LAG SCREWS THROUGH BRICK VENEER\nPIPE WITH MIN 9/16\" INSIDE DIAMETER TO SUPPORT BRICK AND AIR GAP FROM COLLAPSING FOR LAG SCREW INSTALLATION\nSHEATHING AND INTO RIM JOIST"
+            },
+            {
+              "item": "Ledger Board to Fdn Wall",
+              "summary": "Verbatim markup for ledger to foundation wall connection.",
+              "notes_verbatim": "LEDGER TO FDN WALL\n1/2\" WEDGE ANCHORS MIN. 4\" EMBED. INTO FOUNDATION WALL @ 16\" o.c."
+            }
+          ]
+        },
+        {
+          "subsection_name": "POST BARN",
+          "summary": "References to program cells for post barn notched plates, nail counts for plates, uplift scab nailing, and post-to-footing nailing.",
+          "items": [
+            {
+              "item": "Notched Plates",
+              "summary": "Refer to the note in the post barn sheet for notched plate details.",
+              "notes_verbatim": "Follow note in post barn sheet"
+            },
+            {
+              "item": "# Nails for Plates",
+              "summary": "Reference to design program cell H124 for number of nails for plates.",
+              "notes_verbatim": "Cell H124"
+            },
+            {
+              "item": "# Nails for uplift scab",
+              "summary": "Reference to design program cell C360 for number of nails for uplift scab.",
+              "notes_verbatim": "Cell C360"
+            },
+            {
+              "item": "# Nails for post to footing",
+              "summary": "Reference to design program cell C374 for number of nails for post to footing.",
+              "notes_verbatim": "Cell C374"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Walls",
+      "summary": "Review checklist and verbatim markup notes for wall construction including sill assemblies, non-load bearing walls, plate-to-stud strapping, blocking requirements, post requirements, steel cladding gauge, and CMU grouting. Also includes renovation notes for tall walls and stud wall connections to existing block walls.",
+      "subsections": [
+        {
+          "subsection_name": "General Connection Note",
+          "summary": "Where connection quality is critical, ensure end stud connects to existing building framing and connection is watertight.",
+          "items": [
+            {
+              "item": "Where good connection is of importance",
+              "summary": "Verbatim note for connecting end stud to existing framing watertight.",
+              "notes_verbatim": "CONNECT END STUD TO EXISTING BUILDING FRAMING & MAKE CONNECTION WATERTIGHT"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Walls",
+          "summary": "Design and markup notes for standard wall elements including stud/post program input, sill assembly, non-load bearing walls, plate strapping, blocking, post requirements, steel cladding, and CMU under beam pockets.",
+          "items": [
+            {
+              "item": "Enter info into Stud/Post Design Program",
+              "summary": "Reminder to input wall data into the stud/post design program.",
+              "notes_verbatim": "Enter info into Stud/Post Design Program"
+            },
+            {
+              "item": "Typ. Sill Assembly",
+              "summary": "Verbatim standard sill assembly markup including anchor bolts, sill plate, and gasket.",
+              "notes_verbatim": "1/2\" DIA ANCHOR BOLTS @ 48\" O.C.\nSILL PLATE PER PLAN (NOT ACQ)\n1/4\" SILL GASKET"
+            },
+            {
+              "item": "Typ. Non-Load Bearing Wall",
+              "summary": "Verbatim standard non-load bearing wall construction markup.",
+              "notes_verbatim": "1/2\" DRYWALL (LINER PER CLIENT)\n2x4 STUDS @ 16\" o.c.\nSOLID BLOCKING @ MIDPOINT\n1/2\" DRYWALL (LINER PER CLIENT)"
+            },
+            {
+              "item": "Plates to studs",
+              "summary": "Verbatim strapping notes for top and bottom plates where there is no sheathing.",
+              "notes_verbatim": "Top Plate (where there is no sheathing):\nWHERE THERE IS NO SHEATHING\n2x6 TOP STRAPPING\nFASTEN TO TOP PLATE AND STUD W/ (4) 3 1/2\" NAILS EACH\n\nStrapping to Bottom Plate (where there is no sheathing):\nWHERE THERE IS NO SHEATHING\n2x6 BOTTOM STRAPPING\nFASTEN TO BOTTOM PLATE AND STUD W/ (4) 3 1/2\" NAILS EACH"
+            },
+            {
+              "item": "Blocking",
+              "summary": "Blocking requirements by wall height for agricultural/commercial and residential buildings.",
+              "notes_verbatim": "For walls between 8'-10' --> Mid-height blocking\nFor walls 10' high --> Blocking 48\" o.c\n\nResidential:\nNo blocking if wall height is less than 3m"
+            },
+            {
+              "item": "Posts",
+              "summary": "Post elevation, typical spacing, shear wall options, and pressure treatment requirements by exposure.",
+              "notes_verbatim": "\nIF POST NOT PRESSURE TREATED, ENSURE BOTTOM OF POST IS ELEVATED FROM GRADE MIN 4\"\nPosts usually spaced at 8'-0\" o.c. to be able to use 8'-0\" or 16'-0\" long wood members without having to do cuts.\nIf needing shear wall, make shear wall section stud wall. (Note: Can only do if posts are on a foundation wall)\nPOSTS FOR IN-GOUND USE MUST BE RATED FOR CSA UC4.2\nPOSTS EXPOSED TO WEATHER MUST BE RATED FOR UC4.1\n"
+            },
+            {
+              "item": "Steel Cladding",
+              "summary": "Steel cladding gauge standards by building type (same as roof sheet).",
+              "notes_verbatim": "Commercial:\n- Roof: 26 ga.\n - Wall: 29 ga.\n\nAgrecultural & Residential:\n- Roof: 29 ga.\n - Wall: 29 ga."
+            },
+            {
+              "item": "CMU",
+              "summary": "CMU under point loads must be grouted solid 24 inches below and 12 inches each side of beam pockets.",
+              "notes_verbatim": "CMU under PL to be grouted solid 24\" below and 12\" each side of beam pockets"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Renovation",
+          "summary": "Notes for renovation wall scenarios including tall wall stud selection and connecting stud walls to existing block walls.",
+          "items": [
+            {
+              "item": "Tall Walls",
+              "summary": "For tall wall renovations, try stud sizes in order: 2x6, 2x8, LVL, steel-LVL hybrid, then pure steel.",
+              "notes_verbatim": "For studs try: 2x6, 2x8, LVL, and then steel-LVL hybrid and then just steel."
+            },
+            {
+              "item": "Stud Wall to Existing Block Wall",
+              "summary": "Verbatim anchor note for connecting last stud to existing block wall.",
+              "notes_verbatim": "CONNECT LAST STUD TO BLOCK WALL WITH 1/2\" DIA. HILTI HIT-HY 70 ANCHORS @ 24\" o.c."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "LFRS",
+      "summary": "Lateral Force Resisting System (LFRS) checklist covering shear wall design considerations, plywood and OSB bracing markup notes, drywall as bracing, wall blocking, and Excel program input tips.",
+      "subsections": [
+        {
+          "subsection_name": "Lateral Force Resisting System",
+          "summary": "General considerations and specific markup notes for shear walls and bracing systems including H/W ratio limits, plywood, OSB, drywall, blocking, and Excel input guidance.",
+          "items": [
+            {
+              "item": "General Considerations",
+              "summary": "Max H/W ratio of 3.5:1 for one-story shear walls; ensure correct thickness and nail spacing in Excel program.",
+              "notes_verbatim": "Max H/W ratio = 3.5/1 in one story.\nEnsure shear wall thickness and nail spacing (100 mm) is properly entered in the excel program"
+            },
+            {
+              "item": "Shear walls",
+              "summary": "Buildings under 50 ft generally do not need designated shear walls unless there are many openings; default nailing by tradesperson typically meets spec.",
+              "notes_verbatim": "\nAnything under 50 ft doesn't need designated shear wall unless there are a ton of openings in a wall. The guy on the nailgun is anyways also going to be firing nails close to our spec by default, so this helps. Since there's blocking @ 48\" o.c., this will catch the shear wall joints.\n"
+            },
+            {
+              "item": "1/2\" Plywood Note",
+              "summary": "Verbatim markup for 1/2\" plywood shear wall panel including nailing, blocking, and three-ply post anchor requirements.",
+              "notes_verbatim": "1/2\" PLYWOOD ON OUTSIDE OF THIS WALL FOR BRACING. FASTENED w/ 2 -3/8\" NAILGUN NAILS @ 4\" o.c.\nPANEL EDGES AND 12\" o.c. IN FIELD. PROVIDE BLOCKING @ 24\" o.c. AND ALL PANEL EDGES.\n(3) PLY STUD POST AT EACH END OF SHEAR WALL PANEL C/W SHEAR WALL ANCHOR"
+            },
+            {
+              "item": "7/16\" OSB Note",
+              "summary": "Verbatim markup for 7/16\" OSB shear wall panel including nailing, blocking, and three-ply post anchor requirements.",
+              "notes_verbatim": "7/16\" OSB ON OUTSIDE  FASTENED w/ 2 - 3/8\" NAIL-GUN NAILS @ 4\" o.c.\nPANEL EDGES AND 12\" o.c. IN FIELD. PROVIDE BLOCKING @ 24\" o.c. AND ALL PANEL EDGES.\n(3) PLY STUD POST AT EACH END OF SHEAR WALL PANEL C/W SHEAR WALL ANCHOR"
+            },
+            {
+              "item": "Standard Bracing",
+              "summary": "Do not include nailing detail at top and bottom of studs in standard bracing — this is covered by typical nailing detail.",
+              "notes_verbatim": " - Do not include the detail of nailing at the top and bottom of studs. This is typical nailing detail."
+            },
+            {
+              "item": "Drywall",
+              "summary": "Drywall counts as sheathing for bracing in buildings under 60 ft width or length.",
+              "notes_verbatim": "Drywall equals sheathing when it comes to bracing especially in areas where the walls are similar to that of a house.\nAPPLICABLE TO buildings under 60ft in width or length"
+            },
+            {
+              "item": "Wall Blocking",
+              "summary": "Wall blocking may be placed at 48 inches on-center even when mid-span is required, as this aligns with 4'x8' plywood sheet edges.",
+              "notes_verbatim": "Wall blocking is sometimes at 48\" o.c. even if the wall height requires it at mid-span as this lines up with the sheets of plywood (4'x8')"
+            },
+            {
+              "item": "Excel Considerations",
+              "summary": "In the Excel LFRS program, number of braces means number in the same direction; wood bracing only acts in compression.",
+              "notes_verbatim": "\"# of braces\" = # in same direction. Wood bracing only acts in compression."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Pavillion",
+      "summary": "Review notes and guidance for pavilion structural projects including naming conventions, timber sizing, snow shadow, hot tubs, soil capacity, gable beam design, uplift, and client-specific notes for TimberWorks and Mike Spohn projects.",
+      "subsections": [
+        {
+          "subsection_name": "General Pavilion Notes",
+          "summary": "Administrative and design guidance for pavilion projects: naming, timber analysis standards, snow shadow thresholds, hot tub load calculation, and project categorization.",
+          "items": [
+            {
+              "item": "NAMING THE PROJECT",
+              "summary": "For small clients sending many projects without client names, use client address in the project name.",
+              "notes_verbatim": "For projects from small guys who send a bunch of projects without client names, use client address in name"
+            },
+            {
+              "item": "TimberWorks",
+              "summary": "TimberWorks-specific project standards: no logo/project number, D-Fir No. 1, 2000 psf soil capacity, and helical loading.",
+              "notes_verbatim": "Don't include our logo/project number. Sam includes it in the file name when stamping.\nAlways analyze as D-Fir No. 1\nSoil Capacity - 2000 psf\nAdd helical loading"
+            },
+            {
+              "item": "Snow Shadow",
+              "summary": "Snow shadow can be ignored for residential projects unless the wall face is abnormally large or the house approaches commercial scale.",
+              "notes_verbatim": "Can ignore for residential projects unless wall face is \"abnormally\" large. (i.e. tall wall) or house is so large it could almost be considered commercial"
+            },
+            {
+              "item": "Hot Tubs",
+              "summary": "Hot tub load: use either weight of tub full of water, or 2/3 full plus people.",
+              "notes_verbatim": "Either calc. weight of tub full with water OR 2/3 full + people."
+            }
+          ]
+        },
+        {
+          "subsection_name": "Pavilions (Basic: 20-25ft in either direction)",
+          "summary": "Design guidance for basic-scale pavilions including Excel uplift tab usage, soil bearing pressure, gable beam tension, uplift considerations, timber sizing, and Mike Spohn nominal vs. rough sizing conventions.",
+          "items": [
+            {
+              "item": "Excel Notes",
+              "summary": "For the uplift tab, only note the induced shear to check whether the column-pier connection is structurally sound.",
+              "notes_verbatim": "For the uplift tab, only note the induced shear to see if the column-pier connection is structurally sound"
+            },
+            {
+              "item": "Soil",
+              "summary": "Use 2000 psf in footing calculation; refer to drawings for any alternate soil pressure noted by the client.",
+              "notes_verbatim": "Use 2000 psf in footing calculation (See Footing/Foundation notes in drawings for desired soil psf)"
+            },
+            {
+              "item": "Rigid Beam vs Truss on Gable",
+              "summary": "For gable spans up to 20 ft, tension shown in RISA can be ignored; RISA is modeling the frame with more rigidity than actual behavior.",
+              "notes_verbatim": "Up to 20 ft, ignore tension in gable as displayed by RISA.\nExplanation: \"...if you look at the actual amount of deflection it's super minimal. So we are ok with more deflection as the frame takes the load more like a simply supported beam system. RISA is modeling the frame as a rigid structure that barely moves (even though the members are pinned) and we haven't been able to find a way to completely get rid of that tension in the gable beam which doesn't make sense logically. The load from the birds mouths and ridge is primarily vertical but risa is making the rafters push the side beams laterally which wouldn't happen in reality.\" - Sam DesRoches"
+            },
+            {
+              "item": "Uplift",
+              "summary": "Uplift can usually be ignored for timber structures due to self-weight; flag lighter or large/exposed structures to Sam or Marco.",
+              "notes_verbatim": "Can usually be ignored as timber structures are quite heavy. If you think the structure looks a fair bit lighter than the typical and is quite large or has a shape that could take a lot of wind load (\"Single wedge\" slope vs \"double wedge\") ask Sam or Marco if wind load is of concern."
+            },
+            {
+              "item": "Timber Sizing",
+              "summary": "Most residential pavilion projects use rough sawn sizing for beams.",
+              "notes_verbatim": "Most residential projects will use rough sawn sizing for beams."
+            },
+            {
+              "item": "Mike Spohn Timber",
+              "summary": "Mike Spohn notes beam sizes literally: nominal shows as 7.5\" and rough as 8\"; 4x8 = 3.5x7.5, 3x8 = 3x8.",
+              "notes_verbatim": "Mike notes size of beam literally, nominal will be shown as 7.5\" and rough will be shown as 8\".\n4x8 will usually be 3.5x7.5 and 3x8 will usually be 3x8"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Pavilions (Large/Complex)",
+          "summary": "Large or complex pavilions require consultation with Sam, Brian, or Marco.",
+          "items": [
+            {
+              "item": "Pavilions (Large/Complex: Ask Sam, Brian, Marco for help)",
+              "summary": "Flag large or complex pavilion projects for senior engineer review.",
+              "notes_verbatim": "Pavilions (Large/Complex: Ask Sam, Brian, Marco for help)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Truss Review Letter",
+      "summary": "Step-by-step checklist and data location guide for completing truss review letters, including how to find key values (truss name, quantity, bearing, ply, uplift, lateral member forces) from Mar-Span truss drawings, and notes on gable lateral bracing and scissor truss connectors.",
+      "subsections": [
+        {
+          "subsection_name": "Truss Review Letter - General",
+          "summary": "Top-level guidance for truss review letter: Excel bearing reference and use of wall sheathing for additional bearing.",
+          "items": [
+            {
+              "item": "Excel Notes",
+              "summary": "For bearing, reference the drawings to determine what the trusses are primarily bearing on.",
+              "notes_verbatim": "For bearing, reference the drawings and see what the trusses are mainly bearing on."
+            },
+            {
+              "item": "Additional Bearing",
+              "summary": "If walls have sheathing, it can count as additional bearing — add sheathing in the additional bearing column.",
+              "notes_verbatim": "If walls have sheathing, they can be used for additional bearing. (Add sheathing in \"additional bearing column\")"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Location of Values (General for Mar-Span)",
+          "summary": "Field-by-field guide for locating required data values from Mar-Span truss drawings for the truss review letter Excel program.",
+          "items": [
+            {
+              "item": "Truss Name",
+              "summary": "Truss name is found at the top of the drawing.",
+              "notes_verbatim": "At top of drawing"
+            },
+            {
+              "item": "Quantity",
+              "summary": "Quantity is found at the top of the drawing.",
+              "notes_verbatim": "At top of drawing"
+            },
+            {
+              "item": "Building Length (ft)",
+              "summary": "Will need full structure plans if a layout PDF was not provided by the client.",
+              "notes_verbatim": "Will have to find the plans of the full structure if layout pdf not provided by client"
+            },
+            {
+              "item": "Ply",
+              "summary": "Ply is found at the top of the drawing.",
+              "notes_verbatim": "At top of drawing"
+            },
+            {
+              "item": "Is there a ceiling?",
+              "summary": "If full drawings do not explicitly write 'open ceiling', a ceiling is assumed to be present.",
+              "notes_verbatim": "In full drawings, if they don't specifically write \"open ceiling\" there is a ceiling"
+            },
+            {
+              "item": "Joint",
+              "summary": "Joint value is always found under a header containing 'Bearings'.",
+              "notes_verbatim": "Always under a header that contains \"Bearings\""
+            },
+            {
+              "item": "Required Bearing",
+              "summary": "Found in the same row as the joint name; for mechanical trusses, enter a random joint's required bearing and put 'See Comments' in the Provided Bearing field.",
+              "notes_verbatim": "In the same row as the joint name\n\nIf Mechanical, enter random joint's req. bearing and in \"Provided Bearing, enter \"See Comments\"."
+            },
+            {
+              "item": "Provided Bearing",
+              "summary": "Must be looked up in full drawings; generally equals the stud dimensions.",
+              "notes_verbatim": "Must look at full drawings, generally the same as the stud dimensions."
+            },
+            {
+              "item": "Additional Strapping/ Blocking",
+              "summary": "See additional bearing note above for strapping/blocking guidance.",
+              "notes_verbatim": "See additional bearing above"
+            },
+            {
+              "item": "Material",
+              "summary": "Truss material is usually SPF.",
+              "notes_verbatim": "Usually SPF"
+            },
+            {
+              "item": "Min. Factored Bearing Resistance (psi)",
+              "summary": "This value is always found under the 'Unfactored Reactions' header in the truss drawing.",
+              "notes_verbatim": "Always under the header \"Unfactored Reactions\""
+            },
+            {
+              "item": "Uplift (lbs)",
+              "summary": "Uplift is found in the same row as the joint name.",
+              "notes_verbatim": "Same row as the joint name"
+            },
+            {
+              "item": "Provided Clips (each end per truss)",
+              "summary": "This field is auto-generated by the Excel program.",
+              "notes_verbatim": "Auto generated"
+            },
+            {
+              "item": "Member with Lateral",
+              "summary": "Identify members with a lateral brace box (x symbol) in the truss spec drawing, labeling names from left to right.",
+              "notes_verbatim": "See drawing in truss spec, label the names from Left to Right of the members with a little box with an \"x\" attached"
+            },
+            {
+              "item": "Factored Member Force (lbs)",
+              "summary": "Found under the 'Loading' header; always enter the negative (compression) value for the member.",
+              "notes_verbatim": "Under the \"Loading\" header -> find the member name and always write the negative (compression) value"
+            },
+            {
+              "item": "Gable lateral bracing to reg trusses",
+              "summary": "Start bracing at the gable end.",
+              "notes_verbatim": "\"Start bracing at gable end\""
+            },
+            {
+              "item": "Truss req. Movement",
+              "summary": "For scissor truss movement, use Simpson TC connector.",
+              "notes_verbatim": "Scissor Truss Connector (SIMPSON TC)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Torque Review Letter",
+      "summary": "Step-by-step workflow for completing torque reports and helical pile review letters, including Harmani system entry, review letter generation, PDF export, drawing prep, pile load verification, document combination, naming, and submission to Sam for review.",
+      "subsections": [
+        {
+          "subsection_name": "Torque Report",
+          "summary": "Three top-level steps for processing a torque report: verify torque values, add project number to all pages, and seal all pages.",
+          "items": [
+            {
+              "item": "1)",
+              "summary": "Verify that torque values meet or exceed the prescribed amounts in the table.",
+              "notes_verbatim": "Ensure torque values are above the prescribed amount on the table"
+            },
+            {
+              "item": "2)",
+              "summary": "Add project number to all pages using the matching markup from Markups - General.",
+              "notes_verbatim": "Add the project number as shown below to ALL PAGES (there's a markup under Markups - General that matches the font and color)"
+            },
+            {
+              "item": "3)",
+              "summary": "Seal all pages of the torque report.",
+              "notes_verbatim": "Seal all pages"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Helical Report Letter",
+          "summary": "19-step sequential workflow for generating and submitting a helical pile review letter through the Harmani system, including project setup, system entry, letter generation, PDF export, drawing verification, document combination, and final submission.",
+          "items": [
+            {
+              "item": "1)",
+              "summary": "Check if a project folder already exists under the client's last name or address; create a new folder if not.",
+              "notes_verbatim": "Check if we have a project under the last name and/or address, otherwise make a new project folder."
+            },
+            {
+              "item": "2)",
+              "summary": "Fill in project contact name, project address (including postal code), and municipality in the project management page.",
+              "notes_verbatim": "Fill out the project contact name, project address (including postal code), and municipality in the project management page."
+            },
+            {
+              "item": "3)",
+              "summary": "Navigate to the Harmani site review entry page.",
+              "notes_verbatim": "Go to https://harmani.waddelleng.com/sitereview/entry"
+            },
+            {
+              "item": "4)",
+              "summary": "Click Review and then click New Review.",
+              "notes_verbatim": "Click Review and click New Review"
+            },
+            {
+              "item": "5)",
+              "summary": "Click Type and choose Other.",
+              "notes_verbatim": "Click Type: and choose Other"
+            },
+            {
+              "item": "6)",
+              "summary": "Under Description, enter 'Helical Pile'.",
+              "notes_verbatim": "Under Description, put \"Helical Pile\""
+            },
+            {
+              "item": "7)",
+              "summary": "Click Save New Review and wait for the green success bar.",
+              "notes_verbatim": "Click Save New Review and WAIT FOR GREEN BAR SAYING SUCCESSFUL"
+            },
+            {
+              "item": "8)",
+              "summary": "Under Review Type, enter 'Helical Pile'.",
+              "notes_verbatim": "Under Review Type, put \"Helical Pile\""
+            },
+            {
+              "item": "9)",
+              "summary": "Select Yes under 'Does structure pass the review?'.",
+              "notes_verbatim": "Select \"Yes\" under \"Does structure pass the review?\""
+            },
+            {
+              "item": "10)",
+              "summary": "Click Save Review and wait for the green success bar.",
+              "notes_verbatim": "Click Save Review and WAIT FOR GREEN BAR SAYING SUCCESSFUL"
+            },
+            {
+              "item": "11)",
+              "summary": "Click Review Letters at top of page or navigate to the review letters URL.",
+              "notes_verbatim": "Click Review Letters at top of page or go to https://harmani.waddelleng.com/sitereview/review"
+            },
+            {
+              "item": "12)",
+              "summary": "Click the letter in the list on the left.",
+              "notes_verbatim": "Click the letter in the list at left"
+            },
+            {
+              "item": "13)",
+              "summary": "Confirm to/from/location fields are filled; if not, return to project management page to fix and then return to review letters.",
+              "notes_verbatim": "Make sure the letter to/from/location is filled out, if it isn't, it means you didn't save the project info in the project management page. Go back to fix that and then go back to the review letters page (you can also use            in the black bar at top)"
+            },
+            {
+              "item": "14)",
+              "summary": "The system generates the review letter on the right side of the page.",
+              "notes_verbatim": "The system generates the letter at the right"
+            },
+            {
+              "item": "15)",
+              "summary": "Change the Signature Name at the bottom to Sam DesRoches, P.Eng.",
+              "notes_verbatim": "All you need to change in the letter is Signature Name at the bottom should be Sam DesRoches, P.Eng. (the system can do it automatically but for now this is how we will do it)"
+            },
+            {
+              "item": "16)",
+              "summary": "Click Edit then Print (or Ctrl-P) with cursor in the letter window to avoid print layout errors.",
+              "notes_verbatim": "Click Edit, Print or use Ctrl-P (make sure your cursor is in the letter window before clicking Print or it will mess up the printout."
+            },
+            {
+              "item": "17)",
+              "summary": "Select Save to PDF printer in Chrome and remove headers before saving.",
+              "notes_verbatim": "Select the Save to PDF printer in Chrome. Ensure headers are taken off in the Chrome PDF Printer before clicking Save."
+            },
+            {
+              "item": "18)",
+              "summary": "Navigate to the project folder and save the PDF.",
+              "notes_verbatim": "Find the project folder and hit Save"
+            },
+            {
+              "item": "19)",
+              "summary": "After saving, click Set as Complete in the system and wait for the green success bar.",
+              "notes_verbatim": "After you have saved the pdf of the letter click Set as Complete in the system and WAIT FOR GREEN BAR SAYING SUCCESSFUL (Sam uses his email to keep track of these projects instead of the Harmani)"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Drawings Prep",
+          "summary": "Seven additional steps for preparing and verifying helical pile drawings and combining them with the review letter for final submission.",
+          "items": [
+            {
+              "item": "20)",
+              "summary": "Open the Pier Loading PDF for the project.",
+              "notes_verbatim": "Open the Pier Loading PDF for the project (attached, sent from client)"
+            },
+            {
+              "item": "21)",
+              "summary": "Add project number to all pages using the matching Markups - General markup.",
+              "notes_verbatim": "Add the project number as shown below to ALL PAGES (there's a markup under Markups - General that matches the font and color)"
+            },
+            {
+              "item": "22)",
+              "summary": "Verify each pier's area of supported floor matches the table; multiply area (ft²) by 50 psf to get applied load and confirm drafter's pile spec (P1, P2, etc.) is correct.",
+              "notes_verbatim": "Doublecheck that the area of floor supported by each pier matches the table on the first page. No factoring loads, so with 10 psf dead and 40 psf live, you can just multiply the area of floor (ft^2) by 50 psf and you get the applied load on each pier. Then you can see which P1, P2, etc. is needed for that pier based on the table. So, if my pier has less than 1250 lbs (or 25 ft^2), I can use P1, etc. The drafters have already spec'd the piers, so just doublecheck they are correct (The area measure tool in Bluebeam is useful here)"
+            },
+            {
+              "item": "23)",
+              "summary": "Once piles are verified as adequate, save the drawings.",
+              "notes_verbatim": "Once you have verified that the piles are adequate for the given area you can save the drawings."
+            },
+            {
+              "item": "24)",
+              "summary": "Combine review letter and drawings using Bluebeam Stapler or Combine tool, then add Sam's stamp and signature.",
+              "notes_verbatim": "Combine the review letter created in Harmani and the drawings using either the Bluebeam Stapler or the Combine tool under File in Bluebeam. When you are finished you can add Sam's stamp to the drawing pages and his signature to the review letter. "
+            },
+            {
+              "item": "25)",
+              "summary": "Flatten the document and save using the naming convention 'yy-mm-### Helical Pile'.",
+              "notes_verbatim": "Flatten the document and save is using the following naming convention \"yy-mm-### Helical Pile\""
+            },
+            {
+              "item": "26)",
+              "summary": "Add the file to the review folder and send the document and file location to Sam for review.",
+              "notes_verbatim": "Add the file to the review folder and send the document along with the file location to Sam for review. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Welding",
+      "summary": "Welding review notes covering fillet weld sizing criteria, including default size, maximum size based on adjoining member thickness, and minimum size from a referenced table.",
+      "subsections": [
+        {
+          "subsection_name": "Welds",
+          "summary": "Fillet weld sizing guidance: default to 1/4 inch unless the maximum or minimum size criteria require otherwise.",
+          "items": [
+            {
+              "item": "Fillet Sizing",
+              "summary": "1/4 inch fillet weld is the typical default; must not exceed minimum face thickness and minimum size must be checked against the referenced table.",
+              "notes_verbatim": "1/4\" fillet weld is typical and generally should be used unless it doesn't satisfy one of the following criteria:\n - Maximum fillet weld size = minimum thickness of adjoining faces (which would be 3/8\" in this case). \n - Minimum fillet weld size can be determined using the following table."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "RISA & Jabacus Tips",
+      "summary": "Software tips for RISA structural analysis and Jabacus wind load tool. Includes LVL material properties for RISA, plywood material input values, and Jabacus internal pressure coefficient (Cpi) categories (Category 1, 2, and 3) with verbatim definitions.",
+      "subsections": [
+        {
+          "subsection_name": "RISA Tips",
+          "summary": "Material property input guidance for RISA, specifically LVL and plywood material parameters.",
+          "items": [
+            {
+              "item": "LVL Properties",
+              "summary": "Navigate to Materials in RISA to enter LVL properties.",
+              "notes_verbatim": "Materials -->"
+            },
+            {
+              "item": "Plywood",
+              "summary": "Plywood material input values for RISA: E=1800, G=38, nu=0.3, density=0.035, Isotropic.",
+              "notes_verbatim": "Plywood | E: 1800 | G: 38 | density: 0 | nu: 0.3 | weight: 0.035 | Type: Isotropic"
+            }
+          ]
+        },
+        {
+          "subsection_name": "Jabacus",
+          "summary": "Jabacus internal pressure coefficient (Cpi) category definitions for wind load calculations on buildings with varying opening characteristics.",
+          "items": [
+            {
+              "item": "Category 1",
+              "summary": "Buildings with no large openings and small openings under 0.1% of surface area; Cpi = -0.15 (or 0 when it alleviates external load). Applies to nominally sealed buildings.",
+              "notes_verbatim": "Building with no \"large\" openings but having small ones uniformly distributed amounting to less than 0.1% of the total surface area. The value of Cpi should be -0.15 except where that alleviates an external load, when Cpi = 0 should be used. Buildings in this category would include most buildings\nthat are nominally sealed and ventilated mechanically, and other buildings such as windowless warehouses with door systems not prone to storm damage."
+            },
+            {
+              "item": "Category 2",
+              "summary": "Buildings with large openings that can be closed during storms; Cpi = -0.45 to +0.3. Includes nominally sealed buildings with potential air leakage imbalance.",
+              "notes_verbatim": "Buildings in this category have large openings that can be relied on to be closed during storms and small openings uniformly distributed. The value of Cpi should be -0.45 to +0.3. Examples would include buildings which, although nominally sealed, may experience a significant imbalance due to the air leakage around doors and windows or through other small openings. "
+            },
+            {
+              "item": "Category 3",
+              "summary": "Buildings with large openings through which gusts pass into the interior; Cpi = -0.7 to +0.7. Includes sheds with open sides and buildings with shipping doors or ventilators that cannot be closed in high wind.",
+              "notes_verbatim": "Buildings with \"large\" openings through gusts are transmitted to the interior. The value of Cpi should be -0.7 to +0.7. Such buildings would include, for example, sheds with one open side, and building with shipping doors, ventilators or the like which cannot be considered to be closed during a period of high wind."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

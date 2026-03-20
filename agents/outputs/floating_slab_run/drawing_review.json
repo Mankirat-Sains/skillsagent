@@ -1,0 +1,161 @@
+{
+  "drawing_review": [
+    {
+      "key_item_id": "key_001",
+      "key_item_text": "Remove all topsoil and organic material from the building area",
+      "status": "NEEDS_REVIEW",
+      "evidence_pages": [
+        1
+      ],
+      "rationale": "",
+      "missing_or_contradictions": [
+        "Insufficient evidence to conclusively verify this requirement."
+      ],
+      "supporting_quotes": [
+        "Pa) [STRUCTURE UNDER PART 9] OR 3000 PSF (150 kPa) [ALL OTHER    STRUCTURES] ALLOWABLE SOIL BEARING PRESSURE. 3. IF GRADE TO BE BUILT UP, GRANULAR FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\"    LIFTS. FILL & COMPACTIO",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABL",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAIN",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    15",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PS"
+      ],
+      "citations": [
+        "[review_checklist] (Checklist sheet 3)",
+        "[training_manual_tree] (Manual page 2-4)",
+        "[training_manual_tree] (Manual page 4)",
+        "[training_manual_tree] (Manual page 134-135)",
+        "[training_manual_tree] (Manual page 135-138)",
+        "[review_checklist] (Checklist sheet 3)",
+        "[review_checklist] (Checklist sheet 3)",
+        "[review_checklist] (Checklist sheet 3)"
+      ]
+    },
+    {
+      "key_item_id": "key_002",
+      "key_item_text": "Slab must be carried down to natural undisturbed soil",
+      "status": "PASS",
+      "evidence_pages": [
+        1
+      ],
+      "rationale": "",
+      "missing_or_contradictions": [],
+      "supporting_quotes": [
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART",
+        "ERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000",
+        "ES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000 PSF",
+        "NDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000 PSF (150 kPa) [",
+        ":  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000 PSF (150 kPa) [ALL OTHER"
+      ],
+      "citations": [
+        "[training_manual_tree] (Manual page 170-176)",
+        "[review_checklist] (Checklist sheet 9)"
+      ]
+    },
+    {
+      "key_item_id": "key_003",
+      "key_item_text": "Allowable soil bearing pressure: 1500 PSF (75 kPa) for structure under Part 9",
+      "status": "PASS",
+      "evidence_pages": [
+        1
+      ],
+      "rationale": "The evidence from the OCR text on page 1 explicitly states that the slab must be carried down to natural undisturbed soil capable of sustaining 1500 PSF (75 kPa) allowable soil bearing pressure for structures under Part 9, which matches the checklist requirement exactly.",
+      "missing_or_contradictions": [],
+      "supporting_quotes": [
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PS",
+        "ROZEN GROUND. 10. SLAB IS TO BE POURED MONOLITHICALLY @ ONE TIME. 11. SLIP JOINTS RECOMMENDED FOR ALL UTILITY CONNECTIONS.  REVIEW OF FLOATING SLABS:  IF REVIEW & SIGN-OFF OF THE FLOATING SLAB IS REQUIRED, PROVIDE PHOTOS OF THE FO",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED D",
+        "PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000 PSF (150 kPa) [ALL OTHER    STRUCTURES] ALLOWABLE SOIL BEARING PRESSURE. 3. IF GRADE TO BE BUILT UP, GRANULAR FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\"    LIFTS. FILL & COMPA",
+        "AL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000 PSF (150 kPa) [ALL OTHER    STRUCTURES] ALLOWABLE SOIL BEARING PRES",
+        "E BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000 PSF (150 kPa) [ALL OTHER    STRUCTURES] ALLOWABLE SOIL BEARING PRESSURE. 3."
+      ],
+      "citations": [
+        "[review_checklist] (Checklist sheet 9)",
+        "[training_manual_tree] (Manual page 170-176)",
+        "[review_checklist] (Checklist sheet 6)",
+        "[review_checklist] (Checklist sheet 6)",
+        "[review_checklist] (Checklist sheet 7)",
+        "[review_checklist] (Checklist sheet 9)",
+        "[review_checklist] (Checklist sheet 9)",
+        "[training_manual_tree] (Manual page 134-135)"
+      ]
+    },
+    {
+      "key_item_id": "key_004",
+      "key_item_text": "Allowable soil bearing pressure: 3000 PSF (150 kPa) for all other structures",
+      "status": "PASS",
+      "evidence_pages": [
+        1
+      ],
+      "rationale": "The evidence from the OCR text on page 1 states that the slab must be carried down to natural undisturbed soil capable of sustaining 1500 PSF (75 kPa) for structure under Part 9 or 3000 PSF (150 kPa) for all other structures allowable soil bearing pressure. This matches the requirement text exactly, confirming the allowable soil bearing pressure of 3000 PSF (150 kPa) for all other structures.",
+      "missing_or_contradictions": [],
+      "supporting_quotes": [
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PS",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART",
+        "CONCRETE:  1. ALL CONCRETE ON THIS PROJECT SHALL HAVE A MINIMUM OF 28 DAY COMPRESSIVE    STRENGTH OF 32 MPA. WITH 6% AIR-ENTRAINMENT AND 0.45 MAX WATER-TO-CEMENT RATIO. 2. ALL REINFORCEMENT IS TO BE GRADE 400 MPa. 3. REBAR",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED D",
+        "10. SLAB IS TO BE POURED MONOLITHICALLY @ ONE TIME. 11. SLIP JOINTS RECOMMENDED FOR ALL UTILITY CONNECTIONS.  REVIEW OF FLOATING SLABS:  IF REVIEW & SIGN-OFF OF THE FLOATING SLAB IS REQUIRED, PROVIDE PHOTOS OF THE FOLLOWING IT",
+        "RIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PSF (75 kPa) [STRUCTURE UNDER PART 9] OR 3000 PSF (150 kPa) [ALL OTHER    STRUCTURES] ALLOWABLE SOIL BEARING PRESSURE. 3. IF GRADE TO BE BUILT UP, GRANULAR FIL"
+      ],
+      "citations": [
+        "[review_checklist] (Checklist sheet 9)",
+        "[review_checklist] (Checklist sheet 6)",
+        "[training_manual_tree] (Manual page 134-135)",
+        "[review_checklist] (Checklist sheet 6)",
+        "[review_checklist] (Checklist sheet 6)",
+        "[review_checklist] (Checklist sheet 2)",
+        "[review_checklist] (Checklist sheet 2)"
+      ]
+    },
+    {
+      "key_item_id": "key_005",
+      "key_item_text": "If grade to be built up, use granular fill 'A' compacted in maximum 6 inch lifts",
+      "status": "UNVERIFIED",
+      "evidence_pages": [
+        1
+      ],
+      "rationale": "",
+      "missing_or_contradictions": [],
+      "supporting_quotes": [
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PS",
+        "ROZEN GROUND. 10. SLAB IS TO BE POURED MONOLITHICALLY @ ONE TIME. 11. SLIP JOINTS RECOMMENDED FOR ALL UTILITY CONNECTIONS.  REVIEW OF FLOATING SLABS:  IF REVIEW & SIGN-OFF OF THE FLOATING SLAB IS REQUIRED, PROVIDE PHOTOS OF THE FO",
+        "MENSIONS BEFORE ORDERING MATERIAL &    CONSTRUCTION.  CONCRETE:  1. ALL CONCRETE ON THIS PROJECT SHALL HAVE A MINIMUM OF 28 DAY COMPRESSIVE    STRENGTH OF 32 MPA. WITH 6% AIR-ENTRAINMENT AND 0.45 MAX WATER-TO-CEMENT RATIO. 2. A",
+        "TER-TO-CEMENT RATIO. 2. ALL REINFORCEMENT IS TO BE GRADE 400 MPa. 3. REBAR SPLICE LENGTH; 15M BAR: 18\" LAP    WELDED WIRE MESH (WWM): 9\" LAP 4. ALL CONCRETE WORK SHALL BE CARRIED OUT IN ACCORDANCE TO THE LATEST EDITION OF",
+        ".45 MAX WATER-TO-CEMENT RATIO. 2. ALL REINFORCEMENT IS TO BE GRADE 400 MPa. 3. REBAR SPLICE LENGTH; 15M BAR: 18\" LAP    WELDED WIRE MESH (WWM): 9\" LAP 4. ALL CONCRETE WORK SHALL BE CARRIED OUT IN ACCORDANCE TO THE LATEST E",
+        "5. CONCRETE COVER SHALL BE AS FOLLOWS:    a) 3\" WHERE CONCRETE IS IN CONTACT WITH EARTH (I.E. FOOTINGS)    b) 2\" WHERE IN FORMS TO WEATHER OR EARTH (I.E. SIDE OF THE FLOATING SLAB) 6. SLAB ON GRADE SHALL BEAR ON MIN. 6\" GR"
+      ],
+      "citations": [
+        "[training_manual_tree] (Manual page 170-176)",
+        "[review_checklist] (Checklist sheet 12)",
+        "[training_manual_tree] (Manual page 134-135)",
+        "[training_manual_tree] (Manual page 2-4)"
+      ]
+    },
+    {
+      "key_item_id": "key_006",
+      "key_item_text": "Fill and compaction to be confirmed by geotechnical engineer",
+      "status": "PASS",
+      "evidence_pages": [
+        1
+      ],
+      "rationale": "",
+      "missing_or_contradictions": [],
+      "supporting_quotes": [
+        "PSF (150 kPa) [ALL OTHER    STRUCTURES] ALLOWABLE SOIL BEARING PRESSURE. 3. IF GRADE TO BE BUILT UP, GRANULAR FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\"    LIFTS. FILL & COMPACTION TO BE CONFIRMED BY GEOTECHNICAL ENGIN",
+        "SSURE. 3. IF GRADE TO BE BUILT UP, GRANULAR FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\"    LIFTS. FILL & COMPACTION TO BE CONFIRMED BY GEOTECHNICAL ENGINEER. 4. IF INSULATION IS SHOWN ON DRAWINGS PROVIDE INSULATION AS PER CAN",
+        "E TO BE BUILT UP, GRANULAR FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\"    LIFTS. FILL & COMPACTION TO BE CONFIRMED BY GEOTECHNICAL ENGINEER. 4. IF INSULATION IS SHOWN ON DRAWINGS PROVIDE INSULATION AS PER CANADIAN FOUNDATION",
+        "UP, GRANULAR FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\"    LIFTS. FILL & COMPACTION TO BE CONFIRMED BY GEOTECHNICAL ENGINEER. 4. IF INSULATION IS SHOWN ON DRAWINGS PROVIDE INSULATION AS PER CANADIAN FOUNDATION    ENGINEERING",
+        "FILL 'A' IS TO BE USED & COMPACTED IN MAXIMUM 6\"    LIFTS. FILL & COMPACTION TO BE CONFIRMED BY GEOTECHNICAL ENGINEER. 4. IF INSULATION IS SHOWN ON DRAWINGS PROVIDE INSULATION AS PER CANADIAN FOUNDATION    ENGINEERING MANUAL. 5",
+        "GENERAL NOTES:  FOUNDATIONS:  1. REMOVE ALL TOPSOIL AND ORGANIC MATERIAL FROM THE BUILDING AREA. 2. SLAB MUST BE CARRIED DOWN TO NATURAL UNDISTURBED SOIL. CAPABLE OF SUSTAINING    1500 PS"
+      ],
+      "citations": [
+        "[review_checklist] (Checklist sheet 1)",
+        "[review_checklist] (Checklist sheet 2)",
+        "[review_checklist] (Checklist sheet 2)",
+        "[review_checklist] (Checklist sheet 3)",
+        "[review_checklist] (Checklist sheet 3)",
+        "[review_checklist] (Checklist sheet 3)"
+      ]
+    }
+  ]
+}

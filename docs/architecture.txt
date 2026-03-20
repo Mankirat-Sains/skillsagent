@@ -1,0 +1,224 @@
+================================================================================
+SKILLS SYSTEM — DESIGN DOCUMENT
+Standalone testable prototype before integration into main backend
+================================================================================
+
+WHAT WE'RE BUILDING
+--------------------
+A system that lets a client upload a PDF, automatically figures out what TYPE of
+document it is, picks the right "skill" (a set of instructions for that document
+type), and then executes that skill against the PDF to produce a structured output.
+
+The first skill we are implementing is a HELICAL PILE REVIEW — given a PDF of
+helical pile drawings/calculations, the agent runs through a checklist (from the
+Excel sheet) and produces a verified review output.
+
+The system will eventually plug into the main backend pipeline at the eval_agent
+node. For now we build and test it as a completely standalone FastAPI app.
+
+
+================================================================================
+THE THREE STAGES
+================================================================================
+
+STAGE 1 — COVER PAGE READER (ReAct Agent)
+------------------------------------------
+Goal: Figure out what kind of document the PDF is.
+
+- The agent has two tools:
+    Tool A: read_page_ocr(page_number)
+        → Renders that page of the PDF to an image using PyMuPDF (fitz)
+        → Runs Google Vision OCR on the image
+        → Returns the extracted text
+
+    Tool B: read_page_vlm(page_number)
+        → Renders that page to a base64 image
+        → Sends it to a vision LLM (Groq llama-4-scout) for description
+        → Used as FALLBACK when OCR returns nothing useful (scanned/hand-drawn docs)
+
+- The agent starts at page 1, reads it, and tries to identify the document type.
+- If page 1 is not conclusive, it reads page 2, and so on.
+- It stops as soon as it can match the document to a known skill.
+- Output: the skill_name to use (e.g. "helical_pile_review")
+
+Why ReAct? Because we don't know in advance how many pages need to be read.
+A simple LLM call with page 1 would fail on documents where the title page is
+blank or generic. The agent can adaptively read more pages until confident.
+
+
+STAGE 2 — SKILL SELECTOR
+--------------------------
+Goal: Match the identified document type to a skill the company has access to.
+
+- Load the company's allowed skills from the database:
+    Table 1: `skills`  (global master list of all skills we have built)
+        - skill_name, display_name, description, instructions, trigger_keywords
+
+    Table 2: `Company_Available_Tools` (existing table, adding a `skills` column)
+        - skills: ["helical_pile_review", "markup_review", ...]  ← JSONB array
+        - Same pattern as the existing `codes` column for building code access
+
+- The ReAct agent in Stage 1 receives the list of skills available to this
+  company (names + descriptions + trigger keywords) as part of its system prompt.
+- When it identifies the document, it outputs the matching skill_name.
+- The system then loads the full instructions for that skill from the DB.
+
+
+STAGE 3 — SKILL AGENT (Document Processor)
+--------------------------------------------
+Goal: Apply the skill's instructions to the full PDF and produce the output.
+
+- OCR every page of the PDF (using the same tools from Stage 1)
+- Build a prompt:
+    System: [skill instructions — the full checklist/playbook]
+    User:   [Page 1]\n{text}\n\n[Page 2]\n{text}\n...
+- Call the LLM with this prompt
+- Stream the response back token by token
+- Output: structured review / checklist output as defined by the skill instructions
+
+
+================================================================================
+DATABASE
+================================================================================
+
+NEW TABLE: `skills`  (global, not per-company)
+    id            — auto-increment primary key
+    skill_name    — unique slug  e.g. "helical_pile_review"
+    display_name  — human label  e.g. "Helical Pile Review"
+    description   — one sentence, used by the LLM to match document type
+    instructions  — the FULL playbook text (what the Stage 3 agent will follow)
+    input_types   — JSON array: ["pdf", "image", "text"]
+    trigger_keywords — JSON array: ["helical", "pile", "screw pile", "torque"]
+    created_at
+
+MODIFIED TABLE: `Company_Available_Tools`  (existing)
+    ADD COLUMN: skills  JSONB  DEFAULT '[]'
+    e.g.  skills = ["helical_pile_review"]
+    Same access pattern as the existing `codes` column.
+
+HOW SKILLS ARE ACCESSED:
+    1. Read Company_Available_Tools WHERE company_id = X  → get skills array
+    2. Read skills WHERE skill_name IN (that array)       → get full skill rows
+    3. Pass skill names + descriptions to the Stage 1 ReAct agent
+
+
+================================================================================
+STANDALONE TEST APP STRUCTURE
+================================================================================
+
+skills_prototype/
+├── README.txt                   ← how to run and test
+├── requirements.txt             ← fitz, google-cloud-vision, langchain, groq, etc.
+├── .env.example                 ← env vars needed
+│
+├── app.py                       ← FastAPI app with one endpoint: POST /process-pdf
+│
+├── db/
+│   └── skill_loader.py          ← loads company skills from Supabase
+│                                   (or from a local JSON file for testing)
+│
+├── tools/
+│   └── pdf_tools.py             ← read_page_ocr + read_page_vlm tools
+│                                   fitz rendering + Google Vision / Groq VLM
+│
+├── agents/
+│   ├── cover_reader_agent.py    ← Stage 1: ReAct agent that reads cover pages
+│   └── skill_agent.py           ← Stage 3: applies skill instructions to all pages
+│
+├── test_pdfs/
+│   └── (put sample PDFs here for testing)
+│
+└── test_client.py               ← script to POST a PDF and print the response
+
+
+SINGLE ENDPOINT:
+    POST /process-pdf
+    Body (JSON):
+        {
+            "pdf_base64": "<base64 encoded PDF>",
+            "pdf_name": "helical_pile_drawing.pdf",
+            "company_id": "test-company-123"
+        }
+    Response (streaming SSE):
+        {"type": "thinking", "message": "Reading cover page..."}
+        {"type": "thinking", "message": "Document identified as: Helical Pile Review"}
+        {"type": "token", "content": "...checklist output..."}
+        {"type": "complete", "skill_used": "helical_pile_review"}
+
+
+================================================================================
+ENV VARS NEEDED FOR STANDALONE TEST
+================================================================================
+
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+GOOGLE_APPLICATION_CREDENTIALS=  (path to service account JSON for Vision OCR)
+GROQ_API_KEY=                     (for VLM fallback + skill agent LLM)
+OPENAI_API_KEY=                   (optional, if using GPT for skill agent)
+SKILLS_ENABLED=true               (master on/off switch)
+
+
+================================================================================
+INTEGRATION PLAN (after standalone testing passes)
+================================================================================
+
+Once the standalone prototype works end-to-end, integrate into main backend:
+
+1. Copy skills/ and nodes/SkillAgent/ into Backend/
+2. Add SKILLS_ENABLED to Backend/config/settings.py
+3. Add pdfs_base64, pdf_names fields to:
+       - ChatRequest (api_server.py)
+       - OrchestrationState (states/orchestration_state.py)
+       - execute_query() signature (main.py)
+4. In node_eval_agent (nodes/plan.py):
+       if SKILLS_ENABLED and pdfs present → route_decision = "skill"
+5. In graph/builder.py:
+       if SKILLS_ENABLED: add skill_router and skill_agent nodes to graph
+6. Add skills CRUD endpoints to api_server.py:
+       GET /skills, POST /skills, PUT /skills/{name}, DELETE /skills/{name}
+
+The feature flag means:
+    SKILLS_ENABLED=false  →  100% of existing behaviour preserved, zero impact
+    SKILLS_ENABLED=true   →  PDF uploads route through the new skill pipeline
+
+
+================================================================================
+HELICAL PILE SKILL — FIRST SKILL TO IMPLEMENT
+================================================================================
+
+skill_name:    helical_pile_review
+display_name:  Helical Pile Review
+trigger_keywords: ["helical", "pile", "screw pile", "torque", "pier", "HP"]
+input_types:   ["pdf"]
+
+instructions (the playbook stored in the DB):
+    The instructions will be the checklist steps from the Excel sheet, written
+    as a structured prompt. Example format:
+
+    "You are a structural engineering reviewer checking helical pile submissions.
+    Given the page text of the submitted PDF, perform the following checks:
+
+    Step 20: Open the Pier Loading PDF — confirm it is present and note the
+             project number shown on all pages.
+    Step 21: Verify the project number appears on ALL pages under Markups > General,
+             matching the correct font and color.
+    Step 22: Check that the area of floor supported by each pier matches the table
+             on the first page. Use: load = area (ft²) × 50 psf (10 dead + 40 live).
+             Verify P1/P2/etc. designation is correct for each pier's applied load
+             vs the table. Note: pier is adequate if applied load < 1250 lbs (25 ft²).
+    Step 23: Confirm the piles are adequate for the given area and save a summary.
+
+    For each step: state PASS / FAIL / NEEDS REVIEW and give a brief explanation."
+
+
+================================================================================
+TESTING CHECKLIST (for standalone prototype)
+================================================================================
+
+[ ] POST a helical pile PDF → confirm Stage 1 reads cover, identifies skill
+[ ] Confirm Stage 1 falls back to VLM when OCR returns empty text
+[ ] Confirm Stage 1 reads page 2 if page 1 is inconclusive
+[ ] Confirm Stage 3 applies checklist to all pages and streams output
+[ ] Test with SKILLS_ENABLED=false → confirm endpoint returns 503/disabled message
+[ ] Test with a company that has no skills → confirm graceful error response
+[ ] Test with 2 different document types → confirm correct skill selected each time
