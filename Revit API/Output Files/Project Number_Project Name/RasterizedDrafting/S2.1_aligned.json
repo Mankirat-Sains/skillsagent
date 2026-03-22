@@ -1,0 +1,839 @@
+{
+  "drafting_views": [
+    {
+      "viewport_label_outline_sheet_mm": {
+        "max_v_mm": 986.305,
+        "min_u_mm": 227.03,
+        "max_u_mm": 339.742,
+        "min_v_mm": 975.2
+      },
+      "dimensions": [],
+      "view_id": 980244,
+      "viewport_id": 980479,
+      "text_notes": [
+        {
+          "text": "\r",
+          "sheet_bbox": {
+            "max_v_mm": 1056.052,
+            "min_u_mm": 240.763,
+            "max_u_mm": 243.081,
+            "min_v_mm": 1039.967
+          },
+          "text_note_id": 980281,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8546.8,
+            "y1": 431.0,
+            "x2": 8574.1,
+            "y2": 621.0
+          }
+        },
+        {
+          "text": "\r",
+          "sheet_bbox": {
+            "max_v_mm": 1062.402,
+            "min_u_mm": 251.762,
+            "max_u_mm": 254.079,
+            "min_v_mm": 1046.317
+          },
+          "text_note_id": 980282,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8676.7,
+            "y1": 356.0,
+            "x2": 8704.0,
+            "y2": 546.0
+          }
+        },
+        {
+          "text": "\r",
+          "sheet_bbox": {
+            "max_v_mm": 1068.752,
+            "min_u_mm": 262.76,
+            "max_u_mm": 265.078,
+            "min_v_mm": 1052.667
+          },
+          "text_note_id": 980283,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8806.6,
+            "y1": 281.0,
+            "x2": 8833.9,
+            "y2": 471.0
+          }
+        },
+        {
+          "text": "\r",
+          "sheet_bbox": {
+            "max_v_mm": 1075.102,
+            "min_u_mm": 273.759,
+            "max_u_mm": 276.077,
+            "min_v_mm": 1059.017
+          },
+          "text_note_id": 980284,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8936.5,
+            "y1": 206.0,
+            "x2": 8963.9,
+            "y2": 396.0
+          }
+        },
+        {
+          "text": "METAL TRACK CENTERED OVER PURLIN SPLICE\r",
+          "sheet_bbox": {
+            "max_v_mm": 1078.146,
+            "min_u_mm": 229.496,
+            "max_u_mm": 279.844,
+            "min_v_mm": 1046.466
+          },
+          "text_note_id": 980285,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8413.7,
+            "y1": 170.0,
+            "x2": 9008.4,
+            "y2": 544.2
+          }
+        },
+        {
+          "text": "ALL PURLIN SPLICE LOCATIONS ARE CENTER OF TRUSS\r",
+          "sheet_bbox": {
+            "max_v_mm": 1014.405,
+            "min_u_mm": 262.133,
+            "max_u_mm": 313.146,
+            "min_v_mm": 998.853
+          },
+          "text_note_id": 980286,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8799.2,
+            "y1": 922.9,
+            "x2": 9401.7,
+            "y2": 1106.6
+          }
+        },
+        {
+          "text": "METAL TRACK & FASTENERS PER NOTE ABOVE\r",
+          "sheet_bbox": {
+            "max_v_mm": 1023.374,
+            "min_u_mm": 276.584,
+            "max_u_mm": 325.12,
+            "min_v_mm": 1010.826
+          },
+          "text_note_id": 980287,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8969.8,
+            "y1": 817.0,
+            "x2": 9543.1,
+            "y2": 965.2
+          }
+        },
+        {
+          "text": "NOTE:\rMAKE 2 ADJACENT RIDGE (TOP) AND 2 ADJACENT EAVE (BOTTOM) PURLINS CONTINUOUS BY PROVIDING 4'-0\" LONG 26 ga. TRACK AT EACH SPLICE LOCATION c/w (16) - 1 1/2\" N10HDG (10d) NAILS EACH SIDE OF SPLICE (SEE DETAIL), TYPICAL EACH SIDE OF ROOF. AVOID ROOF VENTS.\r",
+          "sheet_bbox": {
+            "max_v_mm": 1056.052,
+            "min_u_mm": 304.164,
+            "max_u_mm": 364.069,
+            "min_v_mm": 1035.874
+          },
+          "text_note_id": 980288,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 9295.6,
+            "y1": 431.0,
+            "x2": 10003.1,
+            "y2": 669.3
+          }
+        },
+        {
+          "text": "RIDGE AND EAVE PURLINS\r(SEE PLAN FOR NUMBER OF ROWS w/ METAL TRACK REQ'D)\r",
+          "sheet_bbox": {
+            "max_v_mm": 1030.588,
+            "min_u_mm": 289.586,
+            "max_u_mm": 335.781,
+            "min_v_mm": 1019.52
+          },
+          "text_note_id": 980472,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 9123.4,
+            "y1": 731.8,
+            "x2": 9669.0,
+            "y2": 862.5
+          }
+        },
+        {
+          "text": "\r",
+          "sheet_bbox": {
+            "max_v_mm": 1027.86,
+            "min_u_mm": 252.116,
+            "max_u_mm": 258.644,
+            "min_v_mm": 1020.182
+          },
+          "text_note_id": 980473,
+          "transform_detail": "legacy_viewport_center",
+          "pixel_bbox": {
+            "x1": 8680.9,
+            "y1": 764.0,
+            "x2": 8758.0,
+            "y2": 854.7
+          }
+        }
+      ],
+      "view_name": "PS - PURLIN SPLICE DETAIL",
+      "transform_methods_used": [
+        "legacy_viewport_center"
+      ],
+      "view_scale": 24,
+      "tags": [],
+      "detail_components": [],
+      "viewport_outline_meta": {
+        "label_outline_source": "GetLabelOutline",
+        "reference_bbox_note": "Viewport element bounding box on sheet (often includes label); not used for calibration — for comparison only",
+        "view_outline_error": null,
+        "view_outline_source": "GetBoxOutline",
+        "label_outline_error": null
+      },
+      "viewport_reference_full_bbox_sheet_mm": {
+        "max_v_mm": 1081.194,
+        "min_u_mm": 222.394,
+        "max_u_mm": 367.117,
+        "min_v_mm": 975.2
+      },
+      "filled_regions": [],
+      "detail_lines_and_curves": [
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1054.321,
+            "min_u_mm": 229.146,
+            "max_u_mm": 295.137,
+            "min_v_mm": 1016.221
+          },
+          "curve_id": 980250,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8409.6,
+            "y1": 451.4,
+            "x2": 9189.0,
+            "y2": 901.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1052.734,
+            "min_u_mm": 229.146,
+            "max_u_mm": 295.137,
+            "min_v_mm": 1014.634
+          },
+          "curve_id": 980251,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8409.6,
+            "y1": 470.2,
+            "x2": 9189.0,
+            "y2": 920.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1035.271,
+            "min_u_mm": 262.142,
+            "max_u_mm": 262.142,
+            "min_v_mm": 1033.684
+          },
+          "curve_id": 980252,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8799.3,
+            "y1": 676.4,
+            "x2": 8799.3,
+            "y2": 695.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1054.321,
+            "min_u_mm": 225.442,
+            "max_u_mm": 291.433,
+            "min_v_mm": 1016.221
+          },
+          "curve_id": 980253,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8365.8,
+            "y1": 451.4,
+            "x2": 9145.2,
+            "y2": 901.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1035.271,
+            "min_u_mm": 258.438,
+            "max_u_mm": 262.142,
+            "min_v_mm": 1035.271
+          },
+          "curve_id": 980254,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8755.5,
+            "y1": 676.4,
+            "x2": 8799.3,
+            "y2": 676.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1032.096,
+            "min_u_mm": 240.145,
+            "max_u_mm": 240.145,
+            "min_v_mm": 1020.984
+          },
+          "curve_id": 980255,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8539.5,
+            "y1": 713.9,
+            "x2": 8539.5,
+            "y2": 845.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1032.096,
+            "min_u_mm": 236.441,
+            "max_u_mm": 236.441,
+            "min_v_mm": 1022.571
+          },
+          "curve_id": 980256,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8495.7,
+            "y1": 713.9,
+            "x2": 8495.7,
+            "y2": 826.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1033.684,
+            "min_u_mm": 236.441,
+            "max_u_mm": 240.145,
+            "min_v_mm": 1033.684
+          },
+          "curve_id": 980257,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8495.7,
+            "y1": 695.2,
+            "x2": 8539.5,
+            "y2": 695.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1059.084,
+            "min_u_mm": 236.441,
+            "max_u_mm": 280.435,
+            "min_v_mm": 1033.684
+          },
+          "curve_id": 980258,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8495.7,
+            "y1": 395.2,
+            "x2": 9015.3,
+            "y2": 695.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1033.684,
+            "min_u_mm": 236.441,
+            "max_u_mm": 236.441,
+            "min_v_mm": 1032.096
+          },
+          "curve_id": 980259,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8495.7,
+            "y1": 695.2,
+            "x2": 8495.7,
+            "y2": 713.9
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1057.496,
+            "min_u_mm": 240.145,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1032.096
+          },
+          "curve_id": 980260,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8539.5,
+            "y1": 413.9,
+            "x2": 9059.1,
+            "y2": 713.9
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1033.684,
+            "min_u_mm": 240.145,
+            "max_u_mm": 240.145,
+            "min_v_mm": 1032.096
+          },
+          "curve_id": 980261,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8539.5,
+            "y1": 695.2,
+            "x2": 8539.5,
+            "y2": 713.9
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1033.684,
+            "min_u_mm": 236.441,
+            "max_u_mm": 239.19,
+            "min_v_mm": 1032.096
+          },
+          "curve_id": 980262,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8495.7,
+            "y1": 695.2,
+            "x2": 8528.2,
+            "y2": 713.9
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1059.084,
+            "min_u_mm": 240.145,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1033.684
+          },
+          "curve_id": 980263,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8539.5,
+            "y1": 395.2,
+            "x2": 9059.1,
+            "y2": 695.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1057.496,
+            "min_u_mm": 284.139,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1046.384
+          },
+          "curve_id": 980264,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9059.1,
+            "y1": 413.9,
+            "x2": 9059.1,
+            "y2": 545.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1055.358,
+            "min_u_mm": 280.435,
+            "max_u_mm": 280.435,
+            "min_v_mm": 1047.971
+          },
+          "curve_id": 980265,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9015.3,
+            "y1": 439.2,
+            "x2": 9015.3,
+            "y2": 526.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1059.084,
+            "min_u_mm": 284.139,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1057.496
+          },
+          "curve_id": 980266,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9059.1,
+            "y1": 395.2,
+            "x2": 9059.1,
+            "y2": 413.9
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1059.084,
+            "min_u_mm": 280.435,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1059.084
+          },
+          "curve_id": 980267,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9015.3,
+            "y1": 395.2,
+            "x2": 9059.1,
+            "y2": 395.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1027.334,
+            "min_u_mm": 240.145,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1001.934
+          },
+          "curve_id": 980268,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8539.5,
+            "y1": 770.2,
+            "x2": 9059.1,
+            "y2": 1070.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1028.921,
+            "min_u_mm": 240.145,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1003.521
+          },
+          "curve_id": 980269,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8539.5,
+            "y1": 751.4,
+            "x2": 9059.1,
+            "y2": 1051.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1028.921,
+            "min_u_mm": 236.441,
+            "max_u_mm": 280.435,
+            "min_v_mm": 1003.521
+          },
+          "curve_id": 980270,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8495.7,
+            "y1": 751.4,
+            "x2": 9015.3,
+            "y2": 1051.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1003.521,
+            "min_u_mm": 225.442,
+            "max_u_mm": 236.441,
+            "min_v_mm": 997.171
+          },
+          "curve_id": 980271,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8365.8,
+            "y1": 1051.4,
+            "x2": 8495.7,
+            "y2": 1126.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1003.521,
+            "min_u_mm": 229.146,
+            "max_u_mm": 240.145,
+            "min_v_mm": 997.171
+          },
+          "curve_id": 980272,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8409.6,
+            "y1": 1051.4,
+            "x2": 8539.5,
+            "y2": 1126.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1001.934,
+            "min_u_mm": 229.146,
+            "max_u_mm": 240.145,
+            "min_v_mm": 995.584
+          },
+          "curve_id": 980273,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8409.6,
+            "y1": 1070.2,
+            "x2": 8539.5,
+            "y2": 1145.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1003.521,
+            "min_u_mm": 236.441,
+            "max_u_mm": 240.145,
+            "min_v_mm": 1003.521
+          },
+          "curve_id": 980274,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8495.7,
+            "y1": 1051.4,
+            "x2": 8539.5,
+            "y2": 1051.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1003.521,
+            "min_u_mm": 240.145,
+            "max_u_mm": 240.145,
+            "min_v_mm": 1001.934
+          },
+          "curve_id": 980275,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8539.5,
+            "y1": 1051.4,
+            "x2": 8539.5,
+            "y2": 1070.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1028.921,
+            "min_u_mm": 284.139,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1027.334
+          },
+          "curve_id": 980276,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9059.1,
+            "y1": 751.4,
+            "x2": 9059.1,
+            "y2": 770.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1028.921,
+            "min_u_mm": 280.435,
+            "max_u_mm": 284.139,
+            "min_v_mm": 1028.921
+          },
+          "curve_id": 980277,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9015.3,
+            "y1": 751.4,
+            "x2": 9059.1,
+            "y2": 751.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1035.271,
+            "min_u_mm": 280.435,
+            "max_u_mm": 291.433,
+            "min_v_mm": 1028.921
+          },
+          "curve_id": 980278,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9015.3,
+            "y1": 676.4,
+            "x2": 9145.2,
+            "y2": 751.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1035.271,
+            "min_u_mm": 284.139,
+            "max_u_mm": 295.137,
+            "min_v_mm": 1028.921
+          },
+          "curve_id": 980279,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9059.1,
+            "y1": 676.4,
+            "x2": 9189.0,
+            "y2": 751.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1033.684,
+            "min_u_mm": 284.139,
+            "max_u_mm": 295.137,
+            "min_v_mm": 1027.334
+          },
+          "curve_id": 980280,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 9059.1,
+            "y1": 695.2,
+            "x2": 9189.0,
+            "y2": 770.2
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1016.221,
+            "min_u_mm": 258.438,
+            "max_u_mm": 262.142,
+            "min_v_mm": 1016.221
+          },
+          "curve_id": 980289,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8755.5,
+            "y1": 901.4,
+            "x2": 8799.3,
+            "y2": 901.4
+          }
+        },
+        {
+          "transform_detail": "legacy_viewport_center",
+          "sheet_bbox": {
+            "max_v_mm": 1016.221,
+            "min_u_mm": 262.142,
+            "max_u_mm": 262.142,
+            "min_v_mm": 1014.634
+          },
+          "curve_id": 980290,
+          "category": "Lines",
+          "pixel_bbox": {
+            "x1": 8799.3,
+            "y1": 901.4,
+            "x2": 8799.3,
+            "y2": 920.2
+          }
+        }
+      ],
+      "viewport_calibration": {
+        "delta_u_mm": -384.409,
+        "delta_v_mm": -91.662,
+        "mode": "centroid",
+        "applied": true,
+        "method_detail": "translation_centroid"
+      },
+      "viewport_outline_sheet_mm": {
+        "max_v_mm": 1081.194,
+        "min_u_mm": 222.394,
+        "max_u_mm": 367.117,
+        "min_v_mm": 992.536
+      },
+      "viewport_outline_pixel_bbox": {
+        "x1": 8329.8,
+        "y1": 134.0,
+        "x2": 10039.1,
+        "y2": 1181.2
+      }
+    }
+  ],
+  "schema_version": "drafting_1.4",
+  "target": "drafting_views_only",
+  "sheet_metadata": {
+    "origin_v_mm": 482.943,
+    "sheet_name": "ROOF FRAMING PLAN",
+    "origin_u_mm": -482.863,
+    "title_block_name": "",
+    "width_mm": 914.4,
+    "height_mm": 609.6,
+    "all_parameters": {
+      "Detail Number": "",
+      "Appears In Sheet List": 1,
+      "Type_Type Name": "Sheet",
+      "Type Id": 75914,
+      "Type": 75914,
+      "Referencing Detail": "",
+      "Approved By": "Approver",
+      "Checked By": "Checker",
+      "Referencing Sheet": "",
+      "Dependency": "Independent",
+      "Current Revision": "",
+      "Category": -2003100,
+      "Current Revision Issued To": "",
+      "File Path": "C:\\Users\\brian\\OneDrive\\Desktop\\Sidian - Delete After\\25-01\\25-01-006\\Drawings\\rvt\\Ray Wilts 75' x 256' Poultry Barn (25-01-006).rvt",
+      "Sheet Issue Date": "10/18/23",
+      "Designed By": "Designer",
+      "Family": 75914,
+      "Sheet Name": "ROOF FRAMING PLAN",
+      "Current Revision Issued": 0,
+      "Family and Type": 75914,
+      "Current Revision Issued By": "",
+      "None": 876132,
+      "Type_Family Name": "Sheet",
+      "Sheet Number": "",
+      "Drawn By": "Author",
+      "Current Revision Description": "",
+      "Scale": "As indicated",
+      "Current Revision Date": ""
+    },
+    "sheet_number": "S2.1",
+    "sheet_id": 876128
+  },
+  "image_file": "S2.1.png",
+  "image_width_px": 10800,
+  "image_height_px": 7200,
+  "offset_u_mm": -482.863,
+  "offset_v_mm": 482.943,
+  "pdf_page_index": 3,
+  "pdf_page_number": 4
+}

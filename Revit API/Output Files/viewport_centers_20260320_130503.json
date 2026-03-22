@@ -1,0 +1,403 @@
+{
+  "items": [
+    {
+      "viewport_detail_number": "0", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.23040424166500739, 
+        "z": 0.0, 
+        "y": 2.5636121416946867
+      }, 
+      "view_name": "GROUND FLOOR PLAN", 
+      "sheet_name": "GROUND FLOOR PLAN", 
+      "view_id": 32, 
+      "viewport_id": 810422, 
+      "viewport_outline_center_sheet": {
+        "x": 0.23040424166500739, 
+        "z": 0.0, 
+        "y": 2.5636121416946867
+      }, 
+      "sheet_number": "S2.0", 
+      "viewport_name": "0 - GROUND FLOOR PLAN", 
+      "crop_box_center_sheet_coords": {
+        "x": 0.23040424166500736, 
+        "z": 0.0, 
+        "y": 2.5636121416946867
+      }, 
+      "crop_box_center_view_coords": {
+        "x": 24.016172141121949, 
+        "z": -50.0, 
+        "y": -12.722944262731797
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": 24.016172141121938, 
+        "z": 0.0, 
+        "y": -12.722944262731794
+      }, 
+      "sheet_id": 646817
+    }, 
+    {
+      "viewport_detail_number": "0", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.20581668119069707, 
+        "z": 0.0, 
+        "y": 2.5767095036464376
+      }, 
+      "view_name": "FOUNDATION PLAN", 
+      "sheet_name": "FOUNDATION PLAN", 
+      "view_id": 376196, 
+      "viewport_id": 811781, 
+      "viewport_outline_center_sheet": {
+        "x": 0.20581668119069707, 
+        "z": 0.0, 
+        "y": 2.5767095036464376
+      }, 
+      "sheet_number": "S1.0", 
+      "viewport_name": "0 - FOUNDATION PLAN", 
+      "crop_box_center_sheet_coords": {
+        "x": 0.20581668119069707, 
+        "z": 0.0, 
+        "y": 2.5767095036464376
+      }, 
+      "crop_box_center_view_coords": {
+        "x": 20.795294193942745, 
+        "z": -500.05000000000001, 
+        "y": -13.002769693942454
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": 20.795294193942745, 
+        "z": 0.0, 
+        "y": -13.002769693942454
+      }, 
+      "sheet_id": 646811
+    }, 
+    {
+      "viewport_detail_number": "0", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.053867929127603853, 
+        "z": 0.0, 
+        "y": 2.1896624838034295
+      }, 
+      "view_name": "02 - SOUTH ELEVATION", 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "view_id": 29181, 
+      "viewport_id": 812460, 
+      "viewport_outline_center_sheet": {
+        "x": 0.053867929127603853, 
+        "z": 0.0, 
+        "y": 2.1963942563798833
+      }, 
+      "sheet_number": "S3.0", 
+      "viewport_name": "0 - 02 - SOUTH ELEVATION", 
+      "crop_box_center_sheet_coords": {
+        "x": 0.31438511311799366, 
+        "z": 0.0, 
+        "y": 2.6093939660193604
+      }, 
+      "crop_box_center_view_coords": {
+        "x": -16.751256129492134, 
+        "z": -4.9999999999999893, 
+        "y": 15.454646730267100
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": 21.104547196357359, 
+        "z": 0.0, 
+        "y": 61.325214048387409
+      }, 
+      "sheet_id": 646823
+    }, 
+    {
+      "viewport_detail_number": "00", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.060807048399810826, 
+        "z": 0.0, 
+        "y": 2.6929829453843759
+      }, 
+      "view_name": "01 - NORTH ELEVATION", 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "view_id": 29201, 
+      "viewport_id": 812461, 
+      "viewport_outline_center_sheet": {
+        "x": 0.060807048399810826, 
+        "z": 0.0, 
+        "y": 2.7026238849763775
+      }, 
+      "sheet_number": "S3.0", 
+      "viewport_name": "00 - 01 - NORTH ELEVATION", 
+      "crop_box_center_sheet_coords": {
+        "x": 0.067809063552105558, 
+        "z": 0.0, 
+        "y": 1.7522283651371293
+      }, 
+      "crop_box_center_view_coords": {
+        "x": 2.9811102218540881, 
+        "z": -4.9999999999999840, 
+        "y": 11.958889709988703
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": 4.4783662118013012, 
+        "z": 0.0, 
+        "y": -102.53113715235479
+      }, 
+      "sheet_id": 646823
+    }, 
+    {
+      "viewport_detail_number": "0", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.72987328596779766, 
+        "z": 0.0, 
+        "y": 2.5700950441591393
+      }, 
+      "view_name": "ROOF TRUSS FRAMING PLAN", 
+      "sheet_name": "ROOF FRAMING PLAN", 
+      "view_id": 704961, 
+      "viewport_id": 876134, 
+      "viewport_outline_center_sheet": {
+        "x": 0.78047306457020893, 
+        "z": 0.0, 
+        "y": 2.5749491761841439
+      }, 
+      "sheet_number": "S2.1", 
+      "viewport_name": "0 - ROOF TRUSS FRAMING PLAN", 
+      "crop_box_center_sheet_coords": {
+        "x": 0.78047306457020904, 
+        "z": 0.0, 
+        "y": 2.5749491761841439
+      }, 
+      "crop_box_center_view_coords": {
+        "x": 20.666830541923765, 
+        "z": -500.05000000000001, 
+        "y": -13.828433658954612
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": 20.666830541923765, 
+        "z": 0.0, 
+        "y": -13.828433658954609
+      }, 
+      "sheet_id": 876128
+    }, 
+    {
+      "viewport_detail_number": "1", 
+      "viewport_bounding_box_center_sheet": {
+        "x": -0.012567602393481703, 
+        "z": 0.0, 
+        "y": 2.7407025178004858
+      }, 
+      "view_name": "BUILDING SECTION A", 
+      "sheet_name": "BUILDING SECTIONS & DETAILS", 
+      "view_id": 920613, 
+      "viewport_id": 920977, 
+      "viewport_outline_center_sheet": {
+        "x": -0.012567602393481703, 
+        "z": 0.0, 
+        "y": 2.7493880508894328
+      }, 
+      "sheet_number": "S4.0", 
+      "viewport_name": "1 - BUILDING SECTION A", 
+      "crop_box_center_sheet_coords": {
+        "x": -0.19158622089204103, 
+        "z": 0.0, 
+        "y": 2.6514917870705976
+      }, 
+      "crop_box_center_view_coords": {
+        "x": -0.38158646061277324, 
+        "z": -59.186857224397848, 
+        "y": 1.0392301867446037
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": -16.315019783740304, 
+        "z": 0.0, 
+        "y": -8.0508582661313781
+      }, 
+      "sheet_id": 646829
+    }, 
+    {
+      "viewport_detail_number": "2", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.26523075475834246, 
+        "z": 0.0, 
+        "y": 2.1607672479944600
+      }, 
+      "view_name": "BUILDING SECTION B", 
+      "sheet_name": "BUILDING SECTIONS & DETAILS", 
+      "view_id": 920967, 
+      "viewport_id": 920978, 
+      "viewport_outline_center_sheet": {
+        "x": 0.26523075475834246, 
+        "z": 0.0, 
+        "y": 2.1824439515159506
+      }, 
+      "sheet_number": "S4.0", 
+      "viewport_name": "2 - BUILDING SECTION B", 
+      "crop_box_center_sheet_coords": {
+        "x": 0.49618128965656866, 
+        "z": 0.0, 
+        "y": 1.8852037820513869
+      }, 
+      "crop_box_center_view_coords": {
+        "x": 0.91503150463330485, 
+        "z": -25.243861296358695, 
+        "y": 1.0631688772713233
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": 21.210101432092586, 
+        "z": 0.0, 
+        "y": -26.852578036653057
+      }, 
+      "sheet_id": 646829
+    }, 
+    {
+      "viewport_detail_number": "1", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.22578266149481618, 
+        "z": 0.0, 
+        "y": 1.8301344348703443
+      }, 
+      "view_name": "F - FOUNDATION (2' ABOVE GRADE)", 
+      "sheet_name": "FOUNDATION PLAN", 
+      "view_id": 929880, 
+      "viewport_id": 930347, 
+      "viewport_outline_center_sheet": {
+        "x": 0.23658281328293224, 
+        "z": 0.0, 
+        "y": 1.8559677682036773
+      }, 
+      "sheet_number": "S1.0", 
+      "viewport_name": "1 - F - FOUNDATION (2' ABOVE GRADE)", 
+      "crop_box_center_sheet_coords": null, 
+      "crop_box_center_view_coords": {
+        "x": 0.0, 
+        "z": -500.05000000000001, 
+        "y": 0.0
+      }, 
+      "crop_region_center_view_plane_coords": null, 
+      "sheet_id": 646811
+    }, 
+    {
+      "viewport_detail_number": "1", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.014227598240747596, 
+        "z": 0.0, 
+        "y": 2.1449456888628680
+      }, 
+      "view_name": "04- WEST ELEVATION", 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "view_id": 29154, 
+      "viewport_id": 941984, 
+      "viewport_outline_center_sheet": {
+        "x": 0.014227598240747596, 
+        "z": 0.0, 
+        "y": 2.1559854746872515
+      }, 
+      "sheet_number": "S3.1", 
+      "viewport_name": "1 - 04- WEST ELEVATION", 
+      "crop_box_center_sheet_coords": {
+        "x": 1.0110922724699141, 
+        "z": 0.0, 
+        "y": 1.8901875524089673
+      }, 
+      "crop_box_center_view_coords": {
+        "x": 0.065929623520716518, 
+        "z": -5.0, 
+        "y": 12.668237609697876
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": 105.29035195773747, 
+        "z": 0.0, 
+        "y": -12.321132009784577
+      }, 
+      "sheet_id": 941973
+    }, 
+    {
+      "viewport_detail_number": "2", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.0094376231701915891, 
+        "z": 0.0, 
+        "y": 2.6651710538172058
+      }, 
+      "view_name": "03 - EAST ELEVATION", 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "view_id": 29191, 
+      "viewport_id": 941985, 
+      "viewport_outline_center_sheet": {
+        "x": 0.0094376231701915891, 
+        "z": 0.0, 
+        "y": 2.6814191729749233
+      }, 
+      "sheet_number": "S3.1", 
+      "viewport_name": "2 - 03 - EAST ELEVATION", 
+      "crop_box_center_sheet_coords": {
+        "x": -0.59057556155349333, 
+        "z": 0.0, 
+        "y": 2.3730409382898432
+      }, 
+      "crop_box_center_view_coords": {
+        "x": -1.7477229050205807, 
+        "z": -5.0, 
+        "y": 12.279827359113426
+      }, 
+      "crop_region_center_view_plane_coords": {
+        "x": -66.896208059689997, 
+        "z": 0.0, 
+        "y": -16.763253135190283
+      }, 
+      "sheet_id": 941973
+    }, 
+    {
+      "viewport_detail_number": "1", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.75462552620559931, 
+        "z": 0.0, 
+        "y": 2.0348245440564607
+      }, 
+      "view_name": "SITE PLAN", 
+      "sheet_name": "GENERAL NOTES", 
+      "view_id": 598040, 
+      "viewport_id": 956520, 
+      "viewport_outline_center_sheet": {
+        "x": 0.77442154154268839, 
+        "z": 0.0, 
+        "y": 2.0596326128188327
+      }, 
+      "sheet_number": "S0.0", 
+      "viewport_name": "1 - SITE PLAN", 
+      "crop_box_center_sheet_coords": null, 
+      "crop_box_center_view_coords": {
+        "x": 0.0, 
+        "z": -500.05000000000001, 
+        "y": 0.0
+      }, 
+      "crop_region_center_view_plane_coords": null, 
+      "sheet_id": 797757
+    }, 
+    {
+      "viewport_detail_number": "1", 
+      "viewport_bounding_box_center_sheet": {
+        "x": 0.63663678536805879, 
+        "z": 0.0, 
+        "y": 1.9248087506697971
+      }, 
+      "view_name": "S - TRUSS BRACING", 
+      "sheet_name": "ROOF FRAMING PLAN", 
+      "view_id": 819852, 
+      "viewport_id": 972269, 
+      "viewport_outline_center_sheet": {
+        "x": 0.63663678536805879, 
+        "z": 0.0, 
+        "y": 1.9358485364941813
+      }, 
+      "sheet_number": "S2.1", 
+      "viewport_name": "1 - S - TRUSS BRACING", 
+      "crop_box_center_sheet_coords": null, 
+      "crop_box_center_view_coords": {
+        "x": 0.0, 
+        "z": -500.05000000000001, 
+        "y": 0.0
+      }, 
+      "crop_region_center_view_plane_coords": null, 
+      "sheet_id": 876128
+    }
+  ], 
+  "project_title": "Chad Flemming 60x80 Farm Shed (25-01-133)", 
+  "viewport_count": 12, 
+  "exported_at": "2026-03-20T13:05:04.130000"
+}

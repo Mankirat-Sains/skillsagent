@@ -1,0 +1,1136 @@
+{
+  "items": [
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_origin_model": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_id": 32, 
+      "view_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }, 
+      "sheet_id": 646817, 
+      "sheet_name": "GROUND FLOOR PLAN", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": 0.23040424166500731, 
+        "z": 0.0, 
+        "y": 2.5636121416946867
+      }, 
+      "viewport_id": 810422, 
+      "sheet_number": "S2.0", 
+      "crop_region_bounds_uv": {
+        "max_u": 103.00973463975362, 
+        "width_u": 157.98712499726335, 
+        "max_v": 43.398142359314235, 
+        "min_u": -54.977390357509741, 
+        "min_v": -68.844030884777823, 
+        "height_v": 112.24217324409206
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "GROUND FLOOR PLAN", 
+      "viewport_detail_number": "0", 
+      "viewport_name": "0 - GROUND FLOOR PLAN", 
+      "crop_region_center_uv": {
+        "u": 24.016172141121938, 
+        "v": -12.722944262731794
+      }, 
+      "view_origin_sheet": {
+        "x": -0.019764218138346192, 
+        "z": 0.0, 
+        "y": 2.6961428110981429
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.60244536769573931, 
+          "z": -0.041666666666666664, 
+          "y": 1.9690174893817072
+        }, 
+        "center": {
+          "x": 0.23040424166500739, 
+          "z": 0.076525970409777419, 
+          "y": 2.5636121416946867
+        }, 
+        "height": 1.1891893046259590, 
+        "width": 1.6656992187214934, 
+        "max": {
+          "x": 1.0632538510257541, 
+          "z": 0.1947186074862215, 
+          "y": 3.1582067940076661
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.60244536769573931, 
+          "z": -0.020058703204507151, 
+          "y": 1.9690174893817072
+        }, 
+        "center": {
+          "x": 0.23040424166500739, 
+          "z": 0.087329952140857176, 
+          "y": 2.5636121416946867
+        }, 
+        "height": 1.1891893046259590, 
+        "width": 1.6656992187214934, 
+        "max": {
+          "x": 1.0632538510257541, 
+          "z": 0.1947186074862215, 
+          "y": 3.1582067940076661
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 24.016172141121949, 
+        "z": -50.0, 
+        "y": -12.722944262731797
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 1.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_origin_model": {
+        "x": 0.0, 
+        "z": -1.5000000000000002, 
+        "y": 0.0
+      }, 
+      "view_id": 376196, 
+      "view_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }, 
+      "sheet_id": 646811, 
+      "sheet_name": "FOUNDATION PLAN", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": 0.20581668119069704, 
+        "z": 0.0, 
+        "y": 2.5767095036464376
+      }, 
+      "viewport_id": 811781, 
+      "sheet_number": "S1.0", 
+      "crop_region_bounds_uv": {
+        "max_u": 97.874198392872259, 
+        "width_u": 154.15780839785901, 
+        "max_v": 40.492260889639113, 
+        "min_u": -56.283610004986770, 
+        "min_v": -66.497800277524021, 
+        "height_v": 106.99006116716313
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "FOUNDATION PLAN", 
+      "viewport_detail_number": "0", 
+      "viewport_name": "0 - FOUNDATION PLAN", 
+      "crop_region_center_uv": {
+        "u": 20.795294193942745, 
+        "v": -13.002769693942454
+      }, 
+      "view_origin_sheet": {
+        "x": -0.010800966662873224, 
+        "z": 0.0, 
+        "y": 2.7121550212916716
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.60708857088148527, 
+          "z": -0.036458333333333329, 
+          "y": 2.0094696017341303
+        }, 
+        "center": {
+          "x": 0.20581668119069707, 
+          "z": 0.015416666666666669, 
+          "y": 2.5767095036464376
+        }, 
+        "height": 1.1344798038246151, 
+        "width": 1.6258105041443647, 
+        "max": {
+          "x": 1.0187219332628794, 
+          "z": 0.067291666666666666, 
+          "y": 3.1439494055587454
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.60708857088148527, 
+          "z": -0.036041666666666666, 
+          "y": 2.0094696017341303
+        }, 
+        "center": {
+          "x": 0.20581668119069707, 
+          "z": 0.015625, 
+          "y": 2.5767095036464376
+        }, 
+        "height": 1.1344798038246151, 
+        "width": 1.6258105041443647, 
+        "max": {
+          "x": 1.0187219332628794, 
+          "z": 0.067291666666666666, 
+          "y": 3.1439494055587454
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 20.795294193942745, 
+        "z": -500.05000000000001, 
+        "y": -13.002769693942454
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 1.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": -1.0, 
+        "z": 0.0, 
+        "y": -4.2445123226913769e-15
+      }, 
+      "view_origin_model": {
+        "x": 4.3532910668652249, 
+        "z": 0.0, 
+        "y": 61.325214048387338
+      }, 
+      "view_id": 29181, 
+      "view_direction": {
+        "x": -4.2445123226913769e-15, 
+        "z": 0.0, 
+        "y": 1.0
+      }, 
+      "sheet_id": 646823, 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": 0.31249663592907401, 
+        "z": 0.0, 
+        "y": 2.6848897918312051
+      }, 
+      "viewport_id": 812460, 
+      "sheet_number": "S3.0", 
+      "crop_region_bounds_uv": {
+        "max_u": 105.00740813377060, 
+        "width_u": 167.80572187482647, 
+        "max_v": 61.325214048387764, 
+        "min_u": -62.798313741055878, 
+        "min_v": 61.325214048387053, 
+        "height_v": 7.1054273576010019e-13
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "02 - SOUTH ELEVATION", 
+      "viewport_detail_number": "0", 
+      "viewport_name": "0 - 02 - SOUTH ELEVATION", 
+      "crop_region_center_uv": {
+        "u": 21.104547196357359, 
+        "v": 61.325214048387409
+      }, 
+      "view_origin_sheet": {
+        "x": 0.09265760263368486, 
+        "z": 0.0, 
+        "y": 2.0460854788271696
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.5335372542205078, 
+          "z": -1.0575387572192039, 
+          "y": 1.9629167332276611
+        }, 
+        "center": {
+          "x": 0.053867929127603853, 
+          "z": -0.45045068197442789, 
+          "y": 2.1896624838034295
+        }, 
+        "height": 0.45349150115153636, 
+        "width": 1.1748103666962233, 
+        "max": {
+          "x": 0.6412731124757155, 
+          "z": 0.15663739327034809, 
+          "y": 2.4164082343791975
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.5335372542205078, 
+          "z": -1.0575387572192039, 
+          "y": 1.9763802783805688
+        }, 
+        "center": {
+          "x": 0.053867929127603853, 
+          "z": -0.45045068197442789, 
+          "y": 2.1963942563798833
+        }, 
+        "height": 0.44002795599862865, 
+        "width": 1.1748103666962233, 
+        "max": {
+          "x": 0.6412731124757155, 
+          "z": 0.15663739327034809, 
+          "y": 2.4164082343791975
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": -16.751256129492134, 
+        "z": -4.9999999999999893, 
+        "y": 15.454646730267100
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": -0.0, 
+        "y": 1.3486106199692085e-15
+      }, 
+      "view_origin_model": {
+        "x": 1.4972559899472202, 
+        "z": 0.0, 
+        "y": -102.53113715235480
+      }, 
+      "view_id": 29201, 
+      "view_direction": {
+        "x": 1.3486106199692085e-15, 
+        "z": 0.0, 
+        "y": -1.0
+      }, 
+      "sheet_id": 646823, 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": 0.18918959150804676, 
+        "z": 0.0, 
+        "y": 1.4842824287533010
+      }, 
+      "viewport_id": 812461, 
+      "sheet_number": "S3.0", 
+      "crop_region_bounds_uv": {
+        "max_u": 128.29286124183153, 
+        "width_u": 247.62899006006046, 
+        "max_v": -102.53113715235463, 
+        "min_u": -119.33612881822893, 
+        "min_v": -102.53113715235494, 
+        "height_v": 3.1263880373444408e-13
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "01 - NORTH ELEVATION", 
+      "viewport_detail_number": "00", 
+      "viewport_name": "00 - 01 - NORTH ELEVATION", 
+      "crop_region_center_uv": {
+        "u": 4.4783662118013012, 
+        "v": -102.53113715235479
+      }, 
+      "view_origin_sheet": {
+        "x": 0.14253994346844986, 
+        "z": 0.0, 
+        "y": 2.5523151074236634
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.52821950156547937, 
+          "z": -1.3091050014216570, 
+          "y": 2.4633280277930609
+        }, 
+        "center": {
+          "x": 0.060807048399810826, 
+          "z": -0.64955250071082837, 
+          "y": 2.6929829453843759
+        }, 
+        "height": 0.45930983518263035, 
+        "width": 1.1780530999305805, 
+        "max": {
+          "x": 0.64983359836510102, 
+          "z": 0.010000000000000222, 
+          "y": 2.9226378629756913
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.52821950156547937, 
+          "z": -1.3091050014216570, 
+          "y": 2.4826099069770642
+        }, 
+        "center": {
+          "x": 0.060807048399810826, 
+          "z": -0.64955250071082837, 
+          "y": 2.7026238849763775
+        }, 
+        "height": 0.4400279559986271, 
+        "width": 1.1780530999305805, 
+        "max": {
+          "x": 0.64983359836510102, 
+          "z": 0.010000000000000222, 
+          "y": 2.9226378629756913
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 2.9811102218540881, 
+        "z": -4.9999999999999840, 
+        "y": 11.958889709988703
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_origin_model": {
+        "x": 0.0, 
+        "z": 18.0, 
+        "y": 0.0
+      }, 
+      "view_id": 704961, 
+      "view_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }, 
+      "sheet_id": 876128, 
+      "sheet_name": "ROOF FRAMING PLAN", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": 0.15641605655704394, 
+        "z": 0.0, 
+        "y": 2.5700950441591393
+      }, 
+      "viewport_id": 876134, 
+      "sheet_number": "S2.1", 
+      "crop_region_bounds_uv": {
+        "max_u": 96.580996563740243, 
+        "width_u": 151.82833204363294, 
+        "max_v": 37.333343670516115, 
+        "min_u": -55.247335479892712, 
+        "min_v": -64.990210988425332, 
+        "height_v": 102.32355465894145
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "ROOF TRUSS FRAMING PLAN", 
+      "viewport_detail_number": "0", 
+      "viewport_name": "0 - ROOF TRUSS FRAMING PLAN", 
+      "crop_region_center_uv": {
+        "u": 20.666830541923765, 
+        "v": -13.828433658954609
+      }, 
+      "view_origin_sheet": {
+        "x": -0.058863428254661954, 
+        "z": 0.0, 
+        "y": 2.7141412281065831
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.63435650617021089, 
+          "z": -0.20755870320450717, 
+          "y": 2.0371598636438195
+        }, 
+        "center": {
+          "x": 0.72987328596779766, 
+          "z": -0.012367973826239623, 
+          "y": 2.5700950441591393
+        }, 
+        "height": 1.0658703610306395, 
+        "width": 2.7284595842760173, 
+        "max": {
+          "x": 2.0941030781058063, 
+          "z": 0.18282275555202793, 
+          "y": 3.1030302246744590
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.53315694896538857, 
+          "z": -0.20755870320450717, 
+          "y": 2.1454979588378027
+        }, 
+        "center": {
+          "x": 0.78047306457020893, 
+          "z": -0.012367973826239623, 
+          "y": 2.5749491761841439
+        }, 
+        "height": 0.85890243469268279, 
+        "width": 2.6272600270711948, 
+        "max": {
+          "x": 2.0941030781058063, 
+          "z": 0.18282275555202793, 
+          "y": 3.0044003935304855
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 20.666830541923765, 
+        "z": -500.05000000000001, 
+        "y": -13.828433658954612
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 1.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": -1.6110788560228147e-15, 
+        "z": 0.0, 
+        "y": -1.0
+      }, 
+      "view_origin_model": {
+        "x": -16.315019783740304, 
+        "z": 14.267375949396623, 
+        "y": -8.4324447267441478
+      }, 
+      "view_id": 920613, 
+      "view_direction": {
+        "x": -1.0, 
+        "z": 0.0, 
+        "y": 1.6110788560228147e-15
+      }, 
+      "sheet_id": 646829, 
+      "sheet_name": "BUILDING SECTIONS & DETAILS", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": -0.14261896603314866, 
+        "z": 0.0, 
+        "y": 2.6628743520658813
+      }, 
+      "viewport_id": 920977, 
+      "sheet_number": "S4.0", 
+      "crop_region_bounds_uv": {
+        "max_u": -16.315019783740237, 
+        "width_u": 1.3855583347321954e-13, 
+        "max_v": 35.823701930071621, 
+        "min_u": -16.315019783740375, 
+        "min_v": -51.925418462334378, 
+        "height_v": 87.749120392405999
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "BUILDING SECTION A", 
+      "viewport_detail_number": "1", 
+      "viewport_name": "1 - BUILDING SECTION A", 
+      "crop_region_center_uv": {
+        "u": -16.315019783740304, 
+        "v": -8.0508582661313781
+      }, 
+      "view_origin_sheet": {
+        "x": 0.027329156714146166, 
+        "z": 0.0, 
+        "y": 2.7467374590047497
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.51551617124684113, 
+          "z": -1.2430595255082886, 
+          "y": 2.4725425130927299
+        }, 
+        "center": {
+          "x": -0.012567602393481703, 
+          "z": -0.51716939945230544, 
+          "y": 2.7407025178004858
+        }, 
+        "height": 0.53632000941551228, 
+        "width": 1.0058971377067190, 
+        "max": {
+          "x": 0.49038096645987772, 
+          "z": 0.20872072660367766, 
+          "y": 3.0088625225082422
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.51551617124684113, 
+          "z": -1.2430595255082886, 
+          "y": 2.4899135792706231
+        }, 
+        "center": {
+          "x": -0.012567602393481703, 
+          "z": -0.51716939945230544, 
+          "y": 2.7493880508894328
+        }, 
+        "height": 0.51894894323761909, 
+        "width": 1.0058971377067190, 
+        "max": {
+          "x": 0.49038096645987772, 
+          "z": 0.20872072660367766, 
+          "y": 3.0088625225082422
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": -0.38158646061277324, 
+        "z": -59.186857224397848, 
+        "y": 1.0392301867446037
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": -3.2270087074752284e-15
+      }, 
+      "view_origin_model": {
+        "x": 20.295069927459281, 
+        "z": 14.267375949396623, 
+        "y": -26.852578036653057
+      }, 
+      "view_id": 920967, 
+      "view_direction": {
+        "x": -3.2270087074752284e-15, 
+        "z": 0.0, 
+        "y": -1.0
+      }, 
+      "sheet_id": 646829, 
+      "sheet_name": "BUILDING SECTIONS & DETAILS", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": 0.54230452533930329, 
+        "z": 0.0, 
+        "y": 1.8971333112625668
+      }, 
+      "viewport_id": 920978, 
+      "sheet_number": "S4.0", 
+      "crop_region_bounds_uv": {
+        "max_u": 89.401995771999708, 
+        "width_u": 136.38378867981424, 
+        "max_v": -26.852578036652833, 
+        "min_u": -46.981792907814537, 
+        "min_v": -26.852578036653281, 
+        "height_v": 4.4764192352886312e-13
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "BUILDING SECTION B", 
+      "viewport_detail_number": "2", 
+      "viewport_name": "2 - BUILDING SECTION B", 
+      "crop_region_center_uv": {
+        "u": 21.210101432092586, 
+        "v": -26.852578036653057
+      }, 
+      "view_origin_sheet": {
+        "x": 0.3213659687550055, 
+        "z": 0.0, 
+        "y": 2.1768476658110361
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.52076827011894999, 
+          "z": -0.53591377700747278, 
+          "y": 1.8766703790339279
+        }, 
+        "center": {
+          "x": 0.26523075475834246, 
+          "z": -0.26295688850373639, 
+          "y": 2.1607672479944600
+        }, 
+        "height": 0.56819373792106398, 
+        "width": 1.5719980497545849, 
+        "max": {
+          "x": 1.0512297796356349, 
+          "z": 0.010000000000000056, 
+          "y": 2.4448641169549918
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.52076827011894999, 
+          "z": -0.53591377700747278, 
+          "y": 1.9200237860769092
+        }, 
+        "center": {
+          "x": 0.26523075475834246, 
+          "z": -0.26295688850373639, 
+          "y": 2.1824439515159506
+        }, 
+        "height": 0.52484033087808268, 
+        "width": 1.5719980497545849, 
+        "max": {
+          "x": 1.0512297796356349, 
+          "z": 0.010000000000000056, 
+          "y": 2.4448641169549918
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 0.91503150463330485, 
+        "z": -25.243861296358695, 
+        "y": 1.0631688772713233
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_origin_model": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_id": 929880, 
+      "view_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }, 
+      "sheet_id": 646811, 
+      "sheet_name": "FOUNDATION PLAN", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": null, 
+      "viewport_id": 930347, 
+      "sheet_number": "S1.0", 
+      "crop_region_bounds_uv": null, 
+      "has_projection_to_sheet_transform": false, 
+      "view_name": "F - FOUNDATION (2' ABOVE GRADE)", 
+      "viewport_detail_number": "1", 
+      "viewport_name": "1 - F - FOUNDATION (2' ABOVE GRADE)", 
+      "crop_region_center_uv": null, 
+      "view_origin_sheet": null, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": 0.020571100086780689, 
+          "z": -0.2932747865406955, 
+          "y": 1.6236196779259000
+        }, 
+        "center": {
+          "x": 0.22578266149481618, 
+          "z": 0.15163739327033976, 
+          "y": 1.8301344348703443
+        }, 
+        "height": 0.41302951388888864, 
+        "width": 0.41042312281607096, 
+        "max": {
+          "x": 0.43099422290285166, 
+          "z": 0.59654957308137502, 
+          "y": 2.0366491918147887
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": 0.042171403663012787, 
+          "z": -0.010000000000015915, 
+          "y": 1.6752863445925656
+        }, 
+        "center": {
+          "x": 0.23658281328293224, 
+          "z": 0.29327478654067957, 
+          "y": 1.8559677682036773
+        }, 
+        "height": 0.361362847222223, 
+        "width": 0.38882281923983886, 
+        "max": {
+          "x": 0.43099422290285166, 
+          "z": 0.59654957308137502, 
+          "y": 2.0366491918147887
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 0.0, 
+        "z": -500.05000000000001, 
+        "y": 0.0
+      }, 
+      "view_scale": 24.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 1.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 0.0, 
+        "z": -0.0, 
+        "y": 1.0
+      }, 
+      "view_origin_model": {
+        "x": 105.29035195773747, 
+        "z": 0.0, 
+        "y": -12.387061633305294
+      }, 
+      "view_id": 29154, 
+      "view_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": -0.0
+      }, 
+      "sheet_id": 941973, 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": 1.1054506750478428, 
+        "z": 0.0, 
+        "y": 1.8773315720326169
+      }, 
+      "viewport_id": 941984, 
+      "sheet_number": "S3.1", 
+      "crop_region_bounds_uv": {
+        "max_u": 105.29035195773747, 
+        "width_u": 0.0, 
+        "max_v": 37.086019355922787, 
+        "min_u": 105.29035195773747, 
+        "min_v": -61.728283375491941, 
+        "height_v": 98.814302731414728
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "04- WEST ELEVATION", 
+      "viewport_detail_number": "1", 
+      "viewport_name": "1 - 04- WEST ELEVATION", 
+      "crop_region_center_uv": {
+        "u": 105.29035195773747, 
+        "v": -12.321132009784577
+      }, 
+      "view_origin_sheet": {
+        "x": 0.0086761754880776403, 
+        "z": 0.0, 
+        "y": 2.0056766971345397
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.46384096187289836, 
+          "z": -1.5639121058453131, 
+          "y": 1.9138919250391684
+        }, 
+        "center": {
+          "x": 0.014227598240747596, 
+          "z": -0.66160675979259986, 
+          "y": 2.1449456888628680
+        }, 
+        "height": 0.46210752764739915, 
+        "width": 0.95613712022729191, 
+        "max": {
+          "x": 0.49229615835439355, 
+          "z": 0.24069858626011342, 
+          "y": 2.3759994526865675
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.46384096187289836, 
+          "z": -1.5639121058453131, 
+          "y": 1.9359714966879358
+        }, 
+        "center": {
+          "x": 0.014227598240747596, 
+          "z": -0.66160675979259986, 
+          "y": 2.1559854746872515
+        }, 
+        "height": 0.44002795599863176, 
+        "width": 0.95613712022729191, 
+        "max": {
+          "x": 0.49229615835439355, 
+          "z": 0.24069858626011342, 
+          "y": 2.3759994526865675
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 0.065929623520716518, 
+        "z": -5.0, 
+        "y": 12.668237609697876
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": -1.0
+      }, 
+      "view_origin_model": {
+        "x": -66.896208059689997, 
+        "z": 0.0, 
+        "y": -18.510976040210871
+      }, 
+      "view_id": 29191, 
+      "view_direction": {
+        "x": -1.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "sheet_id": 941973, 
+      "sheet_name": "BUILDING ELEVATIONS", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": {
+        "x": -0.52826613488203045, 
+        "z": 0.0, 
+        "y": 2.3564931752639779
+      }, 
+      "viewport_id": 941985, 
+      "sheet_number": "S3.1", 
+      "crop_region_bounds_uv": {
+        "max_u": -66.896208059689997, 
+        "width_u": 0.0, 
+        "max_v": 30.853377294077148, 
+        "min_u": -66.896208059689997, 
+        "min_v": -64.379883564457714, 
+        "height_v": 95.233260858534862
+      }, 
+      "has_projection_to_sheet_transform": true, 
+      "view_name": "03 - EAST ELEVATION", 
+      "viewport_detail_number": "2", 
+      "viewport_name": "2 - 03 - EAST ELEVATION", 
+      "crop_region_center_uv": {
+        "u": -66.896208059689997, 
+        "v": -16.763253135190283
+      }, 
+      "view_origin_sheet": {
+        "x": 0.16856936573974035, 
+        "z": 0.0, 
+        "y": 2.5311103954222101
+      }, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": -0.43910835379068214, 
+          "z": -1.1354540367975798, 
+          "y": 2.4289089566601736
+        }, 
+        "center": {
+          "x": 0.0094376231701915891, 
+          "z": -0.33397485798164073, 
+          "y": 2.6651710538172058
+        }, 
+        "height": 0.47252419431406434, 
+        "width": 0.89709195392174745, 
+        "max": {
+          "x": 0.45798360013106532, 
+          "z": 0.46750432083429844, 
+          "y": 2.9014331509742379
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": -0.43910835379068214, 
+          "z": -1.1354540367975798, 
+          "y": 2.4614051949756091
+        }, 
+        "center": {
+          "x": 0.0094376231701915891, 
+          "z": -0.33397485798164073, 
+          "y": 2.6814191729749233
+        }, 
+        "height": 0.44002795599862887, 
+        "width": 0.89709195392174745, 
+        "max": {
+          "x": 0.45798360013106532, 
+          "z": 0.46750432083429844, 
+          "y": 2.9014331509742379
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": -1.7477229050205807, 
+        "z": -5.0, 
+        "y": 12.279827359113426
+      }, 
+      "view_scale": 96.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_origin_model": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_id": 598040, 
+      "view_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }, 
+      "sheet_id": 797757, 
+      "sheet_name": "GENERAL NOTES", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": null, 
+      "viewport_id": 956520, 
+      "sheet_number": "S0.0", 
+      "crop_region_bounds_uv": null, 
+      "has_projection_to_sheet_transform": false, 
+      "view_name": "SITE PLAN", 
+      "viewport_detail_number": "1", 
+      "viewport_name": "1 - SITE PLAN", 
+      "crop_region_center_uv": null, 
+      "view_origin_sheet": null, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": 0.49231246042456128, 
+          "z": -0.01, 
+          "y": 1.6852385846471982
+        }, 
+        "center": {
+          "x": 0.75462552620559931, 
+          "z": 0.0, 
+          "y": 2.0348245440564607
+        }, 
+        "height": 0.69917191881852547, 
+        "width": 0.52462613156207616, 
+        "max": {
+          "x": 1.0169385919866374, 
+          "z": 0.01, 
+          "y": 2.3844105034657237
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": 0.53190449109873938, 
+          "z": -0.01, 
+          "y": 1.7348547221719415
+        }, 
+        "center": {
+          "x": 0.77442154154268839, 
+          "z": 0.0, 
+          "y": 2.0596326128188327
+        }, 
+        "height": 0.64955578129378222, 
+        "width": 0.485034100887898, 
+        "max": {
+          "x": 1.0169385919866374, 
+          "z": 0.01, 
+          "y": 2.3844105034657237
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 0.0, 
+        "z": -500.05000000000001, 
+        "y": 0.0
+      }, 
+      "view_scale": 960.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 1.0
+      }
+    }, 
+    {
+      "view_right_direction": {
+        "x": 1.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_origin_model": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 0.0
+      }, 
+      "view_id": 819852, 
+      "view_direction": {
+        "x": 0.0, 
+        "z": 1.0, 
+        "y": 0.0
+      }, 
+      "sheet_id": 876128, 
+      "sheet_name": "ROOF FRAMING PLAN", 
+      "viewport_rotation": "None", 
+      "crop_region_center_sheet": null, 
+      "viewport_id": 972269, 
+      "sheet_number": "S2.1", 
+      "crop_region_bounds_uv": null, 
+      "has_projection_to_sheet_transform": false, 
+      "view_name": "S - TRUSS BRACING", 
+      "viewport_detail_number": "1", 
+      "viewport_name": "1 - S - TRUSS BRACING", 
+      "crop_region_center_uv": null, 
+      "view_origin_sheet": null, 
+      "viewport_bounding_box_sheet": {
+        "min": {
+          "x": 0.079762113095173295, 
+          "z": -0.01, 
+          "y": 1.6161452134317225
+        }, 
+        "center": {
+          "x": 0.63663678536805879, 
+          "z": 0.0, 
+          "y": 1.9248087506697971
+        }, 
+        "height": 0.61732707447614921, 
+        "width": 1.1137493445457709, 
+        "max": {
+          "x": 1.1935114576409442, 
+          "z": 0.01, 
+          "y": 2.2334722879078717
+        }
+      }, 
+      "viewport_outline_sheet": {
+        "min": {
+          "x": 0.079762113095173295, 
+          "z": -0.01, 
+          "y": 1.6382247850804910
+        }, 
+        "center": {
+          "x": 0.63663678536805879, 
+          "z": 0.0, 
+          "y": 1.9358485364941813
+        }, 
+        "height": 0.5952475028273807, 
+        "width": 1.1137493445457709, 
+        "max": {
+          "x": 1.1935114576409442, 
+          "z": 0.01, 
+          "y": 2.2334722879078717
+        }
+      }, 
+      "crop_box_center_raw": {
+        "x": 0.0, 
+        "z": -500.05000000000001, 
+        "y": 0.0
+      }, 
+      "view_scale": 48.0, 
+      "view_up_direction": {
+        "x": 0.0, 
+        "z": 0.0, 
+        "y": 1.0
+      }
+    }
+  ], 
+  "project_title": "Chad Flemming 60x80 Farm Shed (25-01-133)", 
+  "notes": [
+    "crop_region_center_uv is the recommended reference point in view space.", 
+    "crop_region_center_sheet is that same reference mapped onto the sheet.", 
+    "viewport_outline_sheet center is often the best sheet-space anchor for fallback mapping.", 
+    "viewport_bounding_box_sheet may differ because it can include extra viewport extents.", 
+    "view_origin_sheet is a helpful debugging point: model view origin mapped to the sheet."
+  ], 
+  "viewport_count": 12, 
+  "exported_at": "2026-03-20T13:24:03.190000"
+}

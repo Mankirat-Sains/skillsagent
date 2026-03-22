@@ -4,3 +4,6 @@ pymupdf
 openai
 Pillow
 python-multipart
+langchain
+langchain-openai
+streamlit
